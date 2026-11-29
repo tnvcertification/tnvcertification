@@ -277,7 +277,7 @@ blocks:
     layout: "editorial"
     surface: "blue"
     eyebrow: "Certification pathway"
-    title: "The ISO 14001 certification process"
+    title: "Certification process overview"
     description: "The certification process is conducted in accordance with the applicable certification scheme, audit requirements, and certification body's procedures. The exact sequence and duration depend on the scope, number of sites, complexity, readiness, and audit findings."
     items:
       - title: "Application and application review"
