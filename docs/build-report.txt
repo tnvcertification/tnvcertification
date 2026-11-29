@@ -1,24 +1,75 @@
-# Build report — insiden terbaru 2026-11-29
+# Build report — sinkronisasi 2026-11-30
 
-Laporan ini hanya memuat insiden terbaru yang sudah selesai. Insiden lama sengaja tidak dicantumkan agar tidak dibaca sebagai error yang masih aktif. Semua gate dijalankan dari `/www/wwwroot/tnvcertification`, sehingga hasil build masuk ke `dist/` docroot.
+File ini sengaja **ditimpa seluruhnya (truncate)** pada 2026-11-30. Insiden lama tidak sengaja dipertahankan agar tidak dibaca sebagai error yang masih aktif. Semua perintah dijalankan dari `/www/wwwroot/tnvcertification`, sehingga hasil build masuk ke `dist/` docroot.
 
-## Insiden — judul blok ISO/IEC 27001 melanggar kontrak test
+## Konteks sinkronisasi
 
-| Gate | Exit saat gagal | Gejala |
-|---|---:|---|
-| `npm test` | 1 | 593 lolos, 1 gagal: `sertifikasi-iso-iec-27001.md preserves body sections as block titles` |
+- `main` lokal dan fork sebelum sinkronisasi: `217d2a0`. Setelah `git fetch --all --prune`, `upstream/main` = `d4a300d`.
+- Enam commit baru upstream: `24b66fc` (merge PR #54), `b832f55` (perluasan panduan audit energi ISO 50001), `86828ef`, `a3f8946`, `8089771`, `d4a300d` (empat halaman service bahasa Inggris).
+- Fast-forward `main` ke `d4a300d` berhasil. Tidak ada commit fork yang ikut terbawa.
 
-- Test: `tests/service-content-frontmatter.test.mjs:73`, assertion pada baris 77.
-- Pesan gagal persis: `sertifikasi-iso-iec-27001.md: missing block title "Proses sertifikasi secara umum"`.
-- Penyebab: commit `09dabdb` memperluas konten service ISO/IEC 27001 dan mengganti judul blok `howto` menjadi `Tahapan audit sertifikasi ISO/IEC 27001` serta judul `link-grid` menjadi `Standar dan referensi resmi`. Kontrak `expectedSections.id` pada test mensyaratkan judul persis `Proses sertifikasi secara umum` dan `Referensi resmi`.
-- Perbaikan: kedua judul dikembalikan persis sesuai kontrak oleh commit `8b4f873` di `upstream/main`. Isi blok yang diperluas tidak dihapus.
-- Status: **sudah selesai dan masuk ke `upstream/main` `8b4f873`**. Tidak ada perbaikan yang masih menggantung di PR.
-- Pencegahan:
-  1. Setiap perluasan konten service wajib diikuti `npm test` sebelum commit.
-  2. Judul dalam `expectedSections` adalah kontrak. Jika ingin mengubah judul, perbarui entri konten dan test dalam commit yang sama.
-  3. Saat test mengeluh soal judul, periksa semua judul yang diharapkan, bukan hanya yang pertama ditemukan.
+## Permasalahan yang ditemukan
 
-## Hasil gate setelah perbaikan
+### 1. Kontrak judul blok dilanggar empat halaman service Inggris
+
+Putaran gate pertama: **618 test, 612 lolos, 6 gagal**.
+
+- `not ok 533 - fssc-22000-certification.md preserves body sections as block titles`
+- `not ok 535 - iso-45001-certification.md preserves body sections as block titles`
+- `not ok 536 - iso-50001-certification.md preserves body sections as block titles`
+- `not ok 538 - iso-iec-27001-certification.md preserves body sections as block titles`
+
+Penyebab: `tests/service-content-frontmatter.test.mjs:62` mensyaratkan `expectedSections.en = ["Certification process overview", "Official references"]`. Konten upstream memakai `Typical stages towards FSSC 22000 certification`, `Official references and service distinctions`, dan `General certification process` (tiga halaman). Judul dikembalikan persis ke kontrak; isi blok tidak dihapus.
+
+### 2. Terminologi terlarang CONTENT-013
+
+- `not ok 448 - content validation accepts all public-facing copy and components`
+- Pesan: `Content policy violation: consultation/consulting terminology is prohibited in public-facing content and components.` dengan `[CONTENT-013] src/content/services/iso-45001-certification.md`.
+- Sumber: judul blok `Worker consultation and participation in the OH&S system`.
+- Perbaikan: `Worker involvement and participation in the OH&S system`. Kebijakan ZERO CONSULTATION tetap dipertahankan; validator tidak dilonggarkan.
+
+### 3. Intro dan featured-image alt tidak memenuhi kontrak editorial (8 diagnostik)
+
+Setelah perbaikan judul, test 448 masih gagal dengan **12 isu**. Delapan di antaranya:
+
+- 4 × `[CONTENT-003]`: `intro` harus diawali judul halaman persis diikuti ` is `.
+- 4 × `[CONTENT-008]`: `featuredImage.alt` harus memuat ` is ` dan judul halaman.
+
+Yang terkena: `fssc-22000-certification.md`, `iso-45001-certification.md`, `iso-50001-certification.md`, `iso-iec-27001-certification.md`. Perbaikan: `intro`, `featuredImage.alt`, dan `hero.description` ditulis ulang dengan judul persis; `hero.description` disamakan dengan `intro` sesuai pola halaman Inggris yang sudah lolos.
+
+### 4. ID numerik service duplikat (4 diagnostik RELATION-002)
+
+- Empat halaman Inggris memakai id `5`, `6`, `8`, `7`, yaitu id entri bahasa Indonesia yang menjadi pasangannya.
+- Sumber aturan: `src/lib/article-service-relations.ts:54`, `Service id <n> is already used by ...`.
+- Pola yang benar sudah ada: `iso-9001-2026-certification.md` id `9` vs `sertifikasi-iso-9001-2026.md` id `2`; `iso-14001-2026-certification.md` id `4` vs versi Indonesia id `3`. Pasangan terjemahan tetap berbagi `translationKey`, bukan id numerik.
+- Perbaikan: id Inggris menjadi `10` (FSSC 22000), `11` (ISO 45001), `12` (ISO 50001), `13` (ISO/IEC 27001). Tidak ada artikel yang memakai `serviceId` numerik, sehingga tidak ada relasi yang rusak.
+
+### 5. Sitemap tidak dihasilkan (test 463) — efek lanjutan
+
+- `not ok 463 - paginated schedule URLs have no fabricated sitemap lastmod`, pesan `build must emit a sitemap`.
+- Penyebabnya adalah hook `astro:build:done` yang gagal karena validasi konten, bukan bug pagination. Setelah perbaikan konten, `dist/sitemap-index.xml` dan `dist/sitemap-0.xml` kembali dibuat dan test lulus tanpa perubahan kode pagination.
+
+### 6. Gambar utama duplikat (8 diagnostik PAGE-IMAGE-003 / PAGE-IMAGE-004)
+
+Setelah konten lolos, gate `audit-images` exit `1`:
+
+- 4 × `[PAGE-IMAGE-003]`: source gambar sudah dipakai halaman pasangan bahasa Indonesia.
+- 4 × `[PAGE-IMAGE-004]`: byte gambar identik dengan gambar utama halaman lain.
+
+Aturan di `src/lib/page-image-validation.mjs` hanya mengecualikan grup pagination, bukan pasangan terjemahan. Perbaikan: empat aset baru dibuat khusus untuk halaman Inggris — `service-en-fssc-22000.webp`, `service-en-iso-45001.webp`, `service-en-iso-50001.webp`, `service-en-iso-iec-27001.webp` — lalu `featuredImage.src` diperbarui. Validator tidak dilonggarkan.
+
+### 7. Kredit pembuat gambar habis — dikembalikan ke penulis
+
+- Empat permintaan `generate_image` gagal dengan pesan: `Insufficient balance. This request is pay-as-you-go, billed to OpenCode Models credits.`
+- Sesuai instruksi penulis, kegagalan ini **dicatat dan diserahkan kembali**, bukan dianggap berhasil. Tidak ada kredit tambahan yang dipakai.
+- Workaround sementara: empat ilustrasi disusun lokal sebagai SVG lalu dikonversi ke WebP dengan `ffmpeg` (`libwebp`, 1200×675) dan disimpan di `public/images/illustrations/`. Penulis perlu memutuskan apakah aset lokal ini diterima atau diganti dengan aset resmi/from brand team.
+
+### 8. Rekap service basi
+
+- Enam commit upstream mengubah konten dan menambah empat entri tanpa memperbarui `docs/service-block-h2-recap.md`.
+- Rekap diperbarui dari 9 menjadi **13 entri** (7 ID, 6 EN, 1 draft), total **229 blok, 216 H2, 863 H3**. Kesemua 13 baris diverifikasi ulang dengan aturan hitung yang didokumentasikan.
+
+## Hasil gate akhir
 
 | Gate | Exit |
 |---|---:|
@@ -31,15 +82,20 @@ Laporan ini hanya memuat insiden terbaru yang sudah selesai. Insiden lama sengaj
 | `npm run audit:page-images` | 0 |
 | `npm run audit:headings` | 0 |
 
-- 594 test lulus, 0 gagal.
-- 118 halaman dibangun, 118 file HTML.
-- Audit gambar memvalidasi 103 URL hasil build, satu gambar utama per URL, unik lintas grup arsip.
-- `dist/` berada di docroot. Tidak ada build dari direktori lain.
+- **618/618 test lulus, 0 gagal**, setelah sebelumnya 6 lalu 2 test gagal.
+- **122 halaman** dibangun; audit SEO memeriksa 122 HTML / 107 canonical unik.
+- Audit blok: 320 section pada 50 halaman. Audit gambar: 107 URL, satu gambar utama per URL, unik lintas grup arsip. Audit heading: 122 halaman.
+- `dist/` berada di docroot dan berada di luar worktree OpenCode.
+
+## Yang belum diverifikasi
+
+- Status CI GitHub tidak diklaim; check run tidak dijadikan dasar klaim keberhasilan.
+- Empat aset ilustrasi lokal masih menunggu keputusan penulis (lihat poin 7).
 
 ## Checklist sebelum commit berikutnya
 
-1. `npm run build` dari `/www/wwwroot/tnvcertification`, terutama jika `dist/` masih berisi artifact lama.
-2. `npm test`, lalu `npm run check`, `npm run lint`, dan seluruh audit.
-3. Jika menyunting konten service, cek judul pada `expectedSections` dan `sectionOverrides`.
-4. Jika menyunting salah satu sisi pasangan terjemahan, cek pasangannya dalam commit yang sama.
-5. Periksa `git diff` agar tidak ada perubahan di luar file yang dimaksud.
+1. Jalankan `npm run build` dari `/www/wwwroot/tnvcertification`, bukan dari worktree.
+2. Jalankan `npm test` lebih dulu, lalu `check`, `lint`, dan keempat audit.
+3. Saat menambah halaman service Inggris, cek `expectedSections.en`, aturan `CONTENT-003`/`CONTENT-008`, id numerik yang unik, dan gambar utama yang unik.
+4. Setiap perubahan konten service wajib diikuti pembaruan `docs/service-block-h2-recap.md`.
+5. Periksa `git diff` agar tidak ada perubahan di luar berkas yang dimaksud.

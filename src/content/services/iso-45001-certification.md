@@ -1,14 +1,14 @@
 ---
 title: "ISO 45001 Occupational Health and Safety Management System Certification"
-intro: "ISO 45001 certification is an assessment of an organization's occupational health and safety management system against the requirements of ISO 45001:2018 and applicable amendments."
+intro: "ISO 45001 Occupational Health and Safety Management System Certification is an independent assessment of an organization's occupational health and safety management system against ISO 45001:2018 and applicable amendments."
 metaDescription: "Guide to ISO 45001:2018 and Amd 1:2024, OH&S management system scope, hazard identification, risk controls, worker participation, audits, and certification."
 pubDate: "2026-11-23T00:00:00Z"
 updatedDate: "2026-11-30T00:00:00Z"
 draft: false
-id: 6
+id: 11
 featuredImage:
-  src: "/images/illustrations/service-iso-45001.webp"
-  alt: "ISO 45001 occupational health and safety management system certification assesses an organization's OH&S management system."
+  src: "/images/illustrations/service-en-iso-45001.webp"
+  alt: "ISO 45001 Occupational Health and Safety Management System Certification is shown on a workplace safety certificate."
 slug: "iso-45001-certification"
 translationKey: "service-sertifikasi-iso-45001"
 lang: "en"
@@ -21,7 +21,7 @@ blocks:
     id: "hero-iso45001"
     eyebrow: "Occupational Health and Safety"
     title: "ISO 45001 Occupational Health and Safety Management System Certification"
-    description: "ISO 45001 certification is an assessment of an organization's occupational health and safety (OH&S) management system against the requirements of ISO 45001:2018 and applicable amendments."
+    description: "ISO 45001 Occupational Health and Safety Management System Certification is an independent assessment of an organization's occupational health and safety management system against ISO 45001:2018 and applicable amendments."
   - type: "content-section"
     id: "iso45001-standar-acuan"
     surface: "blue"
@@ -124,7 +124,7 @@ blocks:
     id: "iso45001-partisipasi-pekerja"
     surface: "navy"
     eyebrow: "Workforce involvement"
-    title: "Worker consultation and participation in the OH&S system"
+    title: "Worker involvement and participation in the OH&S system"
     description: "Worker participation is an important element of ISO 45001. Organizations should provide time, resources, information, and communication channels so workers can contribute without undue barriers. The level of involvement should reflect the organizational structure and applicable requirements."
     items:
       - title: "Hazard identification and risk assessment"
@@ -229,7 +229,7 @@ blocks:
     id: "iso45001-tahapan-audit"
     layout: "timeline"
     surface: "cream"
-    title: "General certification process"
+    title: "Certification process overview"
     steps:
       - title: "Application and scope definition"
         description: "The organization provides legal information, locations, worker numbers and categories, activities, processes, and the proposed system scope. The certification body reviews this information to determine eligibility and audit requirements."

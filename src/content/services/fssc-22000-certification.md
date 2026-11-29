@@ -1,14 +1,14 @@
 ---
 title: "FSSC 22000 Food Safety Management System Certification"
-intro: "FSSC 22000 certification is a food safety system assessment scheme combining ISO 22000, prerequisite programmes (PRPs) appropriate to the food chain category, and additional scheme requirements."
+intro: "FSSC 22000 Food Safety Management System Certification is an independent assessment of a food safety management scheme that combines ISO 22000, sector-appropriate prerequisite programmes, and additional scheme requirements."
 metaDescription: "Guide to FSSC 22000 Version 7: ISO 22000, sector-specific PRPs, HACCP, food defense, food fraud, unannounced audits, packaging design, and transition."
 pubDate: "2026-11-23T00:00:00Z"
 updatedDate: "2026-11-30T00:00:00Z"
 draft: false
-id: 5
+id: 10
 featuredImage:
-  src: "/images/illustrations/service-fssc-22000.webp"
-  alt: "FSSC 22000 food safety management system certification assesses a food safety system across the food chain."
+  src: "/images/illustrations/service-en-fssc-22000.webp"
+  alt: "FSSC 22000 Food Safety Management System Certification is shown on a food safety audit certificate."
 slug: "fssc-22000-certification"
 translationKey: "service-sertifikasi-fssc-22000"
 lang: "en"
@@ -21,7 +21,7 @@ blocks:
     id: "hero-fssc22000"
     eyebrow: "Food Safety Management System"
     title: "FSSC 22000 Food Safety Management System Certification"
-    description: "FSSC 22000 is a food safety management system certification scheme for organizations across the food chain. Its requirements combine ISO 22000, sector-specific prerequisite programmes, and applicable additional scheme requirements."
+    description: "FSSC 22000 Food Safety Management System Certification is an independent assessment of a food safety management scheme that combines ISO 22000, sector-appropriate prerequisite programmes, and additional scheme requirements."
   - type: "content-section"
     id: "fssc22000-pengenalan"
     layout: "editorial"
@@ -167,7 +167,7 @@ blocks:
     layout: "numbered-grid"
     surface: "white"
     eyebrow: "Assessment process"
-    title: "Typical stages towards FSSC 22000 certification"
+    title: "Certification process overview"
     description: "Certification audits are conducted by an FSSC-licensed Certification Body (CB). Audits use objective evidence and sampling; auditors do not inspect every product, record, or transaction. Certification decisions are made through a review process separate from audit activities."
     items:
       - title: "Application and scope definition"
@@ -322,7 +322,7 @@ blocks:
     id: "fssc22000-referensi"
     surface: "cream"
     eyebrow: "Official sources"
-    title: "Official references and service distinctions"
+    title: "Official references"
     description: "Use official Foundation FSSC and ISO publications and applicable scheme documents as the requirements reference. This page explains the certification process and does not replace official scheme provisions."
     items:
       - title: "FSSC scheme documents"

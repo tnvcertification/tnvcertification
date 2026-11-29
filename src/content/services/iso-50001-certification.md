@@ -1,14 +1,14 @@
 ---
 title: "ISO 50001 Energy Management System Certification"
-intro: "ISO 50001 certification is an assessment of an organization's energy management system against ISO 50001:2018 and applicable amendments."
+intro: "ISO 50001 Energy Management System Certification is an assessment of an organization's energy management system against ISO 50001:2018 and applicable amendments."
 metaDescription: "Learn about ISO 50001:2018, EnMS scope, energy reviews, SEUs, EnPIs, EnBs, data collection, audits, and maintaining certification."
 pubDate: "2026-11-23T00:00:00Z"
 updatedDate: "2026-11-30T00:00:00Z"
 draft: false
-id: 8
+id: 12
 featuredImage:
-  src: "/images/illustrations/service-iso-50001.webp"
-  alt: "ISO 50001 energy management system certification assesses an organization's energy management system."
+  src: "/images/illustrations/service-en-iso-50001.webp"
+  alt: "ISO 50001 Energy Management System Certification is shown on an energy management certificate."
 slug: "iso-50001-certification"
 translationKey: "service-sertifikasi-iso-50001"
 lang: "en"
@@ -21,7 +21,7 @@ blocks:
     id: "hero-iso50001"
     eyebrow: "Energy Management"
     title: "ISO 50001 Energy Management System Certification"
-    description: "ISO 50001 certification is an assessment of an organization's energy management system against ISO 50001:2018 and applicable amendments."
+    description: "ISO 50001 Energy Management System Certification is an assessment of an organization's energy management system against ISO 50001:2018 and applicable amendments."
   - type: "content-section"
     id: "iso50001-standar-acuan"
     surface: "blue"
@@ -227,7 +227,7 @@ blocks:
   - type: "content-section"
     id: "iso50001-proses-sertifikasi"
     surface: "navy"
-    title: "General certification process"
+    title: "Certification process overview"
     description: "Energy management system certification generally includes application, scope definition, audit planning, and assessment of EnMS implementation. Audits examine how the organization conducts energy reviews, identifies SEUs, manages EnPIs and EnBs, controls operations, and monitors performance. Findings are addressed before the certification decision. After a certificate is issued, conformity is monitored through surveillance and recertification according to the certification cycle. Detailed processes follow the standard, relevant accreditation rules, and the certification body's procedures."
   - type: "faq"
     id: "iso50001-faq"
