@@ -56,9 +56,17 @@ Masalah ini belum diperbaiki. Gate hijau tidak berarti setiap service sudah bili
   2. Jangan meminjam gambar artikel untuk halaman layanan, walaupun topiknya sama.
   3. Jalankan `npm run audit:page-images` setelah build, bukan hanya `npm test`.
 
+## Insiden 4 — judul blok ISO/IEC 27001 melanggar kontrak test
+
+- Gate: `npm test` exit 1, dengan 593 lolos dan 1 gagal: `sertifikasi-iso-iec-27001.md preserves body sections as block titles`.
+- Pesan gagal persis: `sertifikasi-iso-iec-27001.md: missing block title "Proses sertifikasi secara umum"`.
+- Penyebab: commit `09dabdb` memperluas konten service ISO/IEC 27001 dan mengganti judul blok `howto` menjadi `Tahapan audit sertifikasi ISO/IEC 27001` serta judul `link-grid` menjadi `Standar dan referensi resmi`. Kontrak `expectedSections.id` pada `tests/service-content-frontmatter.test.mjs` mensyaratkan judul persis `Proses sertifikasi secara umum` dan `Referensi resmi`.
+- Perbaikan: kedua judul dikembalikan persis sesuai kontrak. Isi blok yang diperluas tidak dihapus.
+- Pencegahan: sama seperti insiden 1. Setiap perluasan service wajib diikuti `npm test`, dan semua judul dalam `expectedSections` harus diperiksa, bukan hanya yang pertama ditemukan.
+
 ## Hasil gate akhir
 
-Dijalankan ulang dari `/www/wwwroot/tnvcertification` pada `main` `4a4af93`, setelah PR #45 masuk ke `upstream/main` dan perluasan ISO 14001:2026 selesai:
+Dijalankan ulang dari `/www/wwwroot/tnvcertification` pada `main` `09dabdb`, setelah insiden 4 diperbaiki dan PR #46 serta #47 masuk ke `upstream/main`:
 
 | Gate | Exit |
 |---|---:|
