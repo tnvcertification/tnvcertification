@@ -10,8 +10,38 @@ Rekap dibuat 2026-11-29 dari 8 entri di `src/content/services/`. Tabel di bawah 
 - Dua entri published berikutnya yang paling ringan adalah ISO 45001 (611 kata) dan ISO/IEC 27001 (612 kata).
 - Entri paling kaya adalah FSSC 22000: 17 blok, 16 H2, 62 H3, dan 2.263 kata isi di luar `hero`.
 - Total seluruh entri: 73 blok, 65 H2 konten, dan 185 H3 konten.
+- Dari standar dan layanan yang terdokumentasi sebagai kandidat, hanya 7 yang sudah punya entri service: ISO 9001, ISO 14001, ISO 45001, ISO/IEC 27001, ISO 50001, FSSC 22000, dan CSMS (draft). Sebanyak 12 standar atau skema tercatat **belum dibuat**; rincinya ada di bagian berikutnya.
 
 Jika yang dicari adalah entri published dengan isi paling sedikit, lihat baris 2 sampai 5. Baris 1 adalah draft dan tidak dipublikasikan.
+
+## Layanan yang belum dibuat
+
+Daftar ini menjawab pertanyaan "layanan apa saja yang belum dibuat". Sumbernya adalah dokumentasi perencanaan, bukan daftar persetujuan layanan. Suatu standar atau skema masuk daftar jika disebut sebagai kandidat layanan di dokumentasi tetapi tidak ada berkas entri di `src/content/services/`.
+
+Sumber pembanding:
+
+- `docs/service-taxonomy-design.md` bagian 3 dan `src/data/certification-schemes.ts`: 12 skema kandidat.
+- `docs/sub-menu-certification.md`: 15 submenu referensi sertifikasi.
+- `docs/service-catalog.md`: CSMS sebagai layanan terencana.
+
+| # | Standar atau layanan | ID katalog internal | Sumber dokumentasi | Catatan |
+|---:|---|---|---|---|
+| 1 | ISO 22000 | `iso-22000` | Taksonomi bagian 3; submenu | **Belum dibuat.** Berbeda dengan FSSC 22000 yang sudah punya entri. |
+| 2 | ISO 37001 | `iso-37001` | Taksonomi bagian 3 | **Belum dibuat.** |
+| 3 | ISO 22301 | `iso-22301` | Taksonomi bagian 3 | **Belum dibuat.** |
+| 4 | ISO 13485 | `iso-13485` | Taksonomi bagian 3; submenu | **Belum dibuat.** |
+| 5 | ISO/IEC 20000-1 | `iso-iec-20000-1` | Taksonomi bagian 3; submenu | **Belum dibuat.** |
+| 6 | ISO/IEC 27701 | `iso-iec-27701` | Taksonomi bagian 3 | **Belum dibuat.** |
+| 7 | ISO/IEC 42001 | `iso-iec-42001` | Taksonomi bagian 3 | **Belum dibuat.** |
+| 8 | IATF 16949 | Tidak ada | Submenu | **Belum dibuat.** |
+| 9 | ISO/IEC 17025 | Tidak ada | Submenu | **Belum dibuat.** Submenu memosisikannya sebagai akreditasi laboratorium, bukan sertifikasi sistem manajemen generik. |
+| 10 | AS 9100 / EN 9100 series | Tidak ada | Submenu | **Belum dibuat.** |
+| 11 | SA8000 | Tidak ada | Submenu | **Belum dibuat.** |
+| 12 | ISO 15189 | Tidak ada | Submenu | **Belum dibuat.** Submenu memosisikannya sebagai akreditasi laboratorium medis. |
+
+Kasus khusus: **ISO 31000** memang tercantum di `docs/sub-menu-certification.md`, tetapi dokumen yang sama menyatakan standar itu adalah pedoman manajemen risiko dan bukan standar sertifikasi. Karena itu ISO 31000 tidak dihitung sebagai layanan yang "belum dibuat" dan tidak seharusnya dibuatkan halaman sertifikasi.
+
+Catatan status: semua skema pada tabel masih berstatus `planned` di `src/data/certification-schemes.ts`, dengan `edition: null` dan catatan verifikasi. Kata **belum dibuat** di sini hanya berarti belum ada entri konten service, bukan rekomendasi untuk langsung membuat atau mempublikasikan halaman. Sebelum entri dibuat, edisi, cakupan akreditasi, otorisasi, dan model layanan harus diverifikasi sesuai `docs/service-taxonomy-design.md`.
 
 ## Cara menghitung
 
@@ -42,4 +72,7 @@ Jika yang dicari adalah entri published dengan isi paling sedikit, lihat baris 2
 - `src/content/services/*.md`
 - `src/content.config.ts` untuk tipe blok yang didukung
 - `src/lib/content-validation.ts` untuk aturan turunan H1/H2/H3
+- `docs/service-taxonomy-design.md` dan `src/data/certification-schemes.ts` untuk daftar skema kandidat
+- `docs/sub-menu-certification.md` untuk daftar submenu sertifikasi
+- `docs/service-catalog.md` untuk layanan CSMS yang direncanakan
 - Hasil build di `dist/services/` tidak dipakai sebagai dasar tabel ini, karena tabel mengukur isi frontmatter sumber
