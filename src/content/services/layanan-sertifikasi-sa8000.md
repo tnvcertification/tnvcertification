@@ -8,7 +8,7 @@ draft: false
 id: 36
 featuredImage:
   src: "/images/illustrations/service-sa8000.webp"
-  alt: "Layanan Sertifikasi SA8000:2026 adalah penilaian tanggung jawab sosial dan perlindungan hak pekerja."
+  alt: "Layanan Sertifikasi SA8000:2026 untuk Pekerjaan Layak adalah ilustrasi hak pekerja dan kondisi kerja layak."
 slug: "layanan-sertifikasi-sa8000"
 translationKey: "service-sa8000-2026"
 lang: "id"
