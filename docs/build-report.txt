@@ -74,6 +74,12 @@ Yang terkena: `fssc-22000-certification.md`, `iso-45001-certification.md`, `iso-
 - ISO 22000, ISO 37001, dan ISO 22301 sudah punya entri service, tetapi `src/data/certification-schemes.ts` masih mencatat `status: "planned"` dan `edition: null` untuk ketiganya.
 - Ini dicatat sebagai ketidaksesuaian, bukan diperbaiki diam-diam. Penulis perlu memutuskan apakah status katalog harus diperbarui setelah edisi, akreditasi, dan otorisasi diverifikasi.
 
+### 10. Build final sempat gagal karena PATH
+
+- Perintah build terakhir awalnya exit `127` dengan pesan `pnpm: command not found` pada `prebuild` (`pnpm images:illustrations`).
+- Penyebabnya: shim `pnpm` berada di `/tmp/opencode/bin`, tetapi variabel `PATH` pada pemanggilan shell itu tidak menyertakan direktori tersebut. Test dan gate sebelumnya lolos karena menjalankan `export PATH=/tmp/opencode/bin:$PATH`.
+- Setelah `PATH` dikembalikan, build exit `0`, 131 halaman, `dist/` dan sitemap lengkap. Gate final diulang dengan hasil sama. Tidak ada perubahan kode atau konfigurasi yang diperlukan.
+
 ## Hasil gate akhir pada `81cb5df`
 
 | Gate | Exit |
