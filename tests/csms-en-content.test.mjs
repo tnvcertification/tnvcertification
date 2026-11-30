@@ -76,7 +76,8 @@ const enService = parseYaml(enServiceRaw.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[
 test("CSMS service language variants are published", () => {
   assert.equal(idService.draft, false);
   assert.equal(enService.draft, false);
-  assert.equal(idService.slug, enService.slug);
+  assert.notEqual(idService.slug, enService.slug);
+  assert.equal(enService.slug, "contractor-safety-management-system-assessment");
   assert.equal(idService.translationKey, enService.translationKey);
   assert.equal(enService.lang, "en");
   assert.ok(enService.intro.startsWith(`${enService.title} is`));
