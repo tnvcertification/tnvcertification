@@ -11,8 +11,8 @@ Rekap diperbarui 2026-11-30 dari 35 entri di `src/content/services/` setelah pub
 - Dua entri IATF 16949 yang ditambahkan upstream sebagai draft kini dipublikasikan: 12 blok, 11 H2, dan 46 H3 per entri, dengan 1.657 kata (ID) serta 1.701 kata (EN) di luar `hero`.
 - Peringkat kata rinci pada tabel berikut masih merekap 31 entri sebelum penambahan AS9100 / EN9100 dan SA8000; empat entri baru ditampilkan terpisah di bagian tambahan terbaru dan belum dimasukkan ke urutan kata.
 - Entri paling kaya adalah `3 · Sertifikasi Sistem Manajemen Lingkungan ISO 14001:2026`: 20 blok, 19 H2, 85 H3, dan 4.178 kata isi di luar `hero`.
-- Dua entri AS9100 / EN9100 masing-masing memiliki 11 blok, 10 H2, dan 34 H3. Dua entri SA8000:2026 masing-masing memiliki 12 blok, 11 H2, dan 50 H3.
-- Total seluruh entri: 539 blok, 504 H2 konten, dan 1.921 H3 konten.
+- Dua entri AS9100 / EN9100 masing-masing memiliki 11 blok, 10 H2, dan 34 H3. Dua entri SA8000:2026 masing-masing memiliki 12 blok, 11 H2, dan 51 H3.
+- Total seluruh entri: 539 blok, 504 H2 konten, dan 1.923 H3 konten.
 - Seluruh 35 entri kini published, mencakup ISO 9001, ISO 14001, ISO 45001, ISO/IEC 27001, ISO 50001, FSSC 22000, ISO 22000, ISO 37001, ISO 22301, ISO 13485, ISO/IEC 20000-1, ISO/IEC 27701, ISO/IEC 42001, IATF 16949, AS9100 / EN9100, SA8000, CSMS, dan SMK3. Dua standar atau skema belum memiliki entri konten; rincinya ada di bagian berikutnya.
 
 Jika yang dicari adalah entri dengan isi paling sedikit, lihat baris 1 sampai 4. CSMS masih jauh lebih ringan daripada entri lain dan menjadi kandidat utama untuk diperluas.
@@ -50,7 +50,7 @@ Catatan status: enam skema yang sudah memiliki entri tetapi masih berstatus `pla
 
 | Entri | Bahasa | Status | Blok | H2 | H3 |
 |---|---|---|---:|---:|---:|
-| `36 · Layanan Sertifikasi SA8000:2026 untuk Pekerjaan Layak · layanan-sertifikasi-sa8000.md` | id | published | 12 | 11 | 50 |
+| `36 · Layanan Sertifikasi SA8000:2026 untuk Pekerjaan Layak · layanan-sertifikasi-sa8000.md` | id | published | 12 | 11 | 51 |
 | `37 · SA8000:2026 Certification Services for Decent Work · sa8000-certification-services.md` | en | published | 12 | 11 | 50 |
 
 ## Cara menghitung
