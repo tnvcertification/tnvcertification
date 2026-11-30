@@ -81,6 +81,12 @@ Yang terkena: `fssc-22000-certification.md`, `iso-45001-certification.md`, `iso-
 - Penyebabnya: shim `pnpm` berada di `/tmp/opencode/bin`, tetapi variabel `PATH` pada pemanggilan shell itu tidak menyertakan direktori tersebut. Test dan gate sebelumnya lolos karena menjalankan `export PATH=/tmp/opencode/bin:$PATH`.
 - Setelah `PATH` dikembalikan, build exit `0`, 131 halaman, `dist/` dan sitemap lengkap. Gate final diulang dengan hasil sama. Tidak ada perubahan kode atau konfigurasi yang diperlukan.
 
+### 11. Aset WebP dan manifest ISO 13485 belum ikut saat master SVG ditambahkan
+
+- Commit `149bcf4`, `7728629`, dan `b49f51f` menambahkan master SVG serta pendaftaran aset, tetapi belum menyertakan `public/images/illustrations/service-iso-13485.webp`, `public/images/illustrations/service-en-iso-13485.webp`, dan dua entri pada `assets/illustrations/webp-conversion-manifest.json`.
+- `prebuild` (`pnpm images:illustrations`) membangkitkan keduanya saat gate dijalankan, sehingga `git status` menjadi kotor. Hash SHA-256 berkas hasil sesuai dengan entri manifest.
+- Kedua berkas WebP dan pembaruan manifest kini di-commit agar tree bersih dan hasil build dapat direproduksi. Master SVG tidak diubah.
+
 ## Hasil gate akhir pada `10197e2`
 
 | Gate | Exit |
