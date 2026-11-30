@@ -62,7 +62,7 @@ Setiap submenu/accordion memiliki referensi tersendiri. Sumber primer digunakan 
 - **Kompetitor:** [NQA Indonesia — Standards](https://www.nqa.com/en-id/certification/standards) (layanan aerospace, AS9100/AS9110/AS9120); [SGS — Certification Process](https://www.sgs.com/en-gb/our-company/about-sgs/sgs-in-united-kingdom/your-certification-process-explained) (layanan aerospace).
 
 ### SA8000:2026 — Referensi (ditinjau 30 November 2026)
-- **Pemilik standar:** [Social Accountability International — SA8000 Standard](https://sa-intl.org/programs/sa8000/) (tujuh prinsip pekerjaan layak dan sepuluh kriteria sistem manajemen).
+- **Pemilik standar:** [Social Accountability International — SA8000 Standard](https://sa-intl.org/programs/sa8000/) (tujuh prinsip pekerjaan layak dan sepuluh kriteria sistem manajemen); [SA8000:2026 Standard](https://sa-intl.org/resources/sa8000-standard/) (edisi aktif dan teks standar resmi).
 - **Transisi edisi:** [SAI — Certification Program Timeline](https://sa-intl.org/sa8000-certification-program-timeline/) (jadwal transisi SA8000:2014 ke SA8000:2026; diperbarui 16 Oktober 2026).
 - **Akreditasi dan otorisasi CAB:** [SAAS — Accredited Conformity Assessment Bodies](https://sa-intl.org/resources/sa8000-accredited-conformity-assessment-bodies/) (hanya CAB yang tercantum dengan status akreditasi valid dan ruang lingkup relevan yang dapat menerbitkan sertifikat SA8000 yang diakui).
 - **Proses organisasi:** [SAI — Certification: Getting Started](https://sa-intl.org/resources/sa8000-getting-started/) (registrasi SAI Database, self-assessment, dan pemilihan CAB).
