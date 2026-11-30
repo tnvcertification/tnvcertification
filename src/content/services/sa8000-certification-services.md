@@ -1,6 +1,6 @@
 ---
 title: "SA8000:2026 Certification Services for Decent Work"
-intro: "SA8000:2026 Certification Services for Decent Work provide information and administrative application facilitation for organizations seeking social accountability certification through a conformity assessment body accredited by SAAS."
+intro: "SA8000:2026 Certification Services for Decent Work is an information and administrative application facilitation service for organizations seeking social accountability certification through a conformity assessment body accredited by SAAS."
 metaDescription: "Understand SA8000:2026, decent work principles, worker rights, management systems, implementation evidence, the SA8000:2014 transition, and certification through a SAAS-accredited CAB."
 pubDate: "2026-11-30T00:00:00Z"
 updatedDate: "2026-11-30T00:00:00Z"
@@ -8,7 +8,7 @@ draft: false
 id: 37
 featuredImage:
   src: "/images/illustrations/service-en-sa8000.webp"
-  alt: "SA8000:2026 Certification Services for Decent Work are illustrated by social accountability and worker protection."
+  alt: "SA8000:2026 Certification Services for Decent Work is illustrated by worker rights and decent working conditions."
 slug: "sa8000-certification-services"
 translationKey: "service-sa8000-2026"
 lang: "en"
