@@ -271,6 +271,9 @@ const trainingScheduleSchema = z.object({
   timezone: z.string().optional(),
   locationType: z.enum(["offline", "online", "hybrid"]).optional(),
   venueId: z.enum(trainingVenueIds).optional(),
+  venue: z.never().optional(),
+  city: z.never().optional(),
+  province: z.never().optional(),
   registrationStatus: z
     .enum(["open", "closed", "full", "cancelled"])
     .optional(),
