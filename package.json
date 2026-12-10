@@ -21,6 +21,7 @@
     "audit:headings": "node scripts/audit-heading-hierarchy.mjs",
     "validate:changed": "node --import tsx scripts/validate-changed-content.mjs",
     "images:illustrations": "node scripts/convert-illustrations.mjs",
+    "image:webp": "node scripts/convert-image-to-webp.mjs",
     "predev": "pnpm images:illustrations",
     "prebuild": "pnpm images:illustrations"
   },
