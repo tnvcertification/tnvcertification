@@ -48,7 +48,7 @@ if (entry.data.serviceId && !matchedService) {
 const relatedServices = matchedService
   ? [{ name: matchedService.data.title, description: matchedService.data.intro, path: servicePath(matchedService.data) }]  : [];
 const footerDescription = matchedService
-  ? siteSettings.footer.serviceDescription(matchedService.data.title)
+  ? siteSettings.footer.serviceDescription(matchedService.data.title, lang)
   : undefined;
 const publishedTrainings = await getCollection("training", ({ data }) => data.draft !== true && data.lang === lang);
 const relatedCourses = (entry.data.relatedTrainingSlugs ?? []).map((slug) => {
