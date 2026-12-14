@@ -12,7 +12,7 @@ draft: false
 categoryIds:
   - quality-management
 featuredImage:
-  src: /images/illustrations/service-en-iatf-16949.webp
+  src: /images/illustrations/article-en-automotive-quality.svg
   alt: Automotive Quality Management System is a framework for controlling product
     and process quality in the automotive industry.
 slug: automotive-quality-management-system

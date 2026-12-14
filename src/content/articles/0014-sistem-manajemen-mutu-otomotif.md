@@ -12,7 +12,7 @@ draft: false
 categoryIds:
   - quality-management
 featuredImage:
-  src: /images/illustrations/service-iatf-16949.webp
+  src: /images/illustrations/article-automotive-quality.svg
   alt: Sistem Manajemen Mutu Otomotif adalah kerangka pengendalian mutu produk dan
     proses industri otomotif.
 slug: sistem-manajemen-mutu-otomotif
