@@ -5,17 +5,20 @@ translationKey: article.what-is-a-csms-audit
 title: What Is a CSMS Audit? Definition, Process, and Assessment Criteria
 metaDescription: A CSMS audit assesses contractor safety management capability, risk controls,
   readiness, and OHS performance throughout the work lifecycle.
-intro: >-
-  What Is a CSMS Audit? Definition, Process, and Assessment Criteria is an assessment of a contractor’s safety management system to determine whether its policies, competence, and OHS risk controls meet client requirements and the risks of the work to be performed.
+intro: What Is a CSMS Audit? Definition, Process, and Assessment Criteria is an assessment of a
+  contractor’s safety management system to determine whether its policies, competence, and OHS risk
+  controls meet client requirements and the risks of the work to be performed.
 featuredImage:
-  src: /images/illustrations/article-en-csms-audit.svg
-  alt: "What Is a CSMS Audit? Definition, Process, and Assessment Criteria is an assessment of contractor safety controls."
+  src: /images/illustrations/article-en-csms-audit.webp
+  alt: What Is a CSMS Audit? Definition, Process, and Assessment Criteria is an assessment of
+    contractor safety controls.
 blocks:
   - type: hero
     id: hero-what-is-a-csms-audit
     title: What Is a CSMS Audit? Definition, Process, and Assessment Criteria
-    description: >-
-      What Is a CSMS Audit? Definition, Process, and Assessment Criteria is an assessment of a contractor’s safety management system to determine whether its policies, competence, and OHS risk controls meet client requirements and the risks of the work to be performed.
+    description: What Is a CSMS Audit? Definition, Process, and Assessment Criteria is an assessment of
+      a contractor’s safety management system to determine whether its policies, competence, and OHS
+      risk controls meet client requirements and the risks of the work to be performed.
   - type: content-section
     id: bagian-1-audit-csms-en
     title: Meaning of a CSMS Audit
@@ -77,26 +80,23 @@ blocks:
         level: 3
         text: Prequalification assessment
       - type: paragraph
-        text: At the prequalification assessment stage, the organization should define responsibilities,
-          examine implementation evidence, and confirm that the process reflects work risks and
-          applicable requirements. Assessment should consider both records and actual conditions,
-          not assumptions.
+        text: At prequalification, the auditor compares the contractor’s work portfolio, incident history,
+          key-person competence, and tender-specific controls. Evidence unrelated to the proposed
+          work should be separated from evidence that determines initial eligibility.
       - type: heading
         level: 3
         text: Pre-mobilization verification
       - type: paragraph
-        text: At the pre-mobilization verification stage, the organization should define responsibilities,
-          examine implementation evidence, and confirm that the process reflects work risks and
-          applicable requirements. Assessment should consider both records and actual conditions,
-          not assumptions.
+        text: "Pre-mobilization verification should answer whether the safety plan is ready for the site:
+          people are appointed, permits are available, equipment is inspected, and emergency actions
+          have been tested. Open findings need an owner and deadline before work starts."
       - type: heading
         level: 3
         text: Periodic contract monitoring
       - type: paragraph
-        text: At the periodic contract monitoring stage, the organization should define responsibilities,
-          examine implementation evidence, and confirm that the process reflects work risks and
-          applicable requirements. Assessment should consider both records and actual conditions,
-          not assumptions.
+        text: Periodic audits examine changed conditions, compliance with the work plan, incident trends,
+          and the effectiveness of earlier actions. Audit frequency should increase when work
+          changes, an incident occurs, or indicators show weakening controls.
   - type: content-section
     id: bagian-4-audit-csms-en
     title: Principles of an Objective Audit
@@ -105,26 +105,23 @@ blocks:
         level: 3
         text: Risk-based approach
       - type: paragraph
-        text: At the risk-based approach stage, the organization should define responsibilities, examine
-          implementation evidence, and confirm that the process reflects work risks and applicable
-          requirements. Assessment should consider both records and actual conditions, not
-          assumptions.
+        text: A risk-based approach prioritizes hazards with the greatest consequence and credible failure
+          potential rather than distributing audit time evenly. Risk matrices, event history, and
+          method changes should determine the sample.
       - type: heading
         level: 3
         text: Transparent assessment criteria
       - type: paragraph
-        text: At the transparent assessment criteria stage, the organization should define responsibilities,
-          examine implementation evidence, and confirm that the process reflects work risks and
-          applicable requirements. Assessment should consider both records and actual conditions,
-          not assumptions.
+        text: Transparent criteria translate contract requirements into questions answerable with evidence,
+          such as who may stop work and which record proves an inspection occurred. Criteria should
+          also identify critical conditions that cannot be hidden by an average score.
       - type: heading
         level: 3
         text: Objective evidence and auditor impartiality
       - type: paragraph
-        text: At the objective evidence and auditor impartiality stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: Objective evidence comes from cross-interviews, observation, records, and tracing a selected
+          sample to the workplace. Auditors should record evidence sources and remain independent
+          from people who designed or operate the controls being assessed.
   - type: content-section
     id: bagian-5-audit-csms-en
     title: Preparing a CSMS Audit
@@ -133,26 +130,23 @@ blocks:
         level: 3
         text: Defining objectives and scope
       - type: paragraph
-        text: At the defining objectives and scope stage, the organization should define responsibilities,
-          examine implementation evidence, and confirm that the process reflects work risks and
-          applicable requirements. Assessment should consider both records and actual conditions,
-          not assumptions.
+        text: The objective and scope define the work unit, period, locations, contractor, subcontractors,
+          and requirements to be tested. Without these boundaries, an audit can mix head-office
+          capability with the actual project condition.
       - type: heading
         level: 3
         text: Reviewing contractor risk profiles
       - type: paragraph
-        text: At the reviewing contractor risk profiles stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: The contractor risk profile considers the work type, energy and equipment, worker exposure,
+          site environment, and reliance on subcontractors. It determines auditor competence, sample
+          depth, and the critical controls that must be observed.
       - type: heading
         level: 3
         text: Audit planning and team competence
       - type: paragraph
-        text: At the audit planning and team competence stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: The audit plan sets the sequence of interviews, document review, field observation, decision
+          criteria, and team competence. Auditors who understand construction, permit-to-work, or
+          high-energy operations can evaluate evidence more precisely.
   - type: content-section
     id: bagian-6-audit-csms-en
     title: Documents and Records to Examine
@@ -161,26 +155,23 @@ blocks:
         level: 3
         text: OHS policy and governance
       - type: paragraph
-        text: At the ohs policy and governance stage, the organization should define responsibilities,
-          examine implementation evidence, and confirm that the process reflects work risks and
-          applicable requirements. Assessment should consider both records and actual conditions,
-          not assumptions.
+        text: Governance is assessed through authority, resource allocation, escalation routes, and evidence
+          that leadership reviews OHS performance. A general commitment without decisions or
+          resources does not demonstrate an operating control.
       - type: heading
         level: 3
         text: Hazard identification and risk controls
       - type: paragraph
-        text: At the hazard identification and risk controls stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: Hazard identification should trace each activity to a control, owner, and field verification.
+          The auditor can select one high-risk task and trace its JSA, permit, briefing, inspection,
+          and response when conditions change.
       - type: heading
         level: 3
         text: Competence, inspections, and incident records
       - type: paragraph
-        text: At the competence, inspections, and incident records stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: Competence, inspection, near-miss, and incident records should be read together to determine
+          whether the organization learns from deviations. Complete records that produce no action
+          or control change indicate a system weakness.
   - type: content-section
     id: bagian-7-audit-csms-en
     title: Interviews and Field Observations
@@ -189,26 +180,23 @@ blocks:
         level: 3
         text: Opening meeting
       - type: paragraph
-        text: At the opening meeting stage, the organization should define responsibilities, examine
-          implementation evidence, and confirm that the process reflects work risks and applicable
-          requirements. Assessment should consider both records and actual conditions, not
-          assumptions.
+        text: The opening meeting confirms the objective, method, schedule, escorts, access rules, and how
+          dangerous conditions will be handled. This prevents disagreement when evidence is
+          requested or an observation must pause for safety.
       - type: heading
         level: 3
         text: Interviewing leaders, supervisors, and workers
       - type: paragraph
-        text: At the interviewing leaders, supervisors, and workers stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: Interviews with leaders, supervisors, and workers should produce consistent answers about
+          major hazards, authority limits, and actions during change. Differences should guide
+          further sampling rather than being treated automatically as individual failure.
       - type: heading
         level: 3
         text: Observing work practices
       - type: paragraph
-        text: At the observing work practices stage, the organization should define responsibilities,
-          examine implementation evidence, and confirm that the process reflects work risks and
-          applicable requirements. Assessment should consider both records and actual conditions,
-          not assumptions.
+        text: Field observation compares written procedures with actual behavior, equipment condition,
+          housekeeping, PPE use, communication, and area controls. Notes should identify the
+          location, activity, time, and risk consequence so they can be verified.
   - type: content-section
     id: bagian-8-audit-csms-en
     title: Testing Critical Risk Controls
@@ -217,26 +205,23 @@ blocks:
         level: 3
         text: High-risk work and permit-to-work
       - type: paragraph
-        text: At the high-risk work and permit-to-work stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: High-risk work requires evidence that the permit, competence, area limits, and stop-work
+          criteria were approved before activity began. The auditor should test one permit against
+          site conditions, not only inspect a signed form.
       - type: heading
         level: 3
         text: Energy isolation, confined spaces, and work at height
       - type: paragraph
-        text: At the energy isolation, confined spaces, and work at height stage, the organization should
-          define responsibilities, examine implementation evidence, and confirm that the process
-          reflects work risks and applicable requirements. Assessment should consider both records
-          and actual conditions, not assumptions.
+        text: Energy isolation, confined-space, and work-at-height controls are tested through energy lists,
+          zero-energy verification, rescue plans, access checks, and supervision. Training records
+          alone do not prove effective control on a specific task.
       - type: heading
         level: 3
         text: Emergency readiness and subcontractors
       - type: paragraph
-        text: At the emergency readiness and subcontractors stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: Emergency readiness is assessed through credible scenarios, response time, equipment access,
+          communication, and coordination with the site owner. For subcontractors, the auditor
+          traces whether the same requirements are passed on, understood, and monitored.
   - type: content-section
     id: bagian-9-audit-csms-en
     title: Scoring and Finding Classification
@@ -245,26 +230,23 @@ blocks:
         level: 3
         text: Indicators and scoring weights
       - type: paragraph
-        text: At the indicators and scoring weights stage, the organization should define responsibilities,
-          examine implementation evidence, and confirm that the process reflects work risks and
-          applicable requirements. Assessment should consider both records and actual conditions,
-          not assumptions.
+        text: Indicators and weights should distinguish basic controls, critical controls, and performance
+          outcomes. A failure in energy isolation or emergency readiness should not be hidden by
+          strong administrative training scores.
       - type: heading
         level: 3
         text: Evidence-based findings
       - type: paragraph
-        text: At the evidence-based findings stage, the organization should define responsibilities, examine
-          implementation evidence, and confirm that the process reflects work risks and applicable
-          requirements. Assessment should consider both records and actual conditions, not
-          assumptions.
+        text: Findings state the requirement, evidence, location, condition, and resulting risk. This allows
+          the contractor to understand the control gap without receiving a conclusion that is only
+          an auditor opinion.
       - type: heading
         level: 3
         text: Requirements that are not applicable
       - type: paragraph
-        text: At the requirements that are not applicable stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: A non-applicable requirement needs a scope-based reason and the required approval. Marking
+          difficult items as not applicable without analysing the work removes risk from the
+          assessment.
   - type: content-section
     id: bagian-10-audit-csms-en
     title: Audit Reporting and Corrective Action
@@ -273,26 +255,23 @@ blocks:
         level: 3
         text: Audit report content
       - type: paragraph
-        text: At the audit report content stage, the organization should define responsibilities, examine
-          implementation evidence, and confirm that the process reflects work risks and applicable
-          requirements. Assessment should consider both records and actual conditions, not
-          assumptions.
+        text: The audit report records scope, method, key evidence, findings, risk classification,
+          conclusion, and limitations. A report containing only a score cannot support a sound
+          mobilization or remediation decision.
       - type: heading
         level: 3
         text: Root cause analysis and action planning
       - type: paragraph
-        text: At the root cause analysis and action planning stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: Root-cause analysis distinguishes a momentary behaviour failure from system weaknesses such as
+          production pressure, permit design, supervisor competence, or equipment procurement. The
+          action plan then assigns an owner, deadline, completion evidence, and verification method.
       - type: heading
         level: 3
         text: Effectiveness verification
       - type: paragraph
-        text: At the effectiveness verification stage, the organization should define responsibilities,
-          examine implementation evidence, and confirm that the process reflects work risks and
-          applicable requirements. Assessment should consider both records and actual conditions,
-          not assumptions.
+        text: Effectiveness is checked with evidence after the change operates, such as repeat observation,
+          inspection trends, or permit testing on similar work. Closing a finding because a document
+          was revised does not prove the risk was reduced.
   - type: content-section
     id: bagian-11-audit-csms-en
     title: Performance Indicators and Contract Monitoring
@@ -301,26 +280,24 @@ blocks:
         level: 3
         text: Leading and lagging indicators
       - type: paragraph
-        text: At the leading and lagging indicators stage, the organization should define responsibilities,
-          examine implementation evidence, and confirm that the process reflects work risks and
-          applicable requirements. Assessment should consider both records and actual conditions,
-          not assumptions.
+        text: Leading indicators such as inspection completion, briefing quality, action closure, and
+          near-miss reporting show conditions before an incident. Lagging indicators such as injury,
+          damage, or spill show outcomes; both are needed because low numbers can conceal poor
+          reporting.
       - type: heading
         level: 3
         text: Trend analysis and incident learning
       - type: paragraph
-        text: At the trend analysis and incident learning stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: Trend analysis groups events by activity, location, shift, subcontractor, and cause. A
+          recurring pattern should trigger a control change or resource decision, not only another
+          reminder to workers.
       - type: heading
         level: 3
         text: Change management and simultaneous operations
       - type: paragraph
-        text: At the change management and simultaneous operations stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: Change control assesses the effect of schedule, design, equipment, people, and simultaneous
+          operations on risk. Approval should be visible in revised plans, contractor coordination,
+          and the briefing before work resumes.
   - type: content-section
     id: bagian-12-audit-csms-en
     title: Common CSMS Audit Mistakes
@@ -329,26 +306,23 @@ blocks:
         level: 3
         text: Document checks without field verification
       - type: paragraph
-        text: At the document checks without field verification stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: Document checks without field verification can miss blocked access, unguarded equipment, or
+          permits that workers do not understand. Audit sampling must connect records to the
+          activity and actual conditions.
       - type: heading
         level: 3
         text: Generic checklists without risk analysis
       - type: paragraph
-        text: At the generic checklists without risk analysis stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: A generic checklist misses the difference between excavation, lifting, confined-space, and
+          electrical work. Questions should include risk triggers that change with the work profile
+          and client requirements.
       - type: heading
         level: 3
         text: High scores that hide critical findings
       - type: paragraph
-        text: At the high scores that hide critical findings stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: A high score can hide a critical finding when weights have no escalation rule. The scheme
+          should identify conditions requiring work stoppage, restricted mobilization, or management
+          risk approval.
   - type: content-section
     id: bagian-13-audit-csms-en
     title: Building a Sustainable CSMS Programme
@@ -357,26 +331,23 @@ blocks:
         level: 3
         text: Integrating CSMS into procurement and contracts
       - type: paragraph
-        text: At the integrating csms into procurement and contracts stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: CSMS should connect prequalification, contract clauses, induction, mobilization approval, and
+          supplier review so safety requirements do not stop at the tender form. Each stage needs
+          visible ownership in the approval flow and decision records.
       - type: heading
         level: 3
         text: Auditor and client competence
       - type: paragraph
-        text: At the auditor and client competence stage, the organization should define responsibilities,
-          examine implementation evidence, and confirm that the process reflects work risks and
-          applicable requirements. Assessment should consider both records and actual conditions,
-          not assumptions.
+        text: Auditor and client competence includes technical risk, audit method, evidence evaluation, and
+          fair decision-making. Training should be supported by case calibration and report review
+          so different assessors apply criteria consistently.
       - type: heading
         level: 3
         text: Continual evaluation and improvement
       - type: paragraph
-        text: At the continual evaluation and improvement stage, the organization should define
-          responsibilities, examine implementation evidence, and confirm that the process reflects
-          work risks and applicable requirements. Assessment should consider both records and actual
-          conditions, not assumptions.
+        text: Continual evaluation links audit results to changed requirements, incident trends, contractor
+          performance, and project learning. A mature programme updates criteria under control
+          without losing the rationale for each change.
   - type: faq
     id: faq-audit-csms-en
     items:

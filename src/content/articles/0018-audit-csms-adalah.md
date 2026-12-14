@@ -5,17 +5,22 @@ translationKey: article.what-is-a-csms-audit
 title: "Audit CSMS Adalah: Pengertian, Tahapan, dan Kriteria Penilaian"
 metaDescription: Audit CSMS adalah penilaian sistem keselamatan kontraktor untuk mengevaluasi
   kesiapan, pengendalian risiko K3, dan kinerja pekerjaan.
-intro: >-
-  Audit CSMS Adalah: Pengertian, Tahapan, dan Kriteria Penilaian adalah proses penilaian sistem manajemen keselamatan kontraktor untuk memastikan kebijakan, kompetensi, dan pengendalian risiko K3 sesuai dengan persyaratan pemilik pekerjaan serta risiko aktivitas yang akan dilaksanakan.
+intro: "Audit CSMS Adalah: Pengertian, Tahapan, dan Kriteria Penilaian adalah proses penilaian
+  sistem manajemen keselamatan kontraktor untuk memastikan kebijakan, kompetensi, dan pengendalian
+  risiko K3 sesuai dengan persyaratan pemilik pekerjaan serta risiko aktivitas yang akan
+  dilaksanakan."
 featuredImage:
-  src: /images/illustrations/article-csms-audit.svg
-  alt: "Audit CSMS Adalah: Pengertian, Tahapan, dan Kriteria Penilaian adalah penilaian pengendalian keselamatan kontraktor."
+  src: /images/illustrations/article-csms-audit.webp
+  alt: "Audit CSMS Adalah: Pengertian, Tahapan, dan Kriteria Penilaian adalah penilaian pengendalian
+    keselamatan kontraktor."
 blocks:
   - type: hero
     id: hero-audit-csms-adalah
     title: "Audit CSMS Adalah: Pengertian, Tahapan, dan Kriteria Penilaian"
-    description: >-
-      Audit CSMS Adalah: Pengertian, Tahapan, dan Kriteria Penilaian adalah proses penilaian sistem manajemen keselamatan kontraktor untuk memastikan kebijakan, kompetensi, dan pengendalian risiko K3 sesuai dengan persyaratan pemilik pekerjaan serta risiko aktivitas yang akan dilaksanakan.
+    description: "Audit CSMS Adalah: Pengertian, Tahapan, dan Kriteria Penilaian adalah proses penilaian
+      sistem manajemen keselamatan kontraktor untuk memastikan kebijakan, kompetensi, dan
+      pengendalian risiko K3 sesuai dengan persyaratan pemilik pekerjaan serta risiko aktivitas yang
+      akan dilaksanakan."
   - type: content-section
     id: bagian-1-audit-csms
     title: Pengertian Audit CSMS
@@ -79,23 +84,25 @@ blocks:
         level: 3
         text: Penilaian pada tahap prakualifikasi
       - type: paragraph
-        text: Pada tahap penilaian pada tahap prakualifikasi, organisasi perlu menetapkan tanggung jawab,
-          memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan
-          pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Pada prakualifikasi, auditor membandingkan daftar pekerjaan kontraktor, rekam jejak insiden,
+          kompetensi personel kunci, dan pengendalian risiko yang diwajibkan dalam tender. Bukti
+          yang tidak relevan dengan jenis pekerjaan harus dipisahkan dari bukti yang menentukan
+          kelayakan awal.
       - type: heading
         level: 3
         text: Verifikasi sebelum mobilisasi
       - type: paragraph
-        text: Pada tahap verifikasi sebelum mobilisasi, organisasi perlu menetapkan tanggung jawab,
-          memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan
-          pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: "Verifikasi sebelum mobilisasi harus menjawab apakah rencana keselamatan benar-benar siap
+          dijalankan di lokasi: personel sudah ditunjuk, izin kerja tersedia, peralatan diperiksa,
+          dan tindakan darurat telah diuji. Temuan terbuka harus memiliki pemilik dan batas waktu
+          sebelum pekerjaan dimulai."
       - type: heading
         level: 3
         text: Audit berkala selama kontrak
       - type: paragraph
-        text: Pada tahap audit berkala selama kontrak, organisasi perlu menetapkan tanggung jawab, memeriksa
-          bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan pekerjaan.
-          Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Audit berkala selama kontrak menguji perubahan kondisi, kepatuhan terhadap rencana kerja, tren
+          insiden, dan efektivitas tindakan sebelumnya. Frekuensi audit sebaiknya meningkat ketika
+          pekerjaan berubah, terjadi insiden, atau indikator menunjukkan pengendalian melemah.
   - type: content-section
     id: bagian-4-audit-csms
     title: Prinsip Audit yang Objektif
@@ -104,23 +111,24 @@ blocks:
         level: 3
         text: Pendekatan berbasis risiko
       - type: paragraph
-        text: Pada tahap pendekatan berbasis risiko, organisasi perlu menetapkan tanggung jawab, memeriksa
-          bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan pekerjaan.
-          Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Pendekatan berbasis risiko memprioritaskan bahaya dengan konsekuensi paling berat dan peluang
+          kegagalan paling besar, bukan membagi waktu audit secara merata. Matriks risiko, riwayat
+          kejadian, dan perubahan metode kerja menjadi dasar penentuan sampel.
       - type: heading
         level: 3
         text: Kriteria penilaian yang transparan
       - type: paragraph
-        text: Pada tahap kriteria penilaian yang transparan, organisasi perlu menetapkan tanggung jawab,
-          memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan
-          pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Kriteria transparan menerjemahkan persyaratan kontrak menjadi pertanyaan yang dapat dijawab
+          dengan bukti, misalnya siapa yang berwenang menghentikan pekerjaan dan rekaman apa yang
+          membuktikan inspeksi dilakukan. Kriteria juga harus menjelaskan kondisi kritis yang tidak
+          dapat ditutup oleh skor rata-rata.
       - type: heading
         level: 3
         text: Bukti objektif dan independensi auditor
       - type: paragraph
-        text: Pada tahap bukti objektif dan independensi auditor, organisasi perlu menetapkan tanggung
-          jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta
-          persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Bukti objektif berasal dari wawancara silang, observasi, rekaman, dan penelusuran ke lokasi
+          atau pekerjaan yang dipilih. Auditor harus mencatat sumber bukti dan menjaga independensi
+          dari personel yang menyusun atau menjalankan pengendalian yang sedang dinilai.
   - type: content-section
     id: bagian-5-audit-csms
     title: Persiapan Audit CSMS
@@ -129,23 +137,24 @@ blocks:
         level: 3
         text: Penetapan tujuan dan ruang lingkup
       - type: paragraph
-        text: Pada tahap penetapan tujuan dan ruang lingkup, organisasi perlu menetapkan tanggung jawab,
-          memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan
-          pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Tujuan dan ruang lingkup menetapkan unit kerja, periode, lokasi, kontraktor, subkontraktor,
+          serta persyaratan yang akan diuji. Tanpa batas ini, hasil audit mudah mencampur kinerja
+          kantor pusat dengan kondisi proyek yang sebenarnya.
       - type: heading
         level: 3
         text: Kajian profil risiko kontraktor
       - type: paragraph
-        text: Pada tahap kajian profil risiko kontraktor, organisasi perlu menetapkan tanggung jawab,
-          memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan
-          pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Profil risiko kontraktor dibangun dari jenis pekerjaan, energi dan alat yang digunakan,
+          paparan pekerja, lingkungan lokasi, dan ketergantungan pada subkontraktor. Profil tersebut
+          menentukan kompetensi auditor, kedalaman sampel, serta pengendalian kritis yang harus
+          diamati.
       - type: heading
         level: 3
         text: Rencana audit dan kompetensi tim
       - type: paragraph
-        text: Pada tahap rencana audit dan kompetensi tim, organisasi perlu menetapkan tanggung jawab,
-          memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan
-          pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Rencana audit memuat urutan wawancara, tinjauan dokumen, observasi lapangan, kriteria
+          keputusan, dan kebutuhan kompetensi tim. Auditor yang memahami pekerjaan konstruksi,
+          proses izin kerja, atau operasi berenergi tinggi dapat menilai bukti secara lebih tajam.
   - type: content-section
     id: bagian-6-audit-csms
     title: Dokumen dan Rekaman yang Diperiksa
@@ -154,23 +163,23 @@ blocks:
         level: 3
         text: Kebijakan dan tata kelola K3
       - type: paragraph
-        text: Pada tahap kebijakan dan tata kelola k3, organisasi perlu menetapkan tanggung jawab, memeriksa
-          bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan pekerjaan.
-          Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Kebijakan dan tata kelola dinilai dari penetapan kewenangan, alokasi sumber daya, mekanisme
+          eskalasi, dan bukti bahwa pimpinan meninjau kinerja K3. Dokumen yang hanya memuat komitmen
+          umum tanpa keputusan atau sumber daya belum menunjukkan pengendalian berjalan.
       - type: heading
         level: 3
         text: Identifikasi bahaya dan pengendalian risiko
       - type: paragraph
-        text: Pada tahap identifikasi bahaya dan pengendalian risiko, organisasi perlu menetapkan tanggung
-          jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta
-          persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Identifikasi bahaya harus dapat ditelusuri dari aktivitas ke pengendalian, penanggung jawab,
+          dan verifikasi lapangan. Auditor dapat mengambil satu pekerjaan berisiko lalu menelusuri
+          JSA, izin kerja, briefing, inspeksi, serta tindakan ketika kondisi berubah.
       - type: heading
         level: 3
         text: Kompetensi, inspeksi, dan rekaman insiden
       - type: paragraph
-        text: Pada tahap kompetensi, inspeksi, dan rekaman insiden, organisasi perlu menetapkan tanggung
-          jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta
-          persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Rekaman kompetensi, inspeksi, near miss, dan insiden dibaca bersama untuk melihat apakah
+          organisasi belajar dari penyimpangan. Rekaman yang lengkap tetapi tidak menghasilkan
+          tindakan atau perubahan pengendalian merupakan sinyal kelemahan sistem.
   - type: content-section
     id: bagian-7-audit-csms
     title: Wawancara dan Observasi Lapangan
@@ -179,23 +188,25 @@ blocks:
         level: 3
         text: Pertemuan pembukaan
       - type: paragraph
-        text: Pada tahap pertemuan pembukaan, organisasi perlu menetapkan tanggung jawab, memeriksa bukti
-          penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan pekerjaan.
-          Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Pertemuan pembukaan menyepakati tujuan, metode, jadwal, pendamping, aturan akses, dan cara
+          menangani kondisi berbahaya yang ditemukan. Kesepakatan ini mencegah perbedaan pemahaman
+          ketika auditor meminta bukti atau menghentikan observasi demi keselamatan.
       - type: heading
         level: 3
         text: Wawancara pimpinan, pengawas, dan pekerja
       - type: paragraph
-        text: Pada tahap wawancara pimpinan, pengawas, dan pekerja, organisasi perlu menetapkan tanggung
-          jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta
-          persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Wawancara pimpinan, pengawas, dan pekerja seharusnya menghasilkan jawaban yang saling
+          menguatkan tentang bahaya utama, batas kewenangan, dan tindakan saat terjadi perubahan.
+          Perbedaan jawaban dapat menjadi dasar pengambilan sampel lanjutan, bukan langsung dianggap
+          sebagai kesalahan individu.
       - type: heading
         level: 3
         text: Observasi praktik kerja
       - type: paragraph
-        text: Pada tahap observasi praktik kerja, organisasi perlu menetapkan tanggung jawab, memeriksa
-          bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan pekerjaan.
-          Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Observasi praktik kerja membandingkan prosedur tertulis dengan perilaku aktual, kondisi alat,
+          housekeeping, penggunaan APD, komunikasi, dan pengendalian area. Catatan observasi harus
+          menyebut lokasi, aktivitas, waktu, dan konsekuensi risikonya agar dapat diverifikasi
+          ulang.
   - type: content-section
     id: bagian-8-audit-csms
     title: Pengujian Pengendalian Risiko Kritis
@@ -204,24 +215,23 @@ blocks:
         level: 3
         text: Pekerjaan berisiko tinggi dan izin kerja
       - type: paragraph
-        text: Pada tahap pekerjaan berisiko tinggi dan izin kerja, organisasi perlu menetapkan tanggung
-          jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta
-          persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Pekerjaan berisiko tinggi memerlukan bukti bahwa izin kerja, kompetensi, batas area, dan
+          kriteria penghentian telah disetujui sebelum aktivitas dimulai. Auditor perlu menguji satu
+          izin terhadap kondisi lapangan, bukan hanya memeriksa formulir yang sudah ditandatangani.
       - type: heading
         level: 3
         text: Isolasi energi, ruang terbatas, dan ketinggian
       - type: paragraph
-        text: Pada tahap isolasi energi, ruang terbatas, dan ketinggian, organisasi perlu menetapkan
-          tanggung jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko
-          serta persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan
-          asumsi.
+        text: Pengendalian isolasi energi, ruang terbatas, dan pekerjaan di ketinggian diuji melalui daftar
+          energi, verifikasi zero-energy, rencana penyelamatan, pemeriksaan akses, serta pengawasan.
+          Bukti pelatihan saja tidak membuktikan bahwa pengendalian efektif pada pekerjaan tertentu.
       - type: heading
         level: 3
         text: Kesiapsiagaan darurat dan subkontraktor
       - type: paragraph
-        text: Pada tahap kesiapsiagaan darurat dan subkontraktor, organisasi perlu menetapkan tanggung
-          jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta
-          persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Kesiapsiagaan darurat dinilai dari skenario yang masuk akal, waktu respons, akses peralatan,
+          komunikasi, dan koordinasi dengan pemilik lokasi. Untuk subkontraktor, auditor menelusuri
+          apakah persyaratan yang sama diteruskan, dipahami, dan dipantau.
   - type: content-section
     id: bagian-9-audit-csms
     title: Skoring dan Klasifikasi Temuan
@@ -230,23 +240,23 @@ blocks:
         level: 3
         text: Indikator dan bobot penilaian
       - type: paragraph
-        text: Pada tahap indikator dan bobot penilaian, organisasi perlu menetapkan tanggung jawab,
-          memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan
-          pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Indikator dan bobot harus membedakan pengendalian dasar, pengendalian kritis, dan hasil
+          kinerja. Pelanggaran pada isolasi energi atau kesiapan darurat tidak semestinya tertutup
+          oleh nilai tinggi pada administrasi pelatihan.
       - type: heading
         level: 3
         text: Temuan berdasarkan bukti
       - type: paragraph
-        text: Pada tahap temuan berdasarkan bukti, organisasi perlu menetapkan tanggung jawab, memeriksa
-          bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan pekerjaan.
-          Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Temuan dirumuskan dari persyaratan, bukti, lokasi, kondisi, dan risiko yang ditimbulkan.
+          Rumusan seperti ini memungkinkan kontraktor memahami celah pengendalian tanpa menerima
+          kesimpulan yang hanya berupa opini auditor.
       - type: heading
         level: 3
         text: Persyaratan yang tidak berlaku
       - type: paragraph
-        text: Pada tahap persyaratan yang tidak berlaku, organisasi perlu menetapkan tanggung jawab,
-          memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan
-          pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Persyaratan yang tidak berlaku harus memiliki alasan berbasis ruang lingkup dan disetujui
+          sesuai tata kelola audit. Menandai semua butir sulit sebagai tidak berlaku tanpa analisis
+          aktivitas akan menghilangkan risiko dari penilaian.
   - type: content-section
     id: bagian-10-audit-csms
     title: Laporan dan Tindakan Perbaikan
@@ -255,23 +265,24 @@ blocks:
         level: 3
         text: Isi laporan audit
       - type: paragraph
-        text: Pada tahap isi laporan audit, organisasi perlu menetapkan tanggung jawab, memeriksa bukti
-          penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan pekerjaan.
-          Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Laporan audit memuat ruang lingkup, metode, bukti utama, temuan, klasifikasi risiko,
+          kesimpulan, dan batasan audit. Laporan yang hanya berisi skor tidak cukup untuk
+          mengarahkan keputusan mobilisasi atau perbaikan.
       - type: heading
         level: 3
         text: Analisis akar penyebab dan rencana tindakan
       - type: paragraph
-        text: Pada tahap analisis akar penyebab dan rencana tindakan, organisasi perlu menetapkan tanggung
-          jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta
-          persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Analisis akar penyebab harus membedakan kegagalan perilaku sesaat dari kelemahan sistem
+          seperti target produksi, desain izin kerja, kompetensi pengawas, atau pengadaan alat.
+          Rencana tindakan kemudian menetapkan pemilik, tenggat, bukti penyelesaian, dan cara
+          verifikasi.
       - type: heading
         level: 3
         text: Verifikasi efektivitas tindakan
       - type: paragraph
-        text: Pada tahap verifikasi efektivitas tindakan, organisasi perlu menetapkan tanggung jawab,
-          memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan
-          pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Efektivitas tindakan diperiksa dengan bukti setelah perubahan berjalan, misalnya observasi
+          ulang, tren inspeksi, atau pengujian izin kerja pada pekerjaan serupa. Menutup temuan
+          karena dokumen revisi saja tidak membuktikan risiko telah berkurang.
   - type: content-section
     id: bagian-11-audit-csms
     title: Indikator Kinerja dan Pemantauan Kontrak
@@ -280,23 +291,24 @@ blocks:
         level: 3
         text: Indikator leading dan lagging
       - type: paragraph
-        text: Pada tahap indikator leading dan lagging, organisasi perlu menetapkan tanggung jawab,
-          memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan
-          pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Leading indicator seperti penyelesaian inspeksi, kualitas briefing, penutupan tindakan, dan
+          pelaporan near miss menunjukkan kondisi sebelum insiden. Lagging indicator seperti cedera,
+          kerusakan, atau tumpahan menunjukkan hasil; keduanya perlu dibaca bersama agar angka
+          rendah tidak menutupi pelaporan yang buruk.
       - type: heading
         level: 3
         text: Analisis tren dan pembelajaran insiden
       - type: paragraph
-        text: Pada tahap analisis tren dan pembelajaran insiden, organisasi perlu menetapkan tanggung jawab,
-          memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan
-          pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Analisis tren mengelompokkan kejadian berdasarkan aktivitas, lokasi, shift, subkontraktor, dan
+          jenis penyebab. Pola berulang harus memicu perubahan pengendalian atau alokasi sumber
+          daya, bukan hanya pengingat ulang kepada pekerja.
       - type: heading
         level: 3
         text: Pengendalian perubahan dan pekerjaan simultan
       - type: paragraph
-        text: Pada tahap pengendalian perubahan dan pekerjaan simultan, organisasi perlu menetapkan tanggung
-          jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta
-          persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Pengendalian perubahan menilai dampak perubahan jadwal, desain, alat, personel, dan pekerjaan
+          simultan terhadap risiko. Persetujuan perubahan harus terlihat dalam revisi rencana,
+          koordinasi antar-kontraktor, dan briefing sebelum pekerjaan dilanjutkan.
   - type: content-section
     id: bagian-12-audit-csms
     title: Kesalahan Umum dalam Audit CSMS
@@ -305,23 +317,23 @@ blocks:
         level: 3
         text: Pemeriksaan dokumen tanpa verifikasi lapangan
       - type: paragraph
-        text: Pada tahap pemeriksaan dokumen tanpa verifikasi lapangan, organisasi perlu menetapkan tanggung
-          jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta
-          persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Pemeriksaan dokumen tanpa verifikasi lapangan dapat melewatkan jalan akses tertutup, alat
+          tanpa pelindung, atau izin yang tidak dipahami pekerja. Sampel audit harus selalu
+          menghubungkan rekaman dengan aktivitas dan kondisi aktual.
       - type: heading
         level: 3
         text: Checklist generik tanpa analisis risiko
       - type: paragraph
-        text: Pada tahap checklist generik tanpa analisis risiko, organisasi perlu menetapkan tanggung
-          jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta
-          persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Checklist generik gagal menangkap perbedaan antara pekerjaan penggalian, pengangkatan, ruang
+          terbatas, dan pekerjaan listrik. Checklist harus memiliki pertanyaan pemicu yang berubah
+          mengikuti profil risiko dan persyaratan pemilik pekerjaan.
       - type: heading
         level: 3
         text: Skor tinggi yang menutupi temuan kritis
       - type: paragraph
-        text: Pada tahap skor tinggi yang menutupi temuan kritis, organisasi perlu menetapkan tanggung
-          jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta
-          persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Skor tinggi dapat menutupi temuan kritis bila bobot tidak memiliki aturan eskalasi. Sistem
+          penilaian perlu menetapkan kondisi yang langsung memerlukan penghentian, pembatasan
+          mobilisasi, atau persetujuan manajemen risiko.
   - type: content-section
     id: bagian-13-audit-csms
     title: Program CSMS yang Berkelanjutan
@@ -330,23 +342,23 @@ blocks:
         level: 3
         text: Integrasi CSMS ke pengadaan dan kontrak
       - type: paragraph
-        text: Pada tahap integrasi csms ke pengadaan dan kontrak, organisasi perlu menetapkan tanggung
-          jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta
-          persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: CSMS perlu masuk ke prakualifikasi, klausul kontrak, orientasi, izin mobilisasi, dan evaluasi
+          pemasok agar persyaratan keselamatan tidak berhenti sebagai formulir tender. Tanggung
+          jawab setiap tahap harus terlihat dalam alur persetujuan dan rekaman keputusan.
       - type: heading
         level: 3
         text: Kompetensi auditor dan pemilik pekerjaan
       - type: paragraph
-        text: Pada tahap kompetensi auditor dan pemilik pekerjaan, organisasi perlu menetapkan tanggung
-          jawab, memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta
-          persyaratan pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Kompetensi auditor dan pemilik pekerjaan mencakup pemahaman risiko teknis, metode audit,
+          penilaian bukti, dan pengambilan keputusan yang adil. Pelatihan perlu dilengkapi kalibrasi
+          penilaian melalui telaah kasus dan review laporan.
       - type: heading
         level: 3
         text: Evaluasi dan peningkatan berkelanjutan
       - type: paragraph
-        text: Pada tahap evaluasi dan peningkatan berkelanjutan, organisasi perlu menetapkan tanggung jawab,
-          memeriksa bukti penerapan, dan memastikan proses sesuai dengan risiko serta persyaratan
-          pekerjaan. Penilaian harus mencakup dokumen dan kondisi aktual, bukan asumsi.
+        text: Evaluasi berkelanjutan menghubungkan hasil audit dengan perubahan persyaratan, tren insiden,
+          kinerja kontraktor, dan pembelajaran proyek. Program yang matang memperbarui kriteria
+          secara terkendali tanpa menghapus jejak alasan perubahan.
   - type: faq
     id: faq-audit-csms
     items:

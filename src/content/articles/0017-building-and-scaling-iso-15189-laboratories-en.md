@@ -9,7 +9,7 @@ intro: Building and Scaling ISO 15189 Laboratories is the process of establishin
   competence and a consistent quality management system, then expanding services and sites without
   compromising patient safety or result reliability.
 featuredImage:
-  src: /images/illustrations/article-en-iso-15189-laboratory.svg
+  src: /images/illustrations/article-en-iso-15189-laboratory.webp
   alt: Building and scaling ISO 15189 laboratories is the process of strengthening medical laboratory
     quality and competence.
 blocks:

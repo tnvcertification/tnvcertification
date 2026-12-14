@@ -9,7 +9,7 @@ intro: Membangun dan Mengembangkan Laboratorium ISO 15189 adalah proses membangu
   dan sistem manajemen mutu yang konsisten, lalu memperluas layanan serta lokasi tanpa mengurangi
   keselamatan pasien dan keandalan hasil.
 featuredImage:
-  src: /images/illustrations/article-iso-15189-laboratory.svg
+  src: /images/illustrations/article-iso-15189-laboratory.webp
   alt: Membangun dan mengembangkan laboratorium ISO 15189 adalah proses memperkuat mutu dan kompetensi
     laboratorium medik.
 blocks:
