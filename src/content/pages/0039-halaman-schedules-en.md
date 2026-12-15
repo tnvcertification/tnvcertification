@@ -1,23 +1,23 @@
 ---
-updatedDate: "2026-12-15T08:20:02Z"
+updatedDate: "2026-12-15T08:49:39Z"
 id: 39
-title: "Intiprima Sertifikasi Training Schedules"
-intro: "Intiprima Sertifikasi Training Schedules is a page listing class dates, delivery methods, locations, and registration status for training programmes."
-metaDescription: "Browse training dates, related programmes, delivery methods, locations, fees, quotas, and registration status in one schedule archive."
+title: "ISO Training Schedule"
+intro: "ISO Training Schedule is a page listing class dates, delivery methods, locations, and registration status for ISO training programmes."
+metaDescription: "Browse the ISO Training Schedule for dates, related programmes, delivery methods, locations, and registration status."
 pubDate: "2026-11-06T00:00:01Z"
 draft: false
 featuredImage:
-  src: "/images/training-schedule-02.webp"
-  alt: "Intiprima Sertifikasi Training Schedules is a calendar of published training sessions."
+  src: "/images/iso-training-schedule.webp"
+  alt: "ISO Training Schedule is a calendar of published ISO training sessions."
 slug: "schedules"
 translationKey: "page-hal-schedules"
 lang: "en"
 blocks:
   - type: hero
     id: hero-schedules-en
-    eyebrow: "Training calendar"
-    title: "Intiprima Sertifikasi Training Schedules"
-    description: "Intiprima Sertifikasi Training Schedules is a page listing class dates, delivery methods, locations, and registration status for training programmes."
+    eyebrow: "ISO Training Schedule"
+    title: "ISO Training Schedule"
+    description: "ISO Training Schedule lists class dates, delivery methods, locations, and registration status for ISO training programmes."
   - type: listing
     id: schedule-archive-en
     source: "schedules"
