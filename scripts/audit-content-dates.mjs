@@ -86,7 +86,7 @@ function run() {
     try {
       parsed = parse(body);
     } catch (error) {
-      throw new Error(`${file}: invalid YAML (${error.message})`);
+      throw new Error(`${file}: invalid YAML (${error.message})`, { cause: error });
     }
     const values = Object.fromEntries(fields.map((field) => [field, fieldMatches(body, field)[0]]));
     return { file, source, body, parsed, values };

@@ -128,7 +128,6 @@ test("English trainings index entry uses its own image and copy", async () => {
   assert.equal(entry.data.featuredImage.src, "/images/illustrations/trainings-index-en.webp");
   assert.ok(entry.data.blocks.some((block) => block.type === "listing" && block.source === "trainings"));
 
-  const pair = await readEntry(pageDir, "0023-halaman-trainings.md");
   assert.ok(entry.data.pubDate);
   assert.ok(entry.data.updatedDate);
   assert.ok(existsSync(new URL("trainings-index-en.svg", sourceDir)));
