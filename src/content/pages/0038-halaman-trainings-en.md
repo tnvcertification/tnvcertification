@@ -8,7 +8,7 @@ pubDate: "2026-11-05T00:00:01Z"
 draft: false
 featuredImage:
   src: "/images/management-system-training-02.webp"
-  alt: "ISO Training is management-system and auditing education for professional competence."
+  alt: "An ISO Training image is used for management-system and auditing education."
 slug: "trainings"
 translationKey: "page-hal-trainings"
 lang: "en"
@@ -17,7 +17,7 @@ blocks:
     id: hero-trainings-en
     eyebrow: "Training and competency"
     title: "ISO Training"
-    description: "Learning programmes help organisations and professionals understand ISO 9001, ISO 14001, ISO 45001, ISO 27001, and other management-system standards."
+    description: "ISO Training is a learning programme for understanding, implementing, and auditing international management-system standards."
   - type: listing
     id: catalogue-trainings-en
     source: "trainings"
