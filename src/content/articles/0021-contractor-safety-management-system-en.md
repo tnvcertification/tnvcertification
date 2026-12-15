@@ -515,6 +515,7 @@ blocks:
           levels.
 id: 21
 pubDate: 2026-12-15T00:00:00Z
+updatedDate: 2026-12-15T00:00:00Z
 draft: false
 categoryIds:
   - occupational-health-safety
