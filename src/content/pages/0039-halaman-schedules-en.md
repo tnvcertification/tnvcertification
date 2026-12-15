@@ -8,7 +8,7 @@ pubDate: "2026-11-06T00:00:01Z"
 draft: false
 featuredImage:
   src: "/images/iso-training-schedule.webp"
-  alt: "ISO Training Schedule is a calendar of published ISO training sessions."
+  alt: "The ISO Training Schedule is a calendar of published ISO training sessions."
 slug: "schedules"
 translationKey: "page-hal-schedules"
 lang: "en"
@@ -17,7 +17,7 @@ blocks:
     id: hero-schedules-en
     eyebrow: "ISO Training Schedule"
     title: "ISO Training Schedule"
-    description: "ISO Training Schedule lists class dates, delivery methods, locations, and registration status for ISO training programmes."
+    description: "ISO Training Schedule is a page listing class dates, delivery methods, locations, and registration status for ISO training programmes."
   - type: listing
     id: schedule-archive-en
     source: "schedules"
