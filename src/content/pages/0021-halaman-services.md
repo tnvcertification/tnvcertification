@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-11-03T00:00:01Z"
+updatedDate: "2026-12-15T05:56:55Z"
 id: 21
 title: "Sertifikasi ISO"
 intro: "Sertifikasi ISO adalah layanan utama PT. Intiprima Sertifikasi yang didedikasikan bagi organisasi yang membutuhkan penilaian sistem manajemen secara kredibel dan independen."
