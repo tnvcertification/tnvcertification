@@ -1,14 +1,14 @@
 ---
 id: 22
 title: "Jasa Pembuatan CSMS"
-intro: "Jasa Pembuatan CSMS adalah layanan penyusunan dokumen dan penilaian kesiapan keselamatan kontraktor yang disesuaikan dengan persyaratan pemberi kerja atau pemilik proyek."
+intro: "Jasa Pembuatan CSMS adalah layanan penyiapan materi dan bukti keselamatan kontraktor serta penilaian kesiapan yang disesuaikan dengan persyaratan pemberi kerja atau pemilik proyek."
 metaDescription: "Jasa Pembuatan CSMS untuk menyiapkan dokumen, bukti, dan kesiapan penilaian keselamatan kontraktor sesuai ruang lingkup pekerjaan dan persyaratan pemberi kerja."
 pubDate: "2026-11-04T00:00:00Z"
 updatedDate: "2026-12-15T06:11:48Z"
 draft: false
 featuredImage:
   src: "/images/jasa-pembuatan-csms.webp"
-  alt: "Jasa Pembuatan CSMS adalah layanan penyusunan dokumen keselamatan kontraktor oleh PT. Intiprima Sertifikasi."
+  alt: "Jasa Pembuatan CSMS adalah layanan penyiapan materi keselamatan kontraktor oleh PT. Intiprima Sertifikasi."
 slug: "csms"
 translationKey: "page-hal-csms"
 lang: "id"
