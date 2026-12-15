@@ -42,13 +42,14 @@ const {
   otherServices,
 } = Astro.props;
 const fallbackImage = { src: ogImage ?? "", alt: imageAlt };
+const serviceIndexHeroImage = lang === "en" ? "/images/iso-certification-02.webp" : "/images/sertifikasi-iso-01.webp";
 const contactHref = `https://wa.me/${organization.contact.whatsapp.replace(/[^0-9]/g, "")}`;
 ---
 
 <Layout title={title} description={description} lang={lang} canonical={canonical} ogImage={ogImage} footerDescription={footerDescription} alternates={alternates} structuredData={structuredData}>
   <Container as="article" variant="wide" gutter={false}>
     <Breadcrumbs items={breadcrumbs} lang={lang === "en" ? "en" : "id"} />
-    {hero && <PageHero block={hero} fallbackImage={fallbackImage} />}
+    {hero && <PageHero block={{ ...hero, image: serviceIndexHeroImage, imageAlt }} fallbackImage={fallbackImage} />}
     <div class="mt-10 grid gap-8 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start lg:gap-10">
       <div class="min-w-0">
         <PageBlockRenderer blocks={blocks} fallbackImage={fallbackImage} lang={lang} />
