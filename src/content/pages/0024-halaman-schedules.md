@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-11-06T00:00:01Z"
+updatedDate: "2026-12-15T08:20:01Z"
 id: 24
 title: "Jadwal Pelatihan Intiprima Sertifikasi"
 intro: "Jadwal Pelatihan Intiprima Sertifikasi adalah halaman yang memuat agenda kelas, tanggal pelaksanaan, metode, lokasi, dan status pendaftaran program pelatihan."
@@ -7,8 +7,8 @@ metaDescription: "Telusuri jadwal pelatihan berdasarkan tanggal, program terkait
 pubDate: "2026-11-06T00:00:00Z"
 draft: false
 featuredImage:
-  src: "/images/illustrations/schedules-calendar.webp"
-  alt: "Jadwal Pelatihan Intiprima Sertifikasi adalah ilustrasi kalender agenda pelaksanaan pelatihan."
+  src: "/images/jadwal-pelatihan-01.webp"
+  alt: "Jadwal Pelatihan Intiprima Sertifikasi adalah agenda kalender pelaksanaan program pelatihan."
 slug: "schedules"
 translationKey: "page-hal-schedules"
 lang: "id"

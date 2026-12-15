@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-11-06T00:00:02Z"
+updatedDate: "2026-12-15T08:20:02Z"
 id: 39
 title: "Intiprima Sertifikasi Training Schedules"
 intro: "Intiprima Sertifikasi Training Schedules is a page listing class dates, delivery methods, locations, and registration status for training programmes."
@@ -7,8 +7,8 @@ metaDescription: "Browse training dates, related programmes, delivery methods, l
 pubDate: "2026-11-06T00:00:01Z"
 draft: false
 featuredImage:
-  src: "/images/illustrations/schedules-calendar-en.webp"
-  alt: "Illustration of Intiprima Sertifikasi Training Schedules is shown with a training calendar."
+  src: "/images/training-schedule-02.webp"
+  alt: "Intiprima Sertifikasi Training Schedules is a calendar of published training sessions."
 slug: "schedules"
 translationKey: "page-hal-schedules"
 lang: "en"
