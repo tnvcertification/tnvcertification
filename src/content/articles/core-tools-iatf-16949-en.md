@@ -1,6 +1,6 @@
 ---
 title: "IATF 16949 Core Tools: APQP, FMEA, Control Plans, MSA, SPC, and PPAP"
-intro: "IATF 16949 Core Tools are methods that help automotive organizations plan quality, analyze risk, control processes, evaluate measurement, and demonstrate production readiness."
+intro: "IATF 16949 Core Tools: APQP, FMEA, Control Plans, MSA, SPC, and PPAP is a set of methods that helps automotive organizations plan quality, analyze risk, control processes, evaluate measurement, and demonstrate production readiness within a quality management system."
 metaDescription: "Understand how APQP, FMEA, Control Plans, MSA, SPC, and PPAP work together in an IATF 16949 automotive quality management system."
 pubDate: "2026-12-17T00:00:10Z"
 updatedDate: "2026-12-17T00:00:11Z"
@@ -8,7 +8,7 @@ categoryIds:
   - "quality-management"
 featuredImage:
   src: "/images/articles/core-tools-iatf-16949-en.webp"
-  alt: "IATF 16949 Core Tools are methods for planning and controlling automotive product quality."
+  alt: "IATF 16949 Core Tools: APQP, FMEA, Control Plans, MSA, SPC, and PPAP is an automotive quality method set."
 draft: false
 id: 2026121706
 slug: "iatf-16949-core-tools-apqp-fmea-control-plans"
@@ -19,7 +19,7 @@ blocks:
   - type: "hero"
     id: "hero-iatf-16949-core-tools"
     title: "IATF 16949 Core Tools: APQP, FMEA, Control Plans, MSA, SPC, and PPAP"
-    description: "IATF 16949 Core Tools are methods that help automotive organizations plan quality, analyze risk, control processes, evaluate measurement, and demonstrate production readiness."
+    description: "IATF 16949 Core Tools: APQP, FMEA, Control Plans, MSA, SPC, and PPAP is a set of methods that helps automotive organizations plan quality, analyze risk, control processes, evaluate measurement, and demonstrate production readiness within a quality management system."
   - type: "content-section"
     id: "why-core-tools-matter"
     layout: "editorial"

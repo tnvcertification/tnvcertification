@@ -1,6 +1,6 @@
 ---
 title: "Core Tools IATF 16949: APQP, FMEA, Control Plan, MSA, SPC, dan PPAP"
-intro: "Core Tools IATF 16949 adalah kumpulan metode yang membantu organisasi otomotif merencanakan mutu, menganalisis risiko, mengendalikan proses, mengevaluasi pengukuran, dan membuktikan kesiapan produksi."
+intro: "Core Tools IATF 16949: APQP, FMEA, Control Plan, MSA, SPC, dan PPAP adalah kumpulan metode yang membantu organisasi otomotif merencanakan mutu, menganalisis risiko, mengendalikan proses, mengevaluasi pengukuran, dan membuktikan kesiapan produksi dalam penerapan sistem manajemen mutu."
 metaDescription: "Pahami hubungan APQP, FMEA, Control Plan, MSA, SPC, dan PPAP dalam penerapan sistem manajemen mutu otomotif IATF 16949."
 pubDate: "2026-12-17T00:00:06Z"
 updatedDate: "2026-12-17T00:00:07Z"
@@ -8,7 +8,7 @@ categoryIds:
   - "quality-management"
 featuredImage:
   src: "/images/articles/core-tools-iatf-16949.webp"
-  alt: "Core Tools IATF 16949 adalah metode perencanaan dan pengendalian mutu produk otomotif."
+  alt: "Core Tools IATF 16949: APQP, FMEA, Control Plan, MSA, SPC, dan PPAP adalah metode mutu otomotif."
 draft: false
 id: 2026121704
 slug: "core-tools-iatf-16949-apqp-fmea-control-plan"
@@ -19,7 +19,7 @@ blocks:
   - type: "hero"
     id: "hero-core-tools-iatf-16949"
     title: "Core Tools IATF 16949: APQP, FMEA, Control Plan, MSA, SPC, dan PPAP"
-    description: "Core Tools IATF 16949 adalah kumpulan metode yang membantu organisasi otomotif merencanakan mutu, menganalisis risiko, mengendalikan proses, mengevaluasi pengukuran, dan membuktikan kesiapan produksi."
+    description: "Core Tools IATF 16949: APQP, FMEA, Control Plan, MSA, SPC, dan PPAP adalah kumpulan metode yang membantu organisasi otomotif merencanakan mutu, menganalisis risiko, mengendalikan proses, mengevaluasi pengukuran, dan membuktikan kesiapan produksi dalam penerapan sistem manajemen mutu."
   - type: "content-section"
     id: "mengapa-core-tools-penting"
     layout: "editorial"
