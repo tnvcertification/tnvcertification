@@ -19,7 +19,7 @@ const ui = uiLang(seo.lang);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#0B2A4A" />
+    <meta name="theme-color" content="#065596" />
     <title>{seo.title}</title>
     <meta name="description" content={seo.description} />
     <meta name="robots" content={seo.robots} />
@@ -55,5 +55,35 @@ const ui = uiLang(seo.lang);
       </Container>
     </main>
     <SiteFooter lang={seo.lang} description={footerDescription} />
+    <script is:inline>
+      (() => {
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        if (!("IntersectionObserver" in window)) return;
+        const nodes = Array.from(document.querySelectorAll("[data-reveal]"));
+        if (nodes.length === 0) return;
+        const viewportCut = window.innerHeight * 0.94;
+        const pending = [];
+        for (const el of nodes) {
+          if (el.getBoundingClientRect().top < viewportCut) {
+            el.setAttribute("data-reveal", "visible");
+          } else {
+            pending.push(el);
+          }
+        }
+        if (pending.length === 0) return;
+        document.documentElement.classList.add("motion-ready");
+        const observer = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              entry.target.setAttribute("data-reveal", "visible");
+              observer.unobserve(entry.target);
+            }
+          },
+          { rootMargin: "0px 0px -6% 0px", threshold: 0.04 }
+        );
+        for (const el of pending) observer.observe(el);
+      })();
+    </script>
   </body>
 </html>
