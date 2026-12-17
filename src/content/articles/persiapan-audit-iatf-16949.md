@@ -88,6 +88,6 @@ blocks:
     title: "IATF 16949 Certification"
     description: "Pelajari ruang lingkup dan informasi layanan sertifikasi sistem manajemen mutu otomotif."
     link:
-      label: "IATF 16949 Certification"
+      label: "iatf 16949 certification"
       url: "/services/sertifikasi-iatf-16949/"
 ---

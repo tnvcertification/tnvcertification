@@ -99,6 +99,6 @@ blocks:
     title: "IATF 16949 Certification"
     description: "Lihat layanan sertifikasi yang berkaitan dengan sistem manajemen mutu otomotif dan persyaratan skema IATF."
     link:
-      label: "IATF 16949 Certification"
+      label: "iatf 16949 certification"
       url: "/services/sertifikasi-iatf-16949/"
 ---
