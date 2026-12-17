@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-17T15:10:00Z"
+updatedDate: "2026-12-17T23:10:06Z"
 id: 25
 title: "Artikel Sertifikasi ISO"
 intro: "Artikel Sertifikasi ISO adalah arsip wawasan, panduan, dan pembahasan seputar standar sistem manajemen, audit, mutu, serta kepatuhan organisasi."

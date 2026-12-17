@@ -50,9 +50,12 @@ const ui = uiLang(seo.lang);
     <main id="main-content" class="flex w-full flex-1 flex-col">
       <slot name="beforeHero" />
       <slot name="fullBleed" />
-      <Container variant="landing" class="py-8 sm:py-10 lg:py-12">
-        <slot />
-      </Container>
+      <slot name="fullBleedSections" />
+      {Astro.slots.has("default") && (
+        <Container variant="landing" class="py-8 sm:py-10 lg:py-12">
+          <slot />
+        </Container>
+      )}
     </main>
     <SiteFooter lang={seo.lang} description={footerDescription} />
     <script is:inline>
@@ -83,6 +86,66 @@ const ui = uiLang(seo.lang);
           { rootMargin: "0px 0px -6% 0px", threshold: 0.04 }
         );
         for (const el of pending) observer.observe(el);
+      })();
+    </script>
+    <script is:inline>
+      (() => {
+        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+        const desktopMq = window.matchMedia("(min-width: 768px)");
+        const targets = Array.from(document.querySelectorAll("[data-parallax]"));
+        if (targets.length === 0 || reducedMotion.matches) return;
+
+        const visible = new Set();
+        let rafId = 0;
+
+        const reset = () => {
+          for (const el of targets) el.style.setProperty("--parallax-y", "0px");
+        };
+
+        const update = () => {
+          rafId = 0;
+          if (reducedMotion.matches || !desktopMq.matches) {
+            reset();
+            return;
+          }
+          const viewportCenter = window.innerHeight * 0.5;
+          for (const el of visible) {
+            const speed = Number.parseFloat(el.getAttribute("data-parallax") || "0.12") || 0.12;
+            const host = el.parentElement || el;
+            const rect = host.getBoundingClientRect();
+            const hostCenter = rect.top + rect.height * 0.5;
+            const raw = (viewportCenter - hostCenter) * speed;
+            const clamped = Math.max(-36, Math.min(36, raw));
+            el.style.setProperty("--parallax-y", `${clamped.toFixed(2)}px`);
+          }
+        };
+
+        const schedule = () => {
+          if (rafId !== 0) return;
+          rafId = window.requestAnimationFrame(update);
+        };
+
+        if ("IntersectionObserver" in window) {
+          const io = new IntersectionObserver(
+            (entries) => {
+              for (const entry of entries) {
+                if (entry.isIntersecting) visible.add(entry.target);
+                else visible.delete(entry.target);
+              }
+              schedule();
+            },
+            { rootMargin: "120px 0px 120px 0px" }
+          );
+          for (const el of targets) io.observe(el);
+        } else {
+          for (const el of targets) visible.add(el);
+        }
+
+        window.addEventListener("scroll", schedule, { passive: true });
+        window.addEventListener("resize", schedule, { passive: true });
+        reducedMotion.addEventListener?.("change", schedule);
+        desktopMq.addEventListener?.("change", schedule);
+        schedule();
       })();
     </script>
   </body>

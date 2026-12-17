@@ -114,8 +114,23 @@ export const siteSettings = {
     logoHome: { id: "beranda", en: "home" },
     backToTop: { id: "Kembali ke atas ↑", en: "Back to top ↑" },
     footerDescription: {
-      id: "PT. Inti Prima Sertifikasi melayani jasa sertifikasi ISO dan penilaian kesesuaian sistem manajemen.",
-      en: "PT. Inti Prima Sertifikasi provides ISO certification and management-system conformity assessment services.",
+      id: "PT. Inti Prima Sertifikasi melayani jasa TNV Certification secara profesional dan kredibel.",
+      en: "PT. Inti Prima Sertifikasi provides professional and credible TNV Certification services.",
+    },
+    serviceSlider: {
+      region: {
+        id: "Sorotan 5 layanan sertifikasi pilihan",
+        en: "Featured 5 certification services",
+      },
+      prev: { id: "Layanan sebelumnya", en: "Previous service" },
+      next: { id: "Layanan berikutnya", en: "Next service" },
+      shuffle: { id: "Acak 5 layanan lain", en: "Shuffle 5 services" },
+      detailCta: { id: "Pelajari skema ini", en: "Explore this scheme" },
+      goTo: { id: "Pilih layanan", en: "Select service" },
+      shuffledStatus: {
+        id: "5 layanan pilihan baru ditampilkan.",
+        en: "5 new featured services loaded.",
+      },
     },
     heroActions: {
       whatsapp: {

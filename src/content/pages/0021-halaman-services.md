@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-17T13:55:00Z"
+updatedDate: "2026-12-17T23:10:02Z"
 id: 21
 title: "Sertifikasi ISO"
 intro: "Sertifikasi ISO adalah pengakuan tertulis dari lembaga sertifikasi independen bahwa sistem manajemen, layanan, atau produk organisasi telah memenuhi standar internasional dari International Organization for Standardization (ISO)."
