@@ -12,8 +12,8 @@ This is a repository inspection of `src/site.ts` and its consumers, not a local 
 
 | Field | Current repository value | Audit result |
 |---|---|---|
-| Canonical domain | `https://www.intiprima-sertifikasi.dev` | Unconfirmed; do not treat as production domain |
-| Email | `sertifikasi@intiprima.example` | Placeholder domain; must not be published |
+| Canonical domain | `https://www.inti prima-sertifikasi.dev` | Unconfirmed; do not treat as production domain |
+| Email | `sertifikasi@inti prima.example` | Placeholder domain; must not be published |
 | Phone | `+62-21-5555-0000` | Generic placeholder; must not be published |
 | Street address | `Jalan Pahlawan No. 123` | Placeholder; must not be published |
 | City/province/postal code | Jakarta / DKI Jakarta / 10110 | Not independently confirmed for the legal/company address |
