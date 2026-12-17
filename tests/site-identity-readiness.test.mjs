@@ -3,20 +3,20 @@ import assert from "node:assert/strict";
 import { siteIdentityReadiness } from "../src/lib/site-identity-readiness.ts";
 
 const complete = {
-  url: "https://inti prima.example.id",
-  email: "info@inti prima.example.id",
+  url: "https://intiprima.example.id",
+  email: "info@intiprima.example.id",
   phone: "+62-21-1234-5678",
   street: "WTC 3, 20th Floor, R30, Jl. Jendral Sudirman",
-  sameAs: ["https://linkedin.com/company/inti prima"],
+  sameAs: ["https://linkedin.com/company/intiprima"],
 };
 
 test("flags current pre-launch placeholder identity values", () => {
   const current = {
-    url: "https://www.inti prima-sertifikasi.dev",
-    email: "sertifikasi@inti prima.example",
+    url: "https://www.intiprima-sertifikasi.dev",
+    email: "sertifikasi@intiprima.example",
     phone: "+62-21-5555-0000",
     street: "Jalan Pahlawan No. 123",
-    sameAs: ["https://www.linkedin.com/company/pt-inti prima-sertifikasi"],
+    sameAs: ["https://www.linkedin.com/company/pt-intiprima-sertifikasi"],
   };
   const result = siteIdentityReadiness(current);
   assert.equal(result.ready, false);

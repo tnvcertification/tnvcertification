@@ -7,7 +7,7 @@ metaDescription: "Kenali fokus, prinsip kerja, dan komitmen PT. Inti Prima Serti
 pubDate: "2026-10-01T00:00:00Z"
 draft: false
 featuredImage:
-  src: "/images/tentang-inti prima-sertifikasi-01.webp"
+  src: "/images/tentang-intiprima-sertifikasi-01.webp"
   alt: "Tentang Inti Prima Sertifikasi adalah gambaran tim profesional dalam lingkungan kerja organisasi."
 slug: "about-us"
 translationKey: "page-hal-about-us"

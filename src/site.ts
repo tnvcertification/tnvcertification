@@ -8,7 +8,7 @@ export const organization = {
   id: "organization",
   name: "PT. Inti Prima Sertifikasi",
   groupName: "TNV Group",
-  slug: "pt-inti prima-sertifikasi",
+  slug: "pt-intiprima-sertifikasi",
   shortName: "Inti Prima Sertifikasi",
   description:
     "PT. Inti Prima Sertifikasi merupakan bagian dari TNV Group yang berfokus pada layanan sertifikasi dengan komitmen terhadap kredibilitas dan hasil yang bernilai bagi klien.",

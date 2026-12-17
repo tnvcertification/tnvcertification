@@ -7,7 +7,7 @@ metaDescription: "Read about the focus, working principles, and information stan
 pubDate: "2026-11-24T00:00:11Z"
 draft: false
 featuredImage:
-  src: "/images/about-inti prima-sertifikasi-02.webp"
+  src: "/images/about-intiprima-sertifikasi-02.webp"
   alt: "An About Inti Prima Sertifikasi team image is shown in a professional organizational setting."
 slug: "about-us"
 translationKey: "page-hal-about-us"
