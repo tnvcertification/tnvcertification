@@ -34,3 +34,10 @@ test("article detail keeps breadcrumbs above a fullBleed hero", () => {
   assert.ok(articleStart > heroStart, "hero must render before the article content");
   assert.match(articleLayout, /<PageHero[\s\S]*?isArticles \/>/);
 });
+
+test("article detail overlays breadcrumbs on top of the hero with readable surface", () => {
+  assert.match(articleLayout, /<div class="relative">/);
+  assert.match(articleLayout, /absolute inset-x-0 top-0 z-20/);
+  assert.match(articleLayout, /<Breadcrumbs[\s\S]*?variant="overlay"/);
+  assert.match(articleLayout, /hasBreadcrumbOverlay/);
+});

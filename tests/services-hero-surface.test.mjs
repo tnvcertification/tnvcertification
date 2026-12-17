@@ -15,7 +15,7 @@ test("services hero uses the same navy surface as the homepage hero", () => {
   assert.match(source, /const isElevated = isHome \|\| isServices \|\| isCsms \|\| isTrainings \|\| isSchedules \|\| isArticles \|\| isAbout;/);
   assert.doesNotMatch(source, /bg-\[#f1f5ff\]/);
   assert.doesNotMatch(source, /border-\[#dce7fb\]/);
-  assert.match(source, /isElevated[\s\S]*?bg-\[#102b55\]/);
+  assert.match(source, /isElevated[\s\S]*?bg-brand-navy/);
 });
 
 test("elevated heroes keep readable light text and the shared content container", () => {
