@@ -2,7 +2,7 @@
  * PT. Inti Prima Sertifikasi — single source of truth for company identity
  * and shared site settings. Company-wide data must not be hardcoded elsewhere.
  */
-const SITE_URL = "https://tnv-certification.com";
+const SITE_URL = "https://www.tnv-certification.com";
 
 export const organization = {
   id: "organization",
