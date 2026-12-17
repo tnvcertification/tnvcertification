@@ -144,6 +144,12 @@ const ctaBlock = z.object({
 });
 
 // --- Page structure blocks (development-mode combined page pattern) ---
+const heroSlideSchema = z.object({
+  eyebrow: z.string().optional(),
+  title: z.string().min(1),
+  description: z.string().min(1),
+});
+
 const heroBlock = z.object({
   type: z.literal("hero"),
   id: blockIdSchema.optional(),
@@ -153,6 +159,7 @@ const heroBlock = z.object({
   description: z.string().min(1, "hero description is required"),
   image: z.string().optional(),
   imageAlt: z.string().optional(),
+  slides: z.array(heroSlideSchema).min(1).optional(),
 });
 
 const linkGridBlock = z.object({

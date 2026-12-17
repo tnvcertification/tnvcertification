@@ -12,7 +12,7 @@ const headingId = block.title && block.id ? `${block.id}-heading` : undefined;
     <span aria-hidden="true" class="hidden text-sm font-medium text-ink-subtle sm:block">Temukan kebutuhan Anda <span class="text-brand-red">→</span></span>
   </div>}
   <div class="mt-2 grid gap-x-8 sm:grid-cols-2">
-    {block.items.map((item, index) => <a href={item.href} class="group relative flex min-h-48 flex-col border-b border-border py-7 transition-colors duration-200 hover:bg-surface-muted/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-brand-blue">
+    {block.items.map((item, index) => <a href={item.href} class="group relative flex min-h-48 flex-col border-b border-border py-7 transition-colors duration-200 hover:border-brand-blue hover:bg-surface-muted/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-brand-blue">
       <span class="flex items-center justify-between">
         {item.eyebrow && <span class="text-[0.68rem] font-bold uppercase tracking-[0.15em] text-ink-subtle">{item.eyebrow}</span>}
         <span class="ml-auto text-sm font-semibold tabular-nums text-ink-subtle">0{index + 1}</span>

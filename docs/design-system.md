@@ -167,3 +167,17 @@ Review representative pages for:
 - absence of generic template patterns and decorative noise.
 
 P16 is not complete until the tokens and component patterns are exercised on representative page types and the resulting implementation passes build and accessibility/contrast checks.
+
+## 11. Selective visual style and UI effect inventory (2026-12-17)
+
+Besides subtle glassmorphism and grain texture, the following visual styles are recorded as selective UI options for the homepage, catalog, and featured sections (applied with restraint, TNV color tokens, verified contrast, and `prefers-reduced-motion` support):
+
+| Gaya / efek | Kesan visual | Penggunaan yang sesuai |
+|---|---|---|
+| **Glassmorphism & grain texture** | Ringan, berlapis, halus | Panel overlay terpilih (mis. overlay breadcrumb atau panel info di atas hero) dengan kontras teks terverifikasi |
+| **Aurora & mesh gradient** | Futuristik, halus, dinamis | Hero, latar pembuka, atau transisi utama landing page secara terkendali |
+| **Bento Grid UI** | Rapi, terstruktur, modern | Katalog layanan/program, kelompok standar, dan panel informasi |
+| **Claymorphism** | Empuk, ramah, ringan | Kartu interaktif, ikon, tombol, atau aksen edukasi ringan secara selektif |
+| **Glow & spotlight border** | Elegan, fokus | Hover, focus, kartu unggulan, dan elemen aktif (halus, tanpa neon berlebihan) |
+
+> **Catatan:** Gaya **Neubrutalism** tidak digunakan dan dikeluarkan dari inventaris visual situs ini.

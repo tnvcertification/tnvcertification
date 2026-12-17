@@ -14,7 +14,7 @@ const servicesEntry = primaryNavigation.find((item) => item.href === "/services/
 const servicesHref = servicesEntry ? navigationHref(servicesEntry, lang) : "/";
 ---
 <div id={block.id}>
-  <MainMenuHero eyebrow={block.eyebrow} title={block.title} description={block.description ?? ""} image={block.image ?? fallbackImage.src} imageAlt={block.imageAlt ?? fallbackImage.alt} brandTitle={brandTitle} brandDescription={brandDescription} lang={lang as "id" | "en"} imagePriority headingLevel={isHomepage ? 2 : 1} variant={isHomepage ? "home" : isServices ? "services" : isCsms ? "csms" : isTrainings ? "trainings" : isArticles ? "articles" : isAbout ? "about" : "default"} hasBreadcrumbOverlay={hasBreadcrumbOverlay}>
+  <MainMenuHero eyebrow={block.eyebrow} title={block.title} description={block.description ?? ""} slides={block.slides} image={block.image ?? fallbackImage.src} imageAlt={block.imageAlt ?? fallbackImage.alt} brandTitle={brandTitle} brandDescription={brandDescription} lang={lang as "id" | "en"} imagePriority headingLevel={isHomepage ? 2 : 1} variant={isHomepage ? "home" : isServices ? "services" : isCsms ? "csms" : isTrainings ? "trainings" : isArticles ? "articles" : isAbout ? "about" : "default"} hasBreadcrumbOverlay={hasBreadcrumbOverlay}>
     {isHomepage && <ButtonLink slot="actions" href={whatsappHref}>{actions.whatsapp[ui]} <span aria-hidden="true">↗</span></ButtonLink>}
     {isHomepage && <ButtonLink slot="actions" href={servicesHref} variant="secondary">{actions.exploreServices[ui]}</ButtonLink>}
     {isServices && <ButtonLink slot="actions" href="#daftar-layanan">{actions.viewServiceList[ui]} <span aria-hidden="true">↓</span></ButtonLink>}

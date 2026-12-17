@@ -33,3 +33,27 @@ test("services hero is a direct child of the layout fullBleed slot", () => {
   assert.ok(heroStart > layoutStart, "hero is missing from the layout");
   assert.ok(contentStart > heroStart, "hero must render before the landing content container");
 });
+
+test("services hero text slider keeps one H1 and gives H2 slides identical heading scale", async () => {
+  const servicesEntry = await readFile(
+    new URL("../src/content/pages/0021-halaman-services.md", import.meta.url),
+    "utf8",
+  );
+  const pageHero = await readFile(
+    new URL("../src/components/page/PageHero.astro", import.meta.url),
+    "utf8",
+  );
+  assert.ok(
+    servicesEntry.includes(
+      "Sertifikasi ISO adalah pengakuan tertulis dari lembaga sertifikasi independen bahwa sistem manajemen, layanan, atau produk organisasi telah memenuhi standar internasional dari International Organization for Standardization (ISO).",
+    ),
+    "services entry must use the exact requested ISO certification intro paragraph",
+  );
+  assert.match(servicesEntry, /slides:\s*\n\s+- eyebrow:/);
+  assert.match(pageHero, /slides=\{block\.slides\}/);
+  assert.match(source, /heroSlideHeadingClass[\s\S]*?text-brand-red/);
+  assert.match(source, /heroSlideDescriptionClass[\s\S]*?text-brand-deepblue/);
+  assert.match(source, /<HeadingTag id="main-menu-hero-title" class=\{heroSlideHeadingClass\}>\{slide\.title\}<\/HeadingTag>/);
+  assert.match(source, /<h2 class=\{heroSlideHeadingClass\}>\{slide\.title\}<\/h2>/);
+  assert.match(source, /data-hero-text-slider/);
+});
