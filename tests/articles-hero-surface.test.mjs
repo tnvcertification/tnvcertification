@@ -41,3 +41,19 @@ test("article detail overlays breadcrumbs on top of the hero with readable surfa
   assert.match(articleLayout, /<Breadcrumbs[\s\S]*?variant="overlay"/);
   assert.match(articleLayout, /hasBreadcrumbOverlay/);
 });
+
+test("articles index hero defines slides matching the 5 service Bento groups", async () => {
+  const articlesEntry = await readFile(
+    new URL("../src/content/pages/0025-halaman-articles.md", import.meta.url),
+    "utf8",
+  );
+  for (const title of [
+    "Sistem Manajemen Inti & Tata Kelola",
+    "K3, Lingkungan & Keselamatan Kontraktor",
+    "Keamanan Informasi, Layanan TI & AI",
+    "Keamanan Pangan & Sektor Industri Khusus",
+    "Akreditasi Laboratorium",
+  ]) {
+    assert.ok(articlesEntry.includes(`title: "${title}"`), `missing slide ${title}`);
+  }
+});
