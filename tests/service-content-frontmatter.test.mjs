@@ -139,7 +139,7 @@ test("ServiceLayout renders a frontmatter hero and blocks without hardcoded labe
   assert.doesNotMatch(layout, /"Layanan"/);
 });
 
-test("ServiceLayout uses the localized service index hero while preserving service alt text", () => {
-  assert.match(layout, /const serviceIndexHeroImage = lang === "en" \? "\/images\/iso-certification-02\.webp" : "\/images\/sertifikasi-iso-01\.webp";/);
-  assert.match(layout, /block=\{\{ \.\.\.hero, image: serviceIndexHeroImage, imageAlt \}\}/);
+test("ServiceLayout uses each service featured image while preserving service alt text", () => {
+  assert.doesNotMatch(layout, /const serviceIndexHeroImage/);
+  assert.match(layout, /block=\{\{ \.\.\.hero, image: fallbackImage\.src, imageAlt \}\}/);
 });
