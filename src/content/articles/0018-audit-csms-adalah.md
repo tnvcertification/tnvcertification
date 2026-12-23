@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-23T10:08:23Z"
+updatedDate: "2026-12-23T10:16:50Z"
 slug: audit-csms-adalah
 lang: id
 translationKey: article.what-is-a-csms-audit
@@ -12,7 +12,7 @@ intro: "Audit CSMS Adalah: Pengertian, Tahapan, dan Kriteria Penilaian adalah pr
   dilaksanakan."
 featuredImage:
   src: /images/articles/audit-csms-lapangan.webp
-  alt: "Audit CSMS adalah penilaian keselamatan kontraktor, digambarkan oleh auditor dan pengawas yang meninjau catatan K3 di lokasi kerja."
+  alt: "Audit CSMS Adalah: Pengertian, Tahapan, dan Kriteria Penilaian adalah penilaian K3 yang digambarkan oleh auditor dan pengawas saat meninjau catatan di lokasi kerja."
 blocks:
   - type: hero
     id: hero-audit-csms-adalah
