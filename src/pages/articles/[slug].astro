@@ -3,7 +3,7 @@ import { getCollection } from "astro:content";
 import ArticleLayout from "../../layouts/ArticleLayout.astro";
 import type { HeroBlock, PageBlock } from "../../data/pages";
 import { siteCrumb } from "../../data/breadcrumbs";
-import { getPublishedArticles, getRelatedArticlesByIds, hreflangAlternates } from "../../data/articles";
+import { getPublishedArticles, getPreviousArticles, getRelatedArticlesByIds, hreflangAlternates } from "../../data/articles";
 import { getPublishedServices } from "../../data/services";
 import { articlePath } from "../../lib/article-routing";
 import { siteSettings } from "../../site";
@@ -53,7 +53,7 @@ const missingRelatedIds = requestedRelatedIds.filter(
 if (missingRelatedIds.length > 0) {
   throw new Error(`Article "${entry.data.slug}" references missing or unpublished relatedArticleIds: ${missingRelatedIds.join(", ")}.`);
 }
-const relatedArticles = getRelatedArticlesByIds(publishedArticles, requestedRelatedIds, entry.data.id);
+const relatedArticles = getRelatedArticlesByIds(publishedArticles, requestedRelatedIds, entry.data.id);\nconst previousArticles = getPreviousArticles(publishedArticles, entry.data.id);\nconst previousArticlesHeading = lang === "en" ? "Previous Articles" : "Artikel Sebelumnya";
 const relatedArticlesHeading = siteSettings.ui.relatedArticles.id;
 const footerDescription = matchedService
   ? siteSettings.footer.serviceDescription(matchedService.data.title, lang)
@@ -93,7 +93,7 @@ const jsonLd = pageJsonLdGraph(
   hero={hero}
   blocks={blocks}
   relatedArticles={relatedArticles}
-  relatedArticlesHeading={relatedArticlesHeading}
+  relatedArticlesHeading={relatedArticlesHeading}\n  previousArticles={previousArticles}\n  previousArticlesHeading={previousArticlesHeading}
   footerDescription={footerDescription}
   jsonLd={jsonLd}
  />
