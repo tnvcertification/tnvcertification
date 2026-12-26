@@ -53,7 +53,9 @@ const missingRelatedIds = requestedRelatedIds.filter(
 if (missingRelatedIds.length > 0) {
   throw new Error(`Article "${entry.data.slug}" references missing or unpublished relatedArticleIds: ${missingRelatedIds.join(", ")}.`);
 }
-const relatedArticles = getRelatedArticlesByIds(publishedArticles, requestedRelatedIds, entry.data.id);\nconst previousArticles = getPreviousArticles(publishedArticles, entry.data.id);\nconst previousArticlesHeading = lang === "en" ? "Previous Articles" : "Artikel Sebelumnya";
+const relatedArticles = getRelatedArticlesByIds(publishedArticles, requestedRelatedIds, entry.data.id);
+const previousArticles = getPreviousArticles(publishedArticles, entry.data.id);
+const previousArticlesHeading = lang === "en" ? "Previous Articles" : "Artikel Sebelumnya";
 const relatedArticlesHeading = siteSettings.ui.relatedArticles.en;
 const footerDescription = matchedService
   ? siteSettings.footer.serviceDescription(matchedService.data.title, lang)
@@ -94,7 +96,9 @@ const jsonLd = pageJsonLdGraph(
   hero={hero}
   blocks={blocks}
   relatedArticles={relatedArticles}
-  relatedArticlesHeading={relatedArticlesHeading}\n  previousArticles={previousArticles}\n  previousArticlesHeading={previousArticlesHeading}
+  relatedArticlesHeading={relatedArticlesHeading}
+  previousArticles={previousArticles}
+  previousArticlesHeading={previousArticlesHeading}
   footerDescription={footerDescription}
   jsonLd={jsonLd}
  />
