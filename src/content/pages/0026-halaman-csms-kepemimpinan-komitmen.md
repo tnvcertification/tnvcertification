@@ -7,8 +7,8 @@ metaDescription: "Memahami peran manajemen dalam CSMS: komitmen pimpinan, peneta
 pubDate: "2026-11-24T00:00:00Z"
 draft: false
 featuredImage:
-  src: "/images/illustrations/csms-kepemimpinan-komitmen-hero.webp"
-  alt: "Kepemimpinan dan Komitmen CSMS adalah banner pimpinan dan tim HSE di area industri."
+  src: "/images/services/csms/csms-kepemimpinan-komitmen-hero.webp"
+  alt: "Kepemimpinan dan Komitmen CSMS adalah foto diskusi tim keselamatan kerja kontraktor di area industri."
 slug: "csms/kepemimpinan-komitmen"
 translationKey: "page-csms-kepemimpinan-komitmen"
 lang: "id"
