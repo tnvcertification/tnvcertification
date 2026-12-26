@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-16T12:01:05Z"
+updatedDate: "2026-12-26T12:16:26Z"
 id: 28
 title: "Organisasi dan Tanggung Jawab CSMS"
 intro: "Organisasi dan Tanggung Jawab CSMS adalah pembagian peran, wewenang, dan jalur komunikasi yang memastikan pengelolaan keselamatan kerja berjalan di seluruh tingkat organisasi kontraktor."
@@ -7,8 +7,8 @@ metaDescription: "Mengkaji struktur organisasi CSMS, penunjukan penanggung jawab
 pubDate: "2026-11-24T00:00:02Z"
 draft: false
 featuredImage:
-  src: "/images/illustrations/csms-organisasi-tanggungjawab.webp"
-  alt: "Organisasi dan Tanggung Jawab CSMS adalah ilustrasi struktur peran dan komunikasi K3LL."
+  src: "/images/services/csms/csms-organisasi-tanggungjawab-hero.webp"
+  alt: "Organisasi dan Tanggung Jawab CSMS adalah foto pembahasan struktur organisasi dan tanggung jawab K3 di area pabrik."
 slug: "csms/organisasi-tanggungjawab"
 translationKey: "page-csms-organisasi-tanggungjawab"
 lang: "id"
