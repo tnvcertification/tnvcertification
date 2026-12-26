@@ -21,7 +21,9 @@ interface Props {
   hero: HeroBlock;
   blocks: PageBlock[];
   relatedArticles?: Article[];
-  relatedArticlesHeading?: string;\n  previousArticles?: Article[];\n  previousArticlesHeading?: string;
+  relatedArticlesHeading?: string;
+  previousArticles?: Article[];
+  previousArticlesHeading?: string;
   footerDescription?: string;
   jsonLd?: Record<string, unknown>;
 }
@@ -39,6 +41,8 @@ const {
   blocks,
   relatedArticles = [],
   relatedArticlesHeading,
+  previousArticles = [],
+  previousArticlesHeading,
   footerDescription,
   jsonLd,
 } = Astro.props;
@@ -60,7 +64,17 @@ const dateFormatter = new Intl.DateTimeFormat(lang === "en" ? "en-US" : "id-ID",
     <p class="text-sm text-ink-subtle"><time datetime={date.toISOString().slice(0, 10)}>{dateFormatter.format(date)}</time></p>
     <PageBlockRenderer blocks={blocks} fallbackImage={fallbackImage} lang={lang} />
   </Container>
-  {previousArticles.length > 0 && previousArticlesHeading && (\n    <Container variant="wide" gutter={false}>\n      <section class="mt-14 border-t border-border pt-12" aria-labelledby="artikel-sebelumnya">\n        <h2 id="artikel-sebelumnya" class="text-2xl font-semibold tracking-tight text-brand-deepblue">{previousArticlesHeading}</h2>\n        <div class="mt-6 grid gap-8 md:grid-cols-2 lg:grid-cols-3">\n          {previousArticles.map((article) => <ArticleCard article={article} />)}\n        </div>\n      </section>\n    </Container>\n  )}\n  {relatedArticles.length > 0 && relatedArticlesHeading && (
+  {previousArticles.length > 0 && previousArticlesHeading && (
+    <Container variant="wide" gutter={false}>
+      <section class="mt-14 border-t border-border pt-12" aria-labelledby="artikel-sebelumnya">
+        <h2 id="artikel-sebelumnya" class="text-2xl font-semibold tracking-tight text-brand-deepblue">{previousArticlesHeading}</h2>
+        <div class="mt-6 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {previousArticles.map((article) => <ArticleCard article={article} />)}
+        </div>
+      </section>
+    </Container>
+  )}
+  {relatedArticles.length > 0 && relatedArticlesHeading && (
     <Container variant="wide" gutter={false}>
       <section class="mt-14 border-t border-border pt-12" aria-labelledby="artikel-terkait">
         <h2 id="artikel-terkait" class="text-2xl font-semibold tracking-tight text-brand-deepblue">{relatedArticlesHeading}</h2>
