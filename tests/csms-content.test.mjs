@@ -61,7 +61,7 @@ for (const { slug, file, raw, data } of topics) {
     assert.equal(data.slug, `csms/${slug}`);
     assert.equal(data.lang, "id");
     assert.equal(data.draft, false);
-    assert.match(data.featuredImage.src, new RegExp(`/csms-${slug}\\.webp$`));
+    assert.match(data.featuredImage.src, new RegExp(`/csms-${slug}(?:-hero)?\\.webp$`));
     assert.doesNotMatch(raw, /konsult|consult|penyusunan dokumen|pendampingan|status layanan/i);
 
     const phrase = `${data.title} adalah`.toLocaleLowerCase("id");
