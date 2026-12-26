@@ -164,6 +164,16 @@ export function getRelatedArticlesByIds(
   return articles.filter((article) => allowed.has(String(article.id)) && String(article.id) !== exclude);
 }
 
+/** Five nearest lower numeric IDs from the same-language published collection. */
+export function getPreviousArticles(articles: Article[], currentArticleId: number | string): Article[] {
+  const currentId = Number(currentArticleId);
+  if (!Number.isSafeInteger(currentId)) return [];
+  return articles
+    .filter((article) => Number(article.id) < currentId)
+    .sort((a, b) => Number(b.id) - Number(a.id))
+    .slice(0, 5);
+}
+
 /** Reciprocal alternates derived from an explicit translationKey group. */
 export function hreflangAlternates(
   translations: Array<{ lang: string; path: string }>,
