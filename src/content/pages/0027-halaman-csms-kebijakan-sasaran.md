@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-16T12:01:04Z"
+updatedDate: "2026-12-26T11:35:57Z"
 id: 27
 title: "Kebijakan dan Sasaran Strategis CSMS"
 intro: "Kebijakan dan Sasaran Strategis CSMS adalah arah tertulis organisasi kontraktor yang mengaitkan komitmen keselamatan dan kesehatan kerja dengan kegiatan operasional yang terukur."
@@ -7,8 +7,8 @@ metaDescription: "Penjelasan kebijakan dan sasaran strategis CSMS, mencakup komi
 pubDate: "2026-11-24T00:00:01Z"
 draft: false
 featuredImage:
-  src: "/images/illustrations/csms-kebijakan-sasaran.webp"
-  alt: "Kebijakan dan Sasaran Strategis CSMS adalah ilustrasi komitmen tertulis dan indikator keselamatan."
+  src: "/images/services/csms/csms-kebijakan-sasaran-hero.webp"
+  alt: "Kebijakan dan Sasaran Strategis CSMS adalah foto rapat tim keselamatan dalam membahas kebijakan K3 di ruang kerja."
 slug: "csms/kebijakan-sasaran"
 translationKey: "page-csms-kebijakan-sasaran"
 lang: "id"
@@ -18,6 +18,8 @@ blocks:
     eyebrow: "Contractor Safety Management System"
     title: "Kebijakan dan Sasaran Strategis CSMS"
     description: "Kebijakan dan Sasaran Strategis CSMS adalah arah tertulis organisasi kontraktor yang mengaitkan komitmen keselamatan dan kesehatan kerja dengan kegiatan operasional yang terukur."
+    image: "/images/services/csms/csms-kebijakan-sasaran-hero.webp"
+    imageAlt: "Tim keselamatan kerja membahas kebijakan K3 dalam rapat koordinasi di ruang kerja."
   - type: content-section
     id: fokus-penilaian
     surface: "white"
