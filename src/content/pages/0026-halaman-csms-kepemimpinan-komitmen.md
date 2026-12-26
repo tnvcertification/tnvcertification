@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-16T12:01:03Z"
+updatedDate: "2026-12-26T09:01:33Z"
 id: 26
 title: "Kepemimpinan dan Komitmen CSMS"
 intro: "Kepemimpinan dan Komitmen CSMS adalah peran manajemen dalam menetapkan arah, memberi teladan, dan mengalokasikan sumber daya untuk pengelolaan keselamatan dan kesehatan kerja kontraktor."
@@ -7,8 +7,8 @@ metaDescription: "Memahami peran manajemen dalam CSMS: komitmen pimpinan, peneta
 pubDate: "2026-11-24T00:00:00Z"
 draft: false
 featuredImage:
-  src: "/images/illustrations/csms-kepemimpinan-komitmen-hero.webp"
-  alt: "Kepemimpinan dan Komitmen CSMS adalah banner pimpinan dan tim HSE di area industri."
+  src: "/images/services/csms/csms-kepemimpinan-komitmen-hero.webp"
+  alt: "Kepemimpinan dan Komitmen CSMS adalah foto diskusi tim keselamatan kerja kontraktor di area industri."
 slug: "csms/kepemimpinan-komitmen"
 translationKey: "page-csms-kepemimpinan-komitmen"
 lang: "id"
@@ -18,6 +18,8 @@ blocks:
     eyebrow: "Contractor Safety Management System"
     title: "Kepemimpinan dan Komitmen CSMS"
     description: "Kepemimpinan dan Komitmen CSMS adalah peran manajemen dalam menetapkan arah, memberi teladan, dan mengalokasikan sumber daya untuk pengelolaan keselamatan dan kesehatan kerja kontraktor."
+    image: "/images/services/csms/csms-kepemimpinan-komitmen-hero.webp"
+    imageAlt: "Diskusi tim keselamatan kerja kontraktor di area industri sebagai gambaran komitmen pimpinan dalam pengelolaan K3LL."
   - type: content-section
     id: fokus-penilaian
     surface: "white"
