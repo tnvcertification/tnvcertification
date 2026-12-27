@@ -119,6 +119,8 @@ File yang diperbaiki:
 
 **Koreksi metadata Batch 1:** Quality Gates #1072 menemukan sembilan duplikasi karena sepuluh konten memakai `updatedDate` yang sama. Koreksi menetapkan timestamp UTC unik berurutan dari `2026-12-27T09:30:00Z` sampai `2026-12-27T09:30:09Z`; setiap nilai tetap lebih baru daripada `pubDate`. Nilai `pubDate` dan `metaDescription` tidak diubah.
 
+**Catatan CI lanjutan:** Quality Gates #1073 meluluskan audit tanggal, type/Astro checks, lint, dan production build, tetapi gagal pada satu test `tests/english-routing-foundation.test.mjs`. Daftar slug artikel yang diharapkan dalam test belum mengikuti urutan aktual setelah sepuluh artikel Batch 1 dipublikasikan. Ekspektasi urutan test diperbarui agar sesuai dengan hasil selector `getPublishedArticles()` yang diurutkan berdasarkan `updatedDate` terbaru. Perubahan test ini tidak mengubah konten atau aturan pengurutan.
+
 ## Status
 
 **Audit selesai; perbaikan sedang berjalan.** Perbaikan `metaDescription` Batch 1 lolos Quality Gates #1071. Koreksi keunikan `updatedDate` sedang divalidasi setelah kegagalan Quality Gates #1072. Batch 2 belum dimulai.
