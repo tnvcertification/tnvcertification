@@ -197,6 +197,28 @@ Seluruh `metaDescription` diawali dengan judul frontmatter secara persis, diikut
 
 Quality Gates #1085 pada commit `cc497c7` **berhasil**. Validate changed editorial content, type/Astro checks, lint, production build, tests, page image uniqueness, SEO/link audit, dan block section audit semuanya lulus.
 
+### Batch 5 — Selesai diperbarui
+
+**Collection:** Articles (3) dan Pages (7)  
+**Jumlah:** 10 konten  
+**Commit konten + tracking:** `a9d44f4`.
+
+File yang diperbaiki:
+1. `src/content/articles/tnv-certification.md`
+2. `src/content/articles/tnv-indonesia-penilaian-kesesuaian.md`
+3. `src/content/articles/tnv-indonesia.md`
+4. `src/content/pages/0010-halaman-about-us.md`
+5. `src/content/pages/0021-halaman-services.md`
+6. `src/content/pages/0022-halaman-csms.md`
+7. `src/content/pages/0023-halaman-trainings.md`
+8. `src/content/pages/0024-halaman-schedules.md`
+9. `src/content/pages/0025-halaman-articles.md`
+10. `src/content/pages/0026-halaman-csms-kepemimpinan-komitmen.md`
+
+Seluruh `metaDescription` diawali judul frontmatter secara persis, diikuti `adalah` karena seluruh konten pada batch ini berbahasa Indonesia. Deskripsi spesifik disusun dengan panjang 135–151 karakter. `updatedDate` diperbarui dengan timestamp UTC unik dari `2026-12-27T10:06:00Z` sampai `2026-12-27T10:06:09Z`; seluruhnya lebih baru daripada `pubDate`. `pubDate`, judul, intro, featured image, dan isi konten lainnya dipertahankan.
+
+Quality Gates #1087 gagal pada satu ekspektasi lama di `tests/english-article-content.test.mjs`: tiga artikel terbaru menggeser artikel ISO 15189 dari halaman pertama ke halaman kedua arsip Indonesia sesuai aturan `updatedDate DESC`. Metadata tidak dikembalikan; ekspektasi pagination diperbaiki pada commit koreksi setelahnya.
+
 ## Status
 
 **Batch 1, Batch 2, Batch 3, dan Batch 4 selesai; semuanya telah lulus CI. Batch 5 telah diperbarui bersama dokumen tracking dalam satu commit.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Batch 3: Quality Gates #1081 dan koreksi akhir #1083. Batch 4: Quality Gates #1085. Total 50 dari 168 konten telah diperbaiki; 118 konten tersisa. Batch berikutnya belum dimulai.
