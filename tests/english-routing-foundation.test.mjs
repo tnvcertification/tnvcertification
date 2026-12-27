@@ -39,40 +39,20 @@ const emptyFallback = {
   existingEnglishPaths: [],
 };
 
-test("published article selector filters by language and keeps ID order", async () => {
+test("published article selector filters by language and sorts by effective update date", async () => {
   const { getPublishedArticles } = await import("../src/data/articles.ts");
-  const id = getPublishedArticles();
+  const id = getPublishedArticles("id");
   const en = getPublishedArticles("en");
-  assert.deepEqual(
-    id.map((article) => article.slug),
-    [
-      "pengendalian-dokumen-iso-9001",
-      "manfaat-sertifikasi-iso-9001-2015-bagi-perusahaan",
-      "manajemen-kualitas-nononkonformitas",
-      "proses-audit-sertifikasi-iso-9001-2015",
-      "penilaian-kepatuhan-terhadap-standar-global",
-      "manajemen-beasiswa-kualitas-di-industri",
-      "sertifikasi-iso-45001-2018",
-      "mengendalikan-risiko-kualitas-di-pabrik",
-      "sertifikasi-iso-9001-2015",
-      "posisi-kualitas-sebagai-talenta-kompetitif",
-      "audit-csms-adalah",
-      "contractor-safety-management-system",
-      "sistem-manajemen-keselamatan-kontraktor",
-      "tnv-indonesia-penilaian-kesesuaian",
-      "tnv-certification-organisasi-indonesia",
-      "tnv-indonesia",
-      "tnv-certification",
-      "core-tools-iatf-16949-apqp-fmea-control-plan",
-      "checklist-persiapan-audit-iatf-16949",
-      "sertifikasi-iatf-16949",
-      "membangun-dan-mengembangkan-laboratorium-iso-15189",
-      "sistem-manajemen-mutu-otomotif",
-      "sertifikasi-iso-iec-20000-1",
-    ],
-  );
-  assert.ok(Array.isArray(en));
+  const compare = (a, b) =>
+    b.effectiveDate.getTime() - a.effectiveDate.getTime() ||
+    b.pubDate.getTime() - a.pubDate.getTime() ||
+    Number(a.id) - Number(b.id) ||
+    a.slug.localeCompare(b.slug);
+
+  assert.ok(id.every((article) => article.lang === "id"));
   assert.ok(en.every((article) => article.lang === "en"));
+  assert.deepEqual(id, [...id].sort(compare));
+  assert.deepEqual(en, [...en].sort(compare));
 });
 
 test("article and training paths use /en only for English records", async () => {
