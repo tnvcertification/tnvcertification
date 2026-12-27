@@ -46,6 +46,16 @@ test("published article selector filters by language and keeps ID order", async 
   assert.deepEqual(
     id.map((article) => article.slug),
     [
+      "pengendalian-dokumen-iso-9001",
+      "manfaat-sertifikasi-iso-9001-2015-bagi-perusahaan",
+      "manajemen-kualitas-nononkonformitas",
+      "proses-audit-sertifikasi-iso-9001-2015",
+      "penilaian-kepatuhan-terhadap-standar-global",
+      "manajemen-beasiswa-kualitas-di-industri",
+      "sertifikasi-iso-45001-2018",
+      "mengendalikan-risiko-kualitas-di-pabrik",
+      "sertifikasi-iso-9001-2015",
+      "posisi-kualitas-sebagai-talenta-kompetitif",
       "audit-csms-adalah",
       "contractor-safety-management-system",
       "sistem-manajemen-keselamatan-kontraktor",
@@ -59,16 +69,6 @@ test("published article selector filters by language and keeps ID order", async 
       "membangun-dan-mengembangkan-laboratorium-iso-15189",
       "sistem-manajemen-mutu-otomotif",
       "sertifikasi-iso-iec-20000-1",
-      "pengendalian-dokumen-iso-9001",
-      "manfaat-sertifikasi-iso-9001-2015-bagi-perusahaan",
-      "manajemen-kualitas-nononkonformitas",
-      "proses-audit-sertifikasi-iso-9001-2015",
-      "penilaian-kepatuhan-terhadap-standar-global",
-      "manajemen-beasiswa-kualitas-di-industri",
-      "sertifikasi-iso-45001-2018",
-      "mengendalikan-risiko-kualitas-di-pabrik",
-      "sertifikasi-iso-9001-2015",
-      "posisi-kualitas-sebagai-talenta-kompetitif",
     ],
   );
   assert.ok(Array.isArray(en));
