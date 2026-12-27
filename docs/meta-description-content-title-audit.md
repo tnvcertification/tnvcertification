@@ -88,8 +88,8 @@ Audit ini hanya memeriksa formula pembuka meta description terhadap content titl
 ## Tracking pengerjaan
 
 **Total temuan awal:** 168 konten dari 170.  
-**Sudah diperbaiki:** 30 konten.  
-**Belum diperbaiki:** 138 konten.  
+**Sudah diperbaiki:** 40 konten.  
+**Belum diperbaiki:** 128 konten.  
 **Rencana:** 17 batch — 16 batch berisi 10 konten dan batch terakhir berisi 8 konten.
 
 ### Batch 1 — Selesai
@@ -175,6 +175,28 @@ Quality Gates #1081 pada commit `6b77ea6` **berhasil**: type/Astro checks, lint,
 
 **Penyempurnaan snippet:** meta description artikel 0021 dipadatkan dari 164 menjadi 154 karakter agar lebih sesuai untuk snippet pencarian. Perubahan dilakukan pada commit `2eb0ab0`; Quality Gates #1083 pada commit tersebut juga **berhasil** dengan seluruh pemeriksaan utama lulus.
 
+
+### Batch 4 — Selesai
+
+**Collection:** Articles  
+**Jumlah:** 10 konten
+
+File yang diperbaiki:
+1. `src/content/articles/audit-preparation-iatf-16949-en.md`
+2. `src/content/articles/contractor-safety-management-system-en.md`
+3. `src/content/articles/contractor-safety-management-system.md`
+4. `src/content/articles/core-tools-iatf-16949-en.md`
+5. `src/content/articles/core-tools-iatf-16949.md`
+6. `src/content/articles/iatf-16949-certification.md`
+7. `src/content/articles/persiapan-audit-iatf-16949.md`
+8. `src/content/articles/sertifikasi-iatf-16949.md`
+9. `src/content/articles/tnv-certification-organisasi-indonesia-en.md`
+10. `src/content/articles/tnv-certification-organisasi-indonesia.md`
+
+Seluruh `metaDescription` diawali dengan judul frontmatter secara persis, diikuti `is` untuk bahasa Inggris atau `adalah` untuk bahasa Indonesia. Deskripsi disusun berdasarkan topik utama setiap artikel (145–160 karakter). `updatedDate` diperbarui dengan detik UTC unik dari `2026-12-27T10:05:00Z` sampai `2026-12-27T10:05:09Z`. `pubDate` dan seluruh isi artikel selain dua field metadata tersebut tidak diubah.
+
+Quality Gates #1085 pada commit `cc497c7` **berhasil**. Validate changed editorial content, type/Astro checks, lint, production build, tests, page image uniqueness, SEO/link audit, dan block section audit semuanya lulus.
+
 ## Status
 
-**Batch 1, Batch 2, dan Batch 3 selesai; semuanya telah lulus CI.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Batch 3: Quality Gates #1081 dan koreksi akhir #1083. Total 30 dari 168 konten telah diperbaiki; 138 konten tersisa. Batch berikutnya belum dimulai.
+**Batch 1, Batch 2, Batch 3, dan Batch 4 selesai; semuanya telah lulus CI.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Batch 3: Quality Gates #1081 dan koreksi akhir #1083. Batch 4: Quality Gates #1085. Total 40 dari 168 konten telah diperbaiki; 128 konten tersisa. Batch berikutnya belum dimulai.
