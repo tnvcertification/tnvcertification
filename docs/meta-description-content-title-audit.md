@@ -123,4 +123,4 @@ File yang diperbaiki:
 
 ## Status
 
-**Audit selesai; perbaikan sedang berjalan.** Perbaikan `metaDescription` Batch 1 lolos Quality Gates #1071. Koreksi keunikan `updatedDate` sedang divalidasi setelah kegagalan Quality Gates #1072. Batch 2 belum dimulai.
+**Batch 1 diperbaiki; validasi CI ulang sedang berjalan.** Koreksi keunikan `updatedDate` telah meluluskan Type/Astro checks pada Quality Gates #1073. Satu test urutan artikel gagal karena ekspektasi test belum diperbarui setelah sepuluh artikel Batch 1 masuk ke daftar publik. Ekspektasi test telah diselaraskan; menunggu hasil Quality Gates setelah koreksi test. Batch 2 belum dimulai.
