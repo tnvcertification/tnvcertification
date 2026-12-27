@@ -88,8 +88,8 @@ Audit ini hanya memeriksa formula pembuka meta description terhadap content titl
 ## Tracking pengerjaan
 
 **Total temuan awal:** 168 konten dari 170.  
-**Sudah diperbaiki:** 40 konten.  
-**Belum diperbaiki:** 128 konten.  
+**Sudah diperbaiki:** 50 konten.  
+**Belum diperbaiki:** 118 konten.  
 **Rencana:** 17 batch — 16 batch berisi 10 konten dan batch terakhir berisi 8 konten.
 
 ### Batch 1 — Selesai
@@ -199,4 +199,4 @@ Quality Gates #1085 pada commit `cc497c7` **berhasil**. Validate changed editori
 
 ## Status
 
-**Batch 1, Batch 2, Batch 3, dan Batch 4 selesai; semuanya telah lulus CI.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Batch 3: Quality Gates #1081 dan koreksi akhir #1083. Batch 4: Quality Gates #1085. Total 40 dari 168 konten telah diperbaiki; 128 konten tersisa. Batch berikutnya belum dimulai.
+**Batch 1, Batch 2, Batch 3, dan Batch 4 selesai; semuanya telah lulus CI. Batch 5 telah diperbarui bersama dokumen tracking dalam satu commit.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Batch 3: Quality Gates #1081 dan koreksi akhir #1083. Batch 4: Quality Gates #1085. Total 50 dari 168 konten telah diperbaiki; 118 konten tersisa. Batch berikutnya belum dimulai.

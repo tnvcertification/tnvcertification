@@ -1,9 +1,9 @@
 ---
-updatedDate: "2026-12-20T03:50:01Z"
+updatedDate: "2026-12-27T10:06:03Z"
 id: 10
 title: "Tentang Inti Prima Sertifikasi"
 intro: "Tentang Inti Prima Sertifikasi adalah halaman yang memperkenalkan fokus organisasi dalam informasi sertifikasi, pelatihan, dan penilaian kepatuhan. Kami menempatkan kejelasan proses, ketepatan informasi, dan tanggung jawab sebagai landasan dalam membangun kepercayaan."
-metaDescription: "Kenali fokus, prinsip kerja, dan komitmen PT. Inti Prima Sertifikasi dalam informasi sertifikasi, pelatihan, dan penilaian kepatuhan."
+metaDescription: "Tentang Inti Prima Sertifikasi adalah pengenalan fokus organisasi, prinsip kerja, dan komitmen dalam informasi sertifikasi, pelatihan, serta kepatuhan."
 pubDate: "2026-10-01T00:00:00Z"
 draft: false
 featuredImage:

@@ -1,9 +1,9 @@
 ---
 title: "TNV Certification"
 intro: "TNV Certification adalah sumber informasi mengenai layanan sertifikasi, audit, dan penilaian kesesuaian yang membantu organisasi memahami pilihan standar serta bukti kesiapan yang perlu disiapkan."
-metaDescription: "Kenali TNV Certification, jenis layanan sertifikasi, cara memilih standar, dan tahapan umum menuju penilaian kesesuaian organisasi."
+metaDescription: "TNV Certification adalah informasi cakupan layanan sertifikasi, pemilihan standar, tahapan audit, dan bukti objektif yang perlu disiapkan organisasi."
 pubDate: "2026-12-17T00:00:12Z"
-updatedDate: "2026-12-17T00:00:13Z"
+updatedDate: "2026-12-27T10:06:00Z"
 categoryIds:
   - "quality-management"
 featuredImage:

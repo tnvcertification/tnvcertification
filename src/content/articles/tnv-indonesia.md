@@ -1,9 +1,9 @@
 ---
 title: "TNV Indonesia"
 intro: "TNV Indonesia adalah penyedia informasi dan layanan penilaian kesesuaian yang membantu organisasi memahami standar, menetapkan ruang lingkup, menyiapkan bukti penerapan, dan menjalani proses sertifikasi secara terarah sesuai persyaratan yang berlaku."
-metaDescription: "Kenali TNV Indonesia, arti Transparent, Neutral & Veritas, prinsip penilaian, cakupan layanan, proses sertifikasi, dan kesiapan organisasi."
+metaDescription: "TNV Indonesia adalah penyedia informasi penilaian kesesuaian tentang prinsip Transparent, Neutral & Veritas, cakupan layanan, dan proses sertifikasi."
 pubDate: "2026-12-17T00:00:14Z"
-updatedDate: "2026-12-17T00:00:15Z"
+updatedDate: "2026-12-27T10:06:02Z"
 categoryIds:
   - "quality-management"
 featuredImage:

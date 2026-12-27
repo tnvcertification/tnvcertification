@@ -1,9 +1,9 @@
 ---
 title: "TNV Indonesia dan Proses Penilaian Kesesuaian"
 intro: "TNV Indonesia dan Proses Penilaian Kesesuaian adalah panduan untuk memahami hubungan antara ruang lingkup organisasi, persyaratan standar, bukti objektif, dan tahapan audit agar hasil penilaian dapat dipahami secara jelas dan digunakan secara bertanggung jawab."
-metaDescription: "TNV Indonesia adalah lembaga sertifikasi sistem manajemen, kompetensi personel, dan kesesuaian produk yang beroperasi di Indonesia berdasarkan standar penilaian kesesuaian internasional"
+metaDescription: "TNV Indonesia dan Proses Penilaian Kesesuaian adalah panduan ruang lingkup, kriteria standar, bukti objektif, audit, dan tindak lanjut hasil penilaian."
 pubDate: "2026-12-17T00:00:20Z"
-updatedDate: "2026-12-17T00:00:21Z"
+updatedDate: "2026-12-27T10:06:01Z"
 categoryIds:
   - "quality-management"
 featuredImage:

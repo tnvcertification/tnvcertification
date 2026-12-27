@@ -1,9 +1,9 @@
 ---
-updatedDate: "2026-12-16T12:00:58Z"
+updatedDate: "2026-12-27T10:06:04Z"
 id: 21
 title: "Sertifikasi ISO"
 intro: "Sertifikasi ISO adalah pengakuan tertulis dari lembaga sertifikasi independen bahwa sistem manajemen, layanan, atau produk organisasi telah memenuhi standar internasional dari International Organization for Standardization (ISO)."
-metaDescription: "Temukan layanan Sertifikasi ISO dari PT. Inti Prima Sertifikasi, termasuk ruang lingkup, tahapan audit, dan informasi proses penilaian."
+metaDescription: "Sertifikasi ISO adalah pengakuan independen atas kesesuaian sistem manajemen dengan standar ISO melalui audit dan evaluasi berbasis bukti."
 pubDate: "2026-11-03T00:00:00Z"
 draft: false
 featuredImage:

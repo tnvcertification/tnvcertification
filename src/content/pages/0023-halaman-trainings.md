@@ -1,9 +1,9 @@
 ---
-updatedDate: "2026-12-16T12:01:00Z"
+updatedDate: "2026-12-27T10:06:06Z"
 id: 23
 title: "Pelatihan ISO"
 intro: "Pelatihan ISO adalah program edukasi atau pembekalan yang mengajarkan konsep, persyaratan, cara penerapan, dan evaluasi standar dari Organisasi Internasional untuk Standardisasi (ISO) kepada individu maupun tim perusahaan."
-metaDescription: "Jelajahi Pelatihan ISO untuk memahami standar ISO 9001 mutu, ISO 14001 lingkungan, ISO 45001 K3, ISO 27001 keamanan informasi, dan standar sistem manajemen lainnya."
+metaDescription: "Pelatihan ISO adalah program pembelajaran persyaratan standar, sistem manajemen, audit internal, dan kompetensi auditor bagi organisasi."
 pubDate: "2026-11-05T00:00:00Z"
 draft: false
 featuredImage:
