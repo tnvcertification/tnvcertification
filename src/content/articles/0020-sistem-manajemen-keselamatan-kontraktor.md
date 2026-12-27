@@ -3,8 +3,7 @@ slug: sistem-manajemen-keselamatan-kontraktor
 lang: id
 translationKey: article.contractor-safety-management-system
 title: "Contractor Safety Management System (CSMS): Panduan Pengelolaan Keselamatan Kontraktor"
-metaDescription: Panduan Contractor Safety Management System (CSMS), tahapan, dokumen, contoh
-  checklist, CSMS Pertamina dan PLN, serta perbedaan Safety Management System penerbangan dan Safety Management System di kapal.
+metaDescription: "Contractor Safety Management System (CSMS): Panduan Pengelolaan Keselamatan Kontraktor adalah kerangka pengendalian risiko K3 kontraktor."
 intro: "Contractor Safety Management System (CSMS): Panduan Pengelolaan Keselamatan Kontraktor
   adalah mekanisme pengelolaan keselamatan dan kesehatan kerja yang digunakan pemilik pekerjaan
   untuk menilai, memilih, mengawasi, dan mengevaluasi kontraktor berdasarkan risiko serta
@@ -528,7 +527,7 @@ blocks:
           pekerjaan.
 id: 20
 pubDate: "2026-12-15T00:00:08Z"
-updatedDate: "2026-12-18T00:10:02Z"
+updatedDate: "2026-12-27T09:31:09Z"
 draft: false
 relatedArticleIds:
   - 2026122001

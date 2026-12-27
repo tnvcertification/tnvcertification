@@ -1,14 +1,12 @@
 ---
-updatedDate: "2026-12-16T12:00:11Z"
+updatedDate: "2026-12-27T09:31:01Z"
 id: 12
 title: Sertifikasi ISO/IEC 20000-1
 intro: Sertifikasi ISO/IEC 20000-1 adalah penilaian kesesuaian independen
   terhadap sistem manajemen layanan organisasi berdasarkan persyaratan standar
   internasional untuk perencanaan, penyampaian, pengendalian, dan peningkatan
   layanan.
-metaDescription: Pelajari sertifikasi ISO/IEC 20000-1, persyaratan sistem
-  manajemen layanan TI, ruang lingkup, proses audit, manfaat, dan persiapan
-  organisasi.
+metaDescription: "Sertifikasi ISO/IEC 20000-1 adalah penilaian sistem manajemen layanan TI terhadap persyaratan standar internasional."
 pubDate: "2026-12-15T00:00:00Z"
 draft: false
 categoryIds:

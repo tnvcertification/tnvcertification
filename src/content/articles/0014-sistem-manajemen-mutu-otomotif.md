@@ -1,13 +1,11 @@
 ---
-updatedDate: "2026-12-16T12:00:13Z"
+updatedDate: "2026-12-27T09:31:03Z"
 id: 14
 title: Sistem Manajemen Mutu Otomotif
 intro: Sistem Manajemen Mutu Otomotif adalah kerangka pengelolaan mutu yang
   membantu organisasi otomotif mengendalikan produk, proses, pemasok, dan risiko
   sepanjang rantai pasok.
-metaDescription: Pelajari Automotive Quality Management System (AQMS), kerangka
-  mutu otomotif, IATF 16949, core tools, pengendalian produksi, pemasok, dan
-  audit.
+metaDescription: "Sistem Manajemen Mutu Otomotif adalah kerangka pengendalian mutu produk, proses, pemasok, dan risiko rantai pasok."
 pubDate: "2026-12-15T00:00:02Z"
 draft: false
 categoryIds:

@@ -88,8 +88,8 @@ Audit ini hanya memeriksa formula pembuka meta description terhadap content titl
 ## Tracking pengerjaan
 
 **Total temuan awal:** 168 konten dari 170.  
-**Sudah diperbaiki:** 10 konten.  
-**Belum diperbaiki:** 158 konten.  
+**Sudah diperbaiki:** 20 konten.  
+**Belum diperbaiki:** 148 konten.  
 **Rencana:** 17 batch — 16 batch berisi 10 konten dan batch terakhir berisi 8 konten.
 
 ### Batch 1 — Selesai
@@ -119,8 +119,29 @@ File yang diperbaiki:
 
 **Koreksi metadata Batch 1:** Quality Gates #1072 menemukan sembilan duplikasi karena sepuluh konten memakai `updatedDate` yang sama. Koreksi menetapkan timestamp UTC unik berurutan dari `2026-12-27T09:30:00Z` sampai `2026-12-27T09:30:09Z`; setiap nilai tetap lebih baru daripada `pubDate`. Nilai `pubDate` dan `metaDescription` tidak diubah.
 
-**Catatan CI lanjutan:** Quality Gates #1073 meluluskan audit tanggal, type/Astro checks, lint, dan production build, tetapi gagal pada satu test `tests/english-routing-foundation.test.mjs`. Daftar slug artikel yang diharapkan dalam test belum mengikuti urutan aktual setelah sepuluh artikel Batch 1 dipublikasikan. Ekspektasi urutan test diperbarui agar sesuai dengan hasil selector `getPublishedArticles()` yang diurutkan berdasarkan `updatedDate` terbaru. Perubahan test ini tidak mengubah konten atau aturan pengurutan.
+**Catatan CI lanjutan:** Quality Gates #1073 gagal pada satu test `tests/english-routing-foundation.test.mjs` karena ekspektasi urutan slug belum mengikuti urutan artikel setelah Batch 1 dipublikasikan. Ekspektasi test diselaraskan pada commit berikutnya. Quality Gates #1074 dan #1075 dibatalkan saat koreksi lanjutan masuk. Quality Gates #1076 pada commit `64884ff` berhasil; seluruh tahapan yang dijalankan, termasuk type/Astro checks, lint, production build, tests, page image uniqueness, SEO/link audit, dan block section audit, lulus.
+
+
+### Batch 2 — Dikerjakan, menunggu validasi CI
+
+**Collection:** Articles  
+**Jumlah:** 10 konten  
+**Rentang inventory:** artikel 0011–0020
+
+File yang diperbaiki:
+1. `src/content/articles/0011-pengendalian-dokumen-iso-9001-en.md`
+2. `src/content/articles/0012-sertifikasi-iso-iec-20000-1.md`
+3. `src/content/articles/0013-iso-iec-20000-1-certification-en.md`
+4. `src/content/articles/0014-sistem-manajemen-mutu-otomotif.md`
+5. `src/content/articles/0015-automotive-quality-management-system-en.md`
+6. `src/content/articles/0016-membangun-dan-mengembangkan-laboratorium-iso-15189.md`
+7. `src/content/articles/0017-building-and-scaling-iso-15189-laboratories-en.md`
+8. `src/content/articles/0018-audit-csms-adalah.md`
+9. `src/content/articles/0019-what-is-a-csms-audit-en.md`
+10. `src/content/articles/0020-sistem-manajemen-keselamatan-kontraktor.md`
+
+Semua `metaDescription` diawali dengan judul frontmatter secara persis, diikuti `is` untuk bahasa Inggris atau `adalah` untuk bahasa Indonesia. Deskripsi dipertahankan ringkas (116–139 karakter). `updatedDate` diperbarui ke waktu UTC saat ini dengan detik unik dari `2026-12-27T09:31:00Z` sampai `2026-12-27T09:31:09Z`. `pubDate` dan isi konten lainnya tidak diubah.
 
 ## Status
 
-**Batch 1 diperbaiki; validasi CI ulang sedang berjalan.** Koreksi keunikan `updatedDate` telah meluluskan Type/Astro checks pada Quality Gates #1073. Satu test urutan artikel gagal karena ekspektasi test belum diperbarui setelah sepuluh artikel Batch 1 masuk ke daftar publik. Ekspektasi test telah diselaraskan; menunggu hasil Quality Gates setelah koreksi test. Batch 2 belum dimulai.
+**Batch 1 selesai dan CI hijau pada Quality Gates #1076. Batch 2 telah diperbarui dan menunggu validasi CI.** Total 20 dari 168 konten telah diperbaiki; 148 konten tersisa. Batch berikutnya belum dimulai.

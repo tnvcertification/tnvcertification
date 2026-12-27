@@ -1,11 +1,10 @@
 ---
-updatedDate: "2026-12-16T12:00:15Z"
+updatedDate: "2026-12-27T09:31:05Z"
 slug: membangun-dan-mengembangkan-laboratorium-iso-15189
 lang: id
 translationKey: article.building-and-scaling-iso-15189-laboratories
 title: Membangun dan Mengembangkan Laboratorium ISO 15189
-metaDescription: Panduan membangun dan mengembangkan laboratorium medik berbasis ISO 15189:2022,
-  dari tata kelola, kompetensi, fasilitas, hingga akreditasi dan jaringan.
+metaDescription: "Membangun dan Mengembangkan Laboratorium ISO 15189 adalah penguatan kompetensi, mutu, fasilitas, dan layanan laboratorium medik."
 intro: Membangun dan Mengembangkan Laboratorium ISO 15189 adalah proses membangun kompetensi teknis
   dan sistem manajemen mutu yang konsisten, lalu memperluas layanan serta lokasi tanpa mengurangi
   keselamatan pasien dan keandalan hasil.

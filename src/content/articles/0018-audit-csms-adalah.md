@@ -1,11 +1,10 @@
 ---
-updatedDate: "2026-12-23T10:16:50Z"
+updatedDate: "2026-12-27T09:31:07Z"
 slug: audit-csms-adalah
 lang: id
 translationKey: article.what-is-a-csms-audit
 title: "Audit CSMS Adalah: Pengertian, Tahapan, dan Kriteria Penilaian"
-metaDescription: Audit CSMS adalah penilaian sistem keselamatan kontraktor untuk mengevaluasi
-  kesiapan, pengendalian risiko K3, dan kinerja pekerjaan.
+metaDescription: "Audit CSMS Adalah: Pengertian, Tahapan, dan Kriteria Penilaian adalah evaluasi kesiapan serta pengendalian risiko K3 kontraktor."
 intro: "Audit CSMS Adalah: Pengertian, Tahapan, dan Kriteria Penilaian adalah proses penilaian
   sistem manajemen keselamatan kontraktor untuk memastikan kebijakan, kompetensi, dan pengendalian
   risiko K3 sesuai dengan persyaratan pemilik pekerjaan serta risiko aktivitas yang akan

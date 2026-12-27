@@ -1,11 +1,10 @@
 ---
-updatedDate: "2026-12-16T12:00:16Z"
+updatedDate: "2026-12-27T09:31:06Z"
 slug: building-and-scaling-iso-15189-laboratories
 lang: en
 translationKey: article.building-and-scaling-iso-15189-laboratories
 title: Building and Scaling ISO 15189 Laboratories
-metaDescription: A practical guide to building and scaling medical laboratories under ISO
-  15189:2022, from governance and competence to facilities, accreditation, and networks.
+metaDescription: "Building and Scaling ISO 15189 Laboratories is the development of laboratory competence, quality systems, facilities, and services."
 intro: Building and Scaling ISO 15189 Laboratories is the process of establishing technical
   competence and a consistent quality management system, then expanding services and sites without
   compromising patient safety or result reliability.

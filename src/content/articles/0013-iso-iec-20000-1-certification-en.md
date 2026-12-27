@@ -1,13 +1,11 @@
 ---
-updatedDate: "2026-12-16T12:00:12Z"
+updatedDate: "2026-12-27T09:31:02Z"
 id: 13
 title: ISO/IEC 20000-1 Certification
 intro: ISO/IEC 20000-1 certification is an independent conformity assessment of
   an organization's service management system against the international
   requirements for planning, delivering, controlling, and improving services.
-metaDescription: Learn about ISO/IEC 20000-1 certification, IT service
-  management system requirements, scope, audit process, benefits, and
-  organizational readiness.
+metaDescription: "ISO/IEC 20000-1 Certification is an independent assessment of an IT service management system against international requirements."
 pubDate: "2026-12-15T00:00:01Z"
 draft: false
 categoryIds:
