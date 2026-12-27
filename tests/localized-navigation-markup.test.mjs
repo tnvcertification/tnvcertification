@@ -49,6 +49,6 @@ test("layout localizes skip link and passes lang to footer", () => {
   assert.match(layout, /import \{ uiLang \} from "\.\.\/lib\/navigation"/);
   assert.match(layout, /const ui = uiLang\(seo\.lang\)/);
   assert.match(layout, /siteSettings\.ui\.skipToContent\[ui\]/);
-  assert.match(layout, /<SiteFooter lang=\{seo\.lang\} description=\{footerDescription\} \/>/);
+  assert.match(layout, /<SiteFooter lang=\{seo\.lang\} description=\{footerDescription\} contentTitle=\{seo\.title\} \/>/);
   assert.doesNotMatch(layout, /Lewati ke konten utama/);
 });
