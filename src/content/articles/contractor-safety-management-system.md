@@ -1,9 +1,9 @@
 ---
 title: "Contractor Safety Management System"
 intro: "Contractor Safety Management System adalah sistem manajemen keselamatan dan kesehatan kerja (K3) yang menghubungkan persyaratan pemberi kerja dengan bukti pengendalian risiko kontraktor sejak prakualifikasi hingga evaluasi akhir proyek. Artikel ini membahas hubungan CSMS dengan Safety Management System lintas sektor, mulai dari industri migas hingga penerbangan dan maritim."
-metaDescription: "Panduan lengkap Contractor Safety Management System (CSMS), dokumen PDF, CSMS sektor migas, serta perbandingan Safety Management System penerbangan dan kapal."
+metaDescription: "Contractor Safety Management System adalah kerangka penilaian bukti K3 kontraktor, pengendalian lapangan, risiko proyek, dan kinerja keselamatan."
 pubDate: "2026-12-20T04:20:01Z"
-updatedDate: "2026-12-20T04:20:02Z"
+updatedDate: "2026-12-27T10:05:02Z"
 categoryIds:
   - "contractor-safety"
 featuredImage:

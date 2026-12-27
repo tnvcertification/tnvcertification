@@ -1,9 +1,9 @@
 ---
 title: "TNV Certification untuk Organisasi di Indonesia"
 intro: "TNV Certification untuk Organisasi di Indonesia adalah panduan untuk memahami bagaimana organisasi memilih ruang lingkup, membaca persyaratan, menyiapkan bukti, dan mengikuti penilaian kesesuaian secara transparan, netral, serta berbasis informasi yang dapat diverifikasi."
-metaDescription: "Panduan TNV Certification untuk organisasi di Indonesia: ruang lingkup, transparansi, netralitas, bukti, tahapan audit, dan pemeliharaan sertifikasi."
+metaDescription: "TNV Certification untuk Organisasi di Indonesia adalah panduan ruang lingkup penilaian, bukti audit, netralitas, keputusan, dan pemeliharaan sertifikasi."
 pubDate: "2026-12-17T00:00:16Z"
-updatedDate: "2026-12-17T00:00:17Z"
+updatedDate: "2026-12-27T10:05:09Z"
 categoryIds:
   - "quality-management"
 featuredImage:

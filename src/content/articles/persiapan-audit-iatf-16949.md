@@ -1,9 +1,9 @@
 ---
 title: "Checklist Persiapan Audit IATF 16949"
 intro: "Checklist Persiapan Audit IATF 16949 adalah panduan untuk menilai kesiapan ruang lingkup, proses, rekaman, dan bukti objektif sebelum organisasi menjalani audit sertifikasi."
-metaDescription: "Gunakan checklist persiapan audit IATF 16949 untuk meninjau ruang lingkup, CSR, proses manufaktur, audit internal, rekaman, dan tindakan korektif."
+metaDescription: "Checklist Persiapan Audit IATF 16949 adalah daftar pemeriksaan ruang lingkup, CSR, pemasok, rekaman produksi, audit internal, dan tindakan korektif."
 pubDate: "2026-12-17T00:00:04Z"
-updatedDate: "2026-12-17T00:00:05Z"
+updatedDate: "2026-12-27T10:05:06Z"
 categoryIds:
   - "quality-management"
 featuredImage:

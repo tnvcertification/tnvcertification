@@ -1,9 +1,9 @@
 ---
 title: "TNV Certification for Organizations in Indonesia"
 intro: "TNV Certification for Organizations in Indonesia is a guide to understanding how organizations define scope, interpret requirements, prepare evidence, and undergo conformity assessment through transparent, neutral, and verifiable information."
-metaDescription: "A guide to TNV Certification for organizations in Indonesia, covering scope, transparency, neutrality, evidence, audits, and certification maintenance."
+metaDescription: "TNV Certification for Organizations in Indonesia is an overview of scope, audit evidence, impartiality, decisions, and certification maintenance."
 pubDate: "2026-12-17T00:00:18Z"
-updatedDate: "2026-12-17T00:00:19Z"
+updatedDate: "2026-12-27T10:05:08Z"
 categoryIds:
   - "quality-management"
 featuredImage:

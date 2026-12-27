@@ -1,9 +1,9 @@
 ---
 title: "IATF 16949 Certification"
 intro: "IATF 16949 Certification is an assessment of an automotive manufacturing organization's quality management system against IATF 16949:2016, ISO 9001:2015, applicable scheme rules, and relevant customer requirements."
-metaDescription: "Explore IATF 16949 scope, supplier eligibility, automotive quality requirements, core tools, audit stages, Rules Sixth Edition, and certificate validity updates."
+metaDescription: "IATF 16949 Certification is an automotive QMS scheme covering eligibility, scope, audit stages, customer requirements, and certification maintenance."
 pubDate: "2026-12-10T00:00:00Z"
-updatedDate: "2026-12-16T12:00:30Z"
+updatedDate: "2026-12-27T10:05:05Z"
 categoryIds:
   - "quality-management"
 featuredImage:

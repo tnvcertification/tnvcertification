@@ -1,9 +1,9 @@
 ---
 title: "IATF 16949 Audit Preparation Checklist"
 intro: "IATF 16949 Audit Preparation Checklist is a guide for reviewing scope, processes, records, and objective evidence before an organization undergoes a certification audit."
-metaDescription: "Use this IATF 16949 audit preparation checklist to review scope, CSRs, manufacturing processes, internal audits, records, and corrective actions."
+metaDescription: "IATF 16949 Audit Preparation Checklist is a review of scope, CSRs, supplier controls, production records, internal audits, and corrective actions."
 pubDate: "2026-12-17T00:00:08Z"
-updatedDate: "2026-12-17T00:00:09Z"
+updatedDate: "2026-12-27T10:05:00Z"
 categoryIds:
   - "quality-management"
 featuredImage:

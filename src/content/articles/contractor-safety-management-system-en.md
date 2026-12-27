@@ -1,9 +1,9 @@
 ---
 title: "Contractor Safety Management System"
 intro: "Contractor Safety Management System is a structured occupational health and safety framework connecting employer requirements with verified contractor risk controls from prequalification through final project evaluation. This guide explains how CSMS works alongside Safety Management Systems in oil and gas, aviation, and maritime operations."
-metaDescription: "Complete guide to Contractor Safety Management System (CSMS), PDF dossier structure, energy-sector practices, and aviation and maritime Safety Management Systems."
+metaDescription: "Contractor Safety Management System is a framework for assessing contractor HSSE evidence, field controls, project risks, and safety performance."
 pubDate: "2026-12-20T04:20:03Z"
-updatedDate: "2026-12-20T04:20:04Z"
+updatedDate: "2026-12-27T10:05:01Z"
 categoryIds:
   - "contractor-safety"
 featuredImage:
