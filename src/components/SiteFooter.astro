@@ -8,9 +8,9 @@ import {
 } from "../site";
 import { navigationHref, navigationLabel, uiLang } from "../lib/navigation";
 
-interface Props { lang: string; description?: string; }
+interface Props { lang: string; description?: string; contentTitle: string; }
 
-const { lang, description } = Astro.props;
+const { lang, description, contentTitle } = Astro.props;
 const ui = uiLang(lang);
 const footerDescription = description ?? siteSettings.ui.footerDescription[ui];
 const labels = siteSettings.ui.footerLabels;
@@ -26,8 +26,7 @@ const fullAddress = `${address.street}, ${address.city}, ${address.province} ${a
         <span class="inline-flex items-center rounded-[var(--radius-control)] bg-white px-2.5 py-1.5">
           <img
             src={organization.logo.url}
-            alt=""
-            aria-hidden="true"
+            alt={`${organization.name} - ${contentTitle}`}
             width={112}
             height={30}
             loading="lazy"
