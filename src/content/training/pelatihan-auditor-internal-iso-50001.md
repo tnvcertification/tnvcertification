@@ -2,9 +2,9 @@
 id: 111
 title: "Pelatihan Auditor Internal ISO 50001"
 intro: "Pelatihan Auditor Internal ISO 50001 adalah program pembelajaran praktis untuk merencanakan, melaksanakan, mendokumentasikan, dan menindaklanjuti audit internal sistem manajemen energi organisasi berdasarkan persyaratan yang berlaku."
-metaDescription: "Bangun kompetensi audit internal ISO 50001 melalui pemahaman kriteria, sampling berbasis proses, bukti objektif, temuan, pelaporan, dan tindak lanjut."
+metaDescription: "Pelatihan Auditor Internal ISO 50001 adalah program untuk mempelajari persyaratan sistem manajemen energi, perencanaan audit, pemeriksaan, pelaporan temuan, dan tindak lanjut audit."
 pubDate: "2026-11-23T00:00:33Z"
-updatedDate: "2026-12-17T12:01:14Z"
+updatedDate: "2026-12-27T05:20:42Z"
 draft: false
 featuredImage: { src: "/images/training/iso-50001.webp", alt: "Pelatihan Auditor Internal ISO 50001 adalah program pembelajaran profesional untuk audit internal sistem manajemen energi." }
 slug: "pelatihan-auditor-internal-iso-50001"
