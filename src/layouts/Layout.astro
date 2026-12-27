@@ -57,7 +57,7 @@ const ui = uiLang(seo.lang);
         </Container>
       )}
     </main>
-    <SiteFooter lang={seo.lang} description={footerDescription} />
+    <SiteFooter lang={seo.lang} description={footerDescription} contentTitle={Astro.props.title} />
     <a
       href="#top"
       data-back-to-top
