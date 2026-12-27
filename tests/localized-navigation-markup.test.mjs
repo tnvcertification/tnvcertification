@@ -27,8 +27,8 @@ test("header localizes menu labels and navigation chrome", () => {
 });
 
 test("footer accepts lang and localizes group titles, links, and back-to-top", () => {
-  assert.match(footer, /interface Props \{\s*lang: string;\s*description\?: string;\s*\}/);
-  assert.match(footer, /const \{ lang, description \} = Astro\.props/);
+  assert.match(footer, /interface Props \{\s*lang: string;\s*description\?: string;\s*contentTitle: string;\s*\}/);
+  assert.match(footer, /const \{ lang, description, contentTitle \} = Astro\.props/);
   assert.match(footer, /siteSettings\.ui\.footerDescription\[ui\]/);
   assert.match(footer, /import \{ navigationHref, navigationLabel, uiLang \} from "\.\.\/lib\/navigation"/);
   assert.match(footer, /navigationLabel\(\{ label: group\.title, labelEn: group\.titleEn \}, lang\)/);
