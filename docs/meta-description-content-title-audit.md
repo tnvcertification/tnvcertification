@@ -88,8 +88,8 @@ Audit ini hanya memeriksa formula pembuka meta description terhadap content titl
 ## Tracking pengerjaan
 
 **Total temuan awal:** 168 konten dari 170.  
-**Sudah diperbaiki:** 20 konten.  
-**Belum diperbaiki:** 148 konten.  
+**Sudah diperbaiki:** 30 konten.  
+**Belum diperbaiki:** 138 konten.  
 **Rencana:** 17 batch — 16 batch berisi 10 konten dan batch terakhir berisi 8 konten.
 
 ### Batch 1 — Selesai
@@ -148,6 +148,29 @@ Semua `metaDescription` diawali dengan judul frontmatter secara persis, diikuti 
 
 Quality Gates #1079 pada commit `e254758` **berhasil**: type/Astro checks, lint, production build, tests, page image uniqueness, SEO/link audit, dan block section audit semuanya lulus.
 
+
+### Batch 3 — Menunggu validasi CI
+
+**Collection:** Articles  
+**Jumlah:** 10 konten  
+**Rentang inventory:** artikel 0021 dan 0300–0308
+
+File yang diperbaiki:
+1. `src/content/articles/0021-contractor-safety-management-system-en.md`
+2. `src/content/articles/0300-posisi-kualitas-sebagai-talenta-kompetitif-en.md`
+3. `src/content/articles/0301-sertifikasi-iso-9001-2015-en.md`
+4. `src/content/articles/0302-mengendalikan-risiko-kualitas-di-pabrik-en.md`
+5. `src/content/articles/0303-sertifikasi-iso-45001-2018-en.md`
+6. `src/content/articles/0304-manajemen-beasiswa-kualitas-di-industri-en.md`
+7. `src/content/articles/0305-penilaian-kepatuhan-terhadap-standar-global-en.md`
+8. `src/content/articles/0306-proses-audit-sertifikasi-iso-9001-2015-en.md`
+9. `src/content/articles/0307-manajemen-kualitas-nononkonformitas-en.md`
+10. `src/content/articles/0308-manfaat-sertifikasi-iso-9001-2015-bagi-perusahaan-en.md`
+
+Seluruh `metaDescription` diawali dengan judul frontmatter secara persis, diikuti `is` karena semua artikel pada batch ini berbahasa Inggris. Deskripsi dibuat ringkas dan spesifik terhadap isi masing-masing artikel. `updatedDate` diperbarui dengan detik UTC unik dari `2026-12-27T09:52:00Z` sampai `2026-12-27T09:52:09Z`. `pubDate` dan isi konten selain metadata tersebut tidak diubah.
+
+**Penyesuaian test pagination:** sepuluh artikel Inggris yang diperbarui kini mendahului artikel ISO 15189 pada urutan arsip berdasarkan `updatedDate DESC`. Test arsip disesuaikan agar artikel ISO 15189 diharapkan berada pada halaman 2 bahasa Inggris, sementara halaman arsip Indonesia tidak berubah.
+
 ## Status
 
-**Batch 1 dan Batch 2 selesai; keduanya telah lulus CI.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Total 20 dari 168 konten telah diperbaiki; 148 konten tersisa. Batch berikutnya belum dimulai.
+**Batch 1 dan Batch 2 selesai; keduanya telah lulus CI. Batch 3 sedang menunggu validasi CI.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Total 30 dari 168 konten telah diperbarui; 138 konten tersisa setelah Batch 3.

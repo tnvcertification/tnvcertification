@@ -1,9 +1,9 @@
 ---
-updatedDate: "2026-12-16T12:00:26Z"
+updatedDate: "2026-12-27T09:52:06Z"
 id: 305
 title: "Assessing Conformity with Global Standards"
 intro: "Assessing Conformity with Global Standards is the process of mapping requirements, testing evidence, and confirming that field practice matches the applicable standard."
-metaDescription: "How to assess conformity with global standards through internal audit, documentation, and verification of work practice."
+metaDescription: "Assessing Conformity with Global Standards is the verification of requirements, evidence, and actual work practices."
 pubDate: "2026-11-10T00:00:14Z"
 draft: false
 featuredImage:

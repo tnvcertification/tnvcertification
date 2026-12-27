@@ -1,9 +1,9 @@
 ---
-updatedDate: "2026-12-16T12:00:25Z"
+updatedDate: "2026-12-27T09:52:05Z"
 id: 304
 title: "Quality Scholarship Management in Industry"
 intro: "Quality Scholarship Management in Industry is a strategy for developing quality talent through education support, training, and clear career paths."
-metaDescription: "Scholarship and quality talent development strategies for building sustained quality competence in industry."
+metaDescription: "Quality Scholarship Management in Industry is a talent-development approach linking education support with quality competence needs."
 pubDate: "2026-11-10T00:00:13Z"
 draft: false
 categoryIds:

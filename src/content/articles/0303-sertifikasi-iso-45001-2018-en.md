@@ -1,9 +1,9 @@
 ---
-updatedDate: "2026-12-16T12:00:24Z"
+updatedDate: "2026-12-27T09:52:04Z"
 id: 303
 title: "ISO 45001:2018 Certification"
 intro: "ISO 45001:2018 Certification is recognition of an occupational health and safety management system that protects workers on an ongoing basis."
-metaDescription: "A guide to ISO 45001:2018 certification for building an OH&S system, managing work risks, and improving worker safety."
+metaDescription: "ISO 45001:2018 Certification is an assessment of an occupational health and safety management system against standard requirements."
 pubDate: "2026-11-10T00:00:12Z"
 draft: false
 categoryIds:

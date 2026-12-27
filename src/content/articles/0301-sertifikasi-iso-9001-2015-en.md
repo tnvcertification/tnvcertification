@@ -2,9 +2,9 @@
 id: 301
 title: "ISO 9001:2026 Certification"
 intro: "ISO 9001:2026 Certification is an independent assessment of an organisation's quality management system against the requirements of the sixth edition published on 16 September 2026."
-metaDescription: "Learn the scope, audit stages, and administrative points organisations should consider when applying for ISO 9001:2026 certification."
+metaDescription: "ISO 9001:2026 Certification is an independent assessment of a quality management system against the sixth edition's requirements."
 pubDate: "2026-11-10T00:00:10Z"
-updatedDate: "2026-12-16T12:00:22Z"
+updatedDate: "2026-12-27T09:52:02Z"
 draft: false
 categoryIds:
   - "quality-management"
