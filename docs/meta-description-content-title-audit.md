@@ -149,7 +149,7 @@ Semua `metaDescription` diawali dengan judul frontmatter secara persis, diikuti 
 Quality Gates #1079 pada commit `e254758` **berhasil**: type/Astro checks, lint, production build, tests, page image uniqueness, SEO/link audit, dan block section audit semuanya lulus.
 
 
-### Batch 3 — Menunggu validasi CI
+### Batch 3 — Selesai
 
 **Collection:** Articles  
 **Jumlah:** 10 konten  
@@ -171,6 +171,8 @@ Seluruh `metaDescription` diawali dengan judul frontmatter secara persis, diikut
 
 **Penyesuaian test pagination:** sepuluh artikel Inggris yang diperbarui kini mendahului artikel ISO 15189 pada urutan arsip berdasarkan `updatedDate DESC`. Test arsip disesuaikan agar artikel ISO 15189 diharapkan berada pada halaman 2 bahasa Inggris, sementara halaman arsip Indonesia tidak berubah.
 
+Quality Gates #1081 pada commit `6b77ea6` **berhasil**: type/Astro checks, lint, production build, tests, page image uniqueness, SEO/link audit, dan block section audit semuanya lulus. Step `Validate changed editorial content` dilewati karena commit juga mengubah test sehingga workflow menjalankan mode validasi penuh; formula meta description dan pasangan timestamp Batch 3 telah diperiksa sebelum commit, sementara audit tanggal global berjalan dalam `pnpm check`.
+
 ## Status
 
-**Batch 1 dan Batch 2 selesai; keduanya telah lulus CI. Batch 3 sedang menunggu validasi CI.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Total 30 dari 168 konten telah diperbarui; 138 konten tersisa setelah Batch 3.
+**Batch 1, Batch 2, dan Batch 3 selesai; semuanya telah lulus CI.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Batch 3: Quality Gates #1081. Total 30 dari 168 konten telah diperbaiki; 138 konten tersisa. Batch berikutnya belum dimulai.
