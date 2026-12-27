@@ -167,7 +167,7 @@ File yang diperbaiki:
 9. `src/content/articles/0307-manajemen-kualitas-nononkonformitas-en.md`
 10. `src/content/articles/0308-manfaat-sertifikasi-iso-9001-2015-bagi-perusahaan-en.md`
 
-Seluruh `metaDescription` diawali dengan judul frontmatter secara persis, diikuti `is` karena semua artikel pada batch ini berbahasa Inggris. Deskripsi dibuat ringkas dan spesifik terhadap isi masing-masing artikel. `updatedDate` diperbarui dengan detik UTC unik dari `2026-12-27T09:52:00Z` sampai `2026-12-27T09:52:09Z`. `pubDate` dan isi konten selain metadata tersebut tidak diubah.
+Seluruh `metaDescription` diawali dengan judul frontmatter secara persis, diikuti `is` karena semua artikel pada batch ini berbahasa Inggris. Deskripsi dibuat ringkas dan spesifik terhadap isi masing-masing artikel (116–154 karakter). `updatedDate` diperbarui dengan detik UTC unik dari `2026-12-27T09:52:00Z` sampai `2026-12-27T09:52:09Z`. `pubDate` dan isi konten selain metadata tersebut tidak diubah.
 
 **Penyesuaian test pagination:** sepuluh artikel Inggris yang diperbarui kini mendahului artikel ISO 15189 pada urutan arsip berdasarkan `updatedDate DESC`. Test arsip disesuaikan agar artikel ISO 15189 diharapkan berada pada halaman 2 bahasa Inggris, sementara halaman arsip Indonesia tidak berubah.
 

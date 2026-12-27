@@ -3,7 +3,7 @@ slug: contractor-safety-management-system
 lang: en
 translationKey: article.contractor-safety-management-system
 title: "Contractor Safety Management System (CSMS): A Guide to Contractor Safety Management"
-metaDescription: "Contractor Safety Management System (CSMS): A Guide to Contractor Safety Management is a risk-based framework for selecting, monitoring, and evaluating contractors."
+metaDescription: "Contractor Safety Management System (CSMS): A Guide to Contractor Safety Management is a framework for evaluating contractor safety risks and performance."
 intro: "Contractor Safety Management System (CSMS): A Guide to Contractor Safety Management is an
   occupational health and safety management mechanism used by a client or asset owner to assess,
   select, monitor, and evaluate contractors according to work risks and requirements."
