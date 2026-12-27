@@ -3,7 +3,8 @@ updatedDate: "2026-12-16T12:00:05Z"
 id: 6
 title: "Penilaian Kepatuhan Terhadap Standar Global"
 intro: "Penilaian Kepatuhan Terhadap Standar Global adalah proses memetakan persyaratan, menguji bukti, dan memastikan praktik lapangan sesuai standar yang berlaku."
-metaDescription: "Penilaian Kepatuhan Terhadap Standar Global adalah proses memeriksa persyaratan, bukti, dan praktik organisasi."pubDate: "2026-11-10T00:00:05Z"
+metaDescription: "Penilaian Kepatuhan Terhadap Standar Global adalah proses memeriksa persyaratan, bukti, dan praktik organisasi."
+pubDate: "2026-11-10T00:00:05Z"
 draft: false
 featuredImage:
   src: "/images/illustrations/article-global-compliance.webp"

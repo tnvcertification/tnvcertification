@@ -3,7 +3,8 @@ updatedDate: "2026-12-16T12:00:03Z"
 id: 4
 title: "Sertifikasi ISO 45001:2018"
 intro: "Sertifikasi ISO 45001:2018 adalah pengakuan atas sistem manajemen keselamatan dan kesehatan kerja yang melindungi pekerja secara berkelanjutan."
-metaDescription: "Sertifikasi ISO 45001:2018 adalah penilaian sistem manajemen K3 untuk mengendalikan risiko dan melindungi pekerja."pubDate: "2026-11-10T00:00:03Z"
+metaDescription: "Sertifikasi ISO 45001:2018 adalah penilaian sistem manajemen K3 untuk mengendalikan risiko dan melindungi pekerja."
+pubDate: "2026-11-10T00:00:03Z"
 draft: false
 categoryIds:
   - "occupational-health-safety"

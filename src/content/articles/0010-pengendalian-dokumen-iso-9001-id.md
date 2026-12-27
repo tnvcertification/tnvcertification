@@ -8,7 +8,8 @@ intro: Prosedur Pengendalian Dokumen ISO 9001 adalah pendekatan sistematis untuk
   siklus hidupnya. Pengendalian yang efektif membantu personel menggunakan
   instruksi yang benar sekaligus menjaga bukti pelaksanaan proses tetap dapat
   ditemukan ketika diperlukan.
-metaDescription: "Prosedur Pengendalian Dokumen ISO 9001 adalah tata cara mengelola persetujuan, distribusi, revisi, dan retensi informasi terdokumentasi."pubDate: "2026-11-30T00:00:00Z"
+metaDescription: "Prosedur Pengendalian Dokumen ISO 9001 adalah tata cara mengelola persetujuan, distribusi, revisi, dan retensi informasi terdokumentasi."
+pubDate: "2026-11-30T00:00:00Z"
 draft: false
 categoryIds:
   - quality-management

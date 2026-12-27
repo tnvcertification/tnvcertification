@@ -3,7 +3,8 @@ updatedDate: "2026-12-16T12:00:00Z"
 id: 1
 title: "Posisi Kualitas sebagai Talenta Kompetitif"
 intro: "Posisi Kualitas sebagai Talenta Kompetitif adalah peran strategis dalam membangun kepercayaan dan daya saing organisasi melalui praktik mutu yang konsisten."
-metaDescription: "Posisi Kualitas sebagai Talenta Kompetitif adalah peran talenta mutu dalam membangun daya saing, kepercayaan pelanggan, dan perbaikan berkelanjutan."pubDate: "2026-11-10T00:00:00Z"
+metaDescription: "Posisi Kualitas sebagai Talenta Kompetitif adalah peran talenta mutu dalam membangun daya saing, kepercayaan pelanggan, dan perbaikan berkelanjutan."
+pubDate: "2026-11-10T00:00:00Z"
 draft: false
 categoryIds:
   - "quality-management"
