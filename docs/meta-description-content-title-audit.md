@@ -122,7 +122,7 @@ File yang diperbaiki:
 **Catatan CI lanjutan:** Quality Gates #1073 gagal pada satu test `tests/english-routing-foundation.test.mjs` karena ekspektasi urutan slug belum mengikuti urutan artikel setelah Batch 1 dipublikasikan. Ekspektasi test diselaraskan pada commit berikutnya. Quality Gates #1074 dan #1075 dibatalkan saat koreksi lanjutan masuk. Quality Gates #1076 pada commit `64884ff` berhasil; seluruh tahapan yang dijalankan, termasuk type/Astro checks, lint, production build, tests, page image uniqueness, SEO/link audit, dan block section audit, lulus.
 
 
-### Batch 2 — Dikerjakan, menunggu validasi CI
+### Batch 2 — Selesai
 
 **Collection:** Articles  
 **Jumlah:** 10 konten  
@@ -140,8 +140,14 @@ File yang diperbaiki:
 9. `src/content/articles/0019-what-is-a-csms-audit-en.md`
 10. `src/content/articles/0020-sistem-manajemen-keselamatan-kontraktor.md`
 
-Semua `metaDescription` diawali dengan judul frontmatter secara persis, diikuti `is` untuk bahasa Inggris atau `adalah` untuk bahasa Indonesia. Deskripsi dipertahankan ringkas (116–139 karakter). `updatedDate` diperbarui ke waktu UTC saat ini dengan detik unik dari `2026-12-27T09:31:00Z` sampai `2026-12-27T09:31:09Z`. `pubDate` dan isi konten lainnya tidak diubah.
+Semua `metaDescription` diawali dengan judul frontmatter secara persis, diikuti `is` untuk bahasa Inggris atau `adalah` untuk bahasa Indonesia. Deskripsi dipertahankan ringkas (116–139 karakter). `updatedDate` diperbarui dengan detik unik dari `2026-12-27T09:31:00Z` sampai `2026-12-27T09:31:09Z`. `pubDate` dan isi konten lainnya tidak diubah.
+
+**Koreksi test setelah Batch 2:** perubahan `updatedDate` mengubah urutan arsip artikel sesuai aturan selector yang memang mengurutkan berdasarkan `updatedDate` terbaru. Dua test yang masih mengunci urutan/pagination lama diperbarui:
+- `tests/english-routing-foundation.test.mjs`: memverifikasi urutan kanonis berdasarkan `effectiveDate`, `pubDate`, ID, dan slug.
+- `tests/english-article-content.test.mjs`: memverifikasi artikel ISO 15189 tampil pada halaman pertama arsip ID dan EN sesuai urutan terbaru.
+
+Quality Gates #1079 pada commit `e254758` **berhasil**: type/Astro checks, lint, production build, tests, page image uniqueness, SEO/link audit, dan block section audit semuanya lulus.
 
 ## Status
 
-**Batch 1 selesai dan CI hijau pada Quality Gates #1076. Batch 2 telah diperbarui dan menunggu validasi CI.** Total 20 dari 168 konten telah diperbaiki; 148 konten tersisa. Batch berikutnya belum dimulai.
+**Batch 1 dan Batch 2 selesai; keduanya telah lulus CI.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Total 20 dari 168 konten telah diperbaiki; 148 konten tersisa. Batch berikutnya belum dimulai.
