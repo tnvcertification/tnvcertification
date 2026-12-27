@@ -173,6 +173,8 @@ Seluruh `metaDescription` diawali dengan judul frontmatter secara persis, diikut
 
 Quality Gates #1081 pada commit `6b77ea6` **berhasil**: type/Astro checks, lint, production build, tests, page image uniqueness, SEO/link audit, dan block section audit semuanya lulus. Step `Validate changed editorial content` dilewati karena commit juga mengubah test sehingga workflow menjalankan mode validasi penuh; formula meta description dan pasangan timestamp Batch 3 telah diperiksa sebelum commit, sementara audit tanggal global berjalan dalam `pnpm check`.
 
+**Penyempurnaan snippet:** meta description artikel 0021 dipadatkan dari 164 menjadi 154 karakter agar lebih sesuai untuk snippet pencarian. Perubahan dilakukan pada commit `2eb0ab0`; Quality Gates #1083 pada commit tersebut juga **berhasil** dengan seluruh pemeriksaan utama lulus.
+
 ## Status
 
-**Batch 1, Batch 2, dan Batch 3 selesai; semuanya telah lulus CI.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Batch 3: Quality Gates #1081. Total 30 dari 168 konten telah diperbaiki; 138 konten tersisa. Batch berikutnya belum dimulai.
+**Batch 1, Batch 2, dan Batch 3 selesai; semuanya telah lulus CI.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Batch 3: Quality Gates #1081 dan koreksi akhir #1083. Total 30 dari 168 konten telah diperbaiki; 138 konten tersisa. Batch berikutnya belum dimulai.
