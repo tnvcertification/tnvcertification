@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-16T12:00:07Z"
+updatedDate: "2026-12-27T09:30:00Z"
 id: 8
 title: "Manajemen Kualitas Nonkonformitas"
 intro: "Manajemen Kualitas Nonkonformitas adalah proses mengendalikan penyimpangan mutu, menindaklanjuti akar penyebab, dan mencegah pengulangannya."

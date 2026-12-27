@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-16T12:00:05Z"
+updatedDate: "2026-12-27T09:30:00Z"
 id: 6
 title: "Penilaian Kepatuhan Terhadap Standar Global"
 intro: "Penilaian Kepatuhan Terhadap Standar Global adalah proses memetakan persyaratan, menguji bukti, dan memastikan praktik lapangan sesuai standar yang berlaku."

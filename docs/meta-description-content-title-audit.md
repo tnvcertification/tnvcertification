@@ -80,11 +80,44 @@ Audit ini hanya memeriksa formula pembuka meta description terhadap content titl
 
 ## Arahan tindak lanjut
 
-1. Perbaiki hanya field `metaDescription` pada 168 file yang teridentifikasi; jangan mengubah `title`, `intro`, isi konten, atau alt gambar sebagai bagian dari pekerjaan ini.
-2. Pertahankan meta description tetap ringkas dan spesifik. Tidak perlu memperpanjangnya demi Google AI.
-3. Gunakan isi halaman—intro, heading, paragraf, definisi, proses, FAQ, dan informasi kontekstual—untuk memberikan penjelasan yang lebih lengkap bagi sistem pencarian dan AI.
-4. Setelah perbaikan, jalankan validator konten dan seluruh quality gates yang tersedia. Pastikan formula bilingual diperiksa otomatis agar tidak kembali menyimpang.
+1. Perbaiki field `metaDescription` pada 168 file yang teridentifikasi dengan pola judul + kata penghubung sesuai bahasa.
+2. Perbarui `updatedDate` pada setiap konten yang metadata-nya diubah. Jangan mengubah `pubDate`, `title`, `intro`, isi konten, atau alt gambar sebagai bagian dari pekerjaan ini.
+3. Pertahankan meta description tetap ringkas dan spesifik. Tidak perlu memperpanjangnya demi Google AI.
+4. Setelah setiap batch, jalankan validator konten dan seluruh quality gates. Batch berikutnya baru dimulai setelah CI hijau.
+
+## Tracking pengerjaan
+
+**Total temuan awal:** 168 konten dari 170.  
+**Sudah diperbaiki:** 10 konten.  
+**Belum diperbaiki:** 158 konten.  
+**Rencana:** 17 batch — 16 batch berisi 10 konten dan batch terakhir berisi 8 konten.
+
+### Batch 1 — Selesai
+
+**Collection:** Articles  
+**Jumlah:** 10 konten  
+**Commit konten awal:** `d54fe7c`  
+**Commit koreksi YAML:** `5539855`
+
+File yang diperbaiki:
+1. `src/content/articles/0001-posisi-kualitas-sebagai-talenta-kompetitif.md`
+2. `src/content/articles/0002-sertifikasi-iso-9001-2015.md`
+3. `src/content/articles/0003-mengendalikan-risiko-kualitas-di-pabrik.md`
+4. `src/content/articles/0004-sertifikasi-iso-45001-2018.md`
+5. `src/content/articles/0005-manajemen-beasiswa-kualitas-di-industri.md`
+6. `src/content/articles/0006-penilaian-kepatuhan-terhadap-standar-global.md`
+7. `src/content/articles/0007-sertifikasi-iso-9001-2015.md`
+8. `src/content/articles/0008-manajemen-kualitas-nononkonformitas.md`
+9. `src/content/articles/0009-sertifikasi-iso-9001-2015.md`
+10. `src/content/articles/0010-pengendalian-dokumen-iso-9001-id.md`
+
+**Catatan CI:**
+- Quality Gates #1070 — gagal pada `Validate changed editorial content` karena nilai `metaDescription` dan `pubDate` tergabung pada satu baris sehingga YAML tidak valid.
+- Format frontmatter diperbaiki melalui commit `5539855`.
+- Quality Gates #1071 — **berhasil**. Validasi editorial, type/Astro checks, lint, production build, tests, page image uniqueness, SEO/link audit, dan block section audit semuanya lulus.
+
+**Koreksi metadata Batch 1:** `updatedDate` seluruh 10 konten ditetapkan ke `2026-12-27T09:30:00Z`; nilai `pubDate` tidak diubah.
 
 ## Status
 
-**Audit selesai; belum ada meta description yang diubah.** Dokumen ini adalah baseline untuk pekerjaan perbaikan berikutnya.
+**Audit selesai; perbaikan sedang berjalan.** Batch 1 selesai dan Quality Gates #1071 hijau. Batch 2 belum dimulai.

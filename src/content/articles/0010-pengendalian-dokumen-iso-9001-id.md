@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-16T12:00:09Z"
+updatedDate: "2026-12-27T09:30:00Z"
 id: 10
 title: Prosedur Pengendalian Dokumen ISO 9001
 intro: Prosedur Pengendalian Dokumen ISO 9001 adalah pendekatan sistematis untuk

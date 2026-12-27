@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-16T12:00:03Z"
+updatedDate: "2026-12-27T09:30:00Z"
 id: 4
 title: "Sertifikasi ISO 45001:2018"
 intro: "Sertifikasi ISO 45001:2018 adalah pengakuan atas sistem manajemen keselamatan dan kesehatan kerja yang melindungi pekerja secara berkelanjutan."
