@@ -238,7 +238,7 @@ File yang diperbaiki:
 
 Seluruh `metaDescription` diawali judul frontmatter secara persis, diikuti `adalah` untuk delapan halaman berbahasa Indonesia dan `is` untuk dua halaman berbahasa Inggris. Deskripsi spesifik memiliki panjang 132–150 karakter. `updatedDate` diperbarui dengan timestamp UTC unik dari `2026-12-27T11:17:00Z` sampai `2026-12-27T11:17:09Z`; seluruhnya lebih baru daripada `pubDate`. `pubDate`, judul, intro, featured image, dan blok isi lainnya dipertahankan.
 
-Quality Gates untuk commit Batch 6: menunggu hasil CI.
+Quality Gates #1089 pada commit `5001e63` **berhasil**. Type/Astro checks, lint, production build, seluruh 937 tests, page image uniqueness audit, SEO/link audit, dan block section audit lulus.
 
 ## Status
 
