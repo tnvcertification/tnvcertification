@@ -112,12 +112,13 @@ File yang diperbaiki:
 10. `src/content/articles/0010-pengendalian-dokumen-iso-9001-id.md`
 
 **Catatan CI:**
+- Quality Gates #1072 — gagal pada `Type and Astro checks` karena sembilan duplikasi `updatedDate` pada sepuluh artikel Batch 1; penyebabnya adalah timestamp yang sama pada seluruh file. Koreksi timestamp unik dilakukan setelah run ini.
 - Quality Gates #1070 — gagal pada `Validate changed editorial content` karena nilai `metaDescription` dan `pubDate` tergabung pada satu baris sehingga YAML tidak valid.
 - Format frontmatter diperbaiki melalui commit `5539855`.
 - Quality Gates #1071 — **berhasil**. Validasi editorial, type/Astro checks, lint, production build, tests, page image uniqueness, SEO/link audit, dan block section audit semuanya lulus.
 
-**Koreksi metadata Batch 1:** `updatedDate` seluruh 10 konten ditetapkan ke `2026-12-27T09:30:00Z`; nilai `pubDate` tidak diubah.
+**Koreksi metadata Batch 1:** Quality Gates #1072 menemukan sembilan duplikasi karena sepuluh konten memakai `updatedDate` yang sama. Koreksi menetapkan timestamp UTC unik berurutan dari `2026-12-27T09:30:00Z` sampai `2026-12-27T09:30:09Z`; setiap nilai tetap lebih baru daripada `pubDate`. Nilai `pubDate` dan `metaDescription` tidak diubah.
 
 ## Status
 
-**Audit selesai; perbaikan sedang berjalan.** Batch 1 selesai dan Quality Gates #1071 hijau. Batch 2 belum dimulai.
+**Audit selesai; perbaikan sedang berjalan.** Perbaikan `metaDescription` Batch 1 lolos Quality Gates #1071. Koreksi keunikan `updatedDate` sedang divalidasi setelah kegagalan Quality Gates #1072. Batch 2 belum dimulai.

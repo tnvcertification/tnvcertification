@@ -4,7 +4,7 @@ title: "Sertifikasi ISO 9001:2026"
 intro: "Sertifikasi ISO 9001:2026 adalah proses penilaian independen terhadap sistem manajemen mutu organisasi berdasarkan persyaratan standar edisi keenam yang diterbitkan pada 16 September 2026."
 metaDescription: "Sertifikasi ISO 9001:2026 adalah penilaian independen atas sistem manajemen mutu berdasarkan persyaratan standar."
 pubDate: "2026-11-10T00:00:01Z"
-updatedDate: "2026-12-27T09:30:00Z"
+updatedDate: "2026-12-27T09:30:01Z"
 draft: false
 categoryIds:
   - "quality-management"

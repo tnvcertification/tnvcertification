@@ -4,7 +4,7 @@ title: "Proses Audit Sertifikasi ISO 9001:2026"
 intro: "Proses Audit Sertifikasi ISO 9001:2026 adalah penilaian sistem manajemen mutu berbasis bukti untuk menentukan kesesuaiannya terhadap persyaratan standar dalam ruang lingkup yang diajukan."
 metaDescription: "Proses Audit Sertifikasi ISO 9001:2026 adalah penilaian berbasis bukti atas kesesuaian sistem manajemen mutu organisasi."
 pubDate: "2026-11-10T00:00:06Z"
-updatedDate: "2026-12-27T09:30:00Z"
+updatedDate: "2026-12-27T09:30:06Z"
 draft: false
 categoryIds:
   - "quality-management"
