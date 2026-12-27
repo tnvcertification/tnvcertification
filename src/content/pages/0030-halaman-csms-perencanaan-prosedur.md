@@ -1,9 +1,9 @@
 ---
-updatedDate: "2026-12-16T12:01:07Z"
+updatedDate: "2026-12-27T11:17:03Z"
 id: 30
 title: "Perencanaan dan Prosedur CSMS"
 intro: "Perencanaan dan Prosedur CSMS adalah rangkaian arahan kerja, metode, dan langkah pengendalian yang digunakan kontraktor untuk melaksanakan pekerjaan secara aman dan konsisten."
-metaDescription: "Melihat peran prosedur kerja aman, izin kerja, dan perencanaan pekerjaan dalam sistem manajemen keselamatan kontraktor."
+metaDescription: "Perencanaan dan Prosedur CSMS adalah pengaturan metode kerja aman, instruksi, izin kerja, dan pengendalian untuk aktivitas berisiko."
 pubDate: "2026-11-24T00:00:04Z"
 draft: false
 featuredImage:

@@ -1,9 +1,9 @@
 ---
-updatedDate: "2026-12-16T12:01:06Z"
+updatedDate: "2026-12-27T11:17:02Z"
 id: 29
 title: "Manajemen Risiko CSMS"
 intro: "Manajemen Risiko CSMS adalah proses mengidentifikasi bahaya, menilai risiko, menetapkan pengendalian, dan memantau efektivitasnya pada pekerjaan yang dijalankan kontraktor."
-metaDescription: "Mengulas identifikasi bahaya, penilaian risiko, hierarki pengendalian, dan pemantauan risiko dalam konteks Contractor Safety Management System."
+metaDescription: "Manajemen Risiko CSMS adalah proses identifikasi bahaya, penilaian risiko pekerjaan, pemilihan pengendalian, dan pemantauan efektivitasnya."
 pubDate: "2026-11-24T00:00:03Z"
 draft: false
 featuredImage:

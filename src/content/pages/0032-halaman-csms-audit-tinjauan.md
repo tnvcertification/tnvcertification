@@ -1,9 +1,9 @@
 ---
-updatedDate: "2026-12-16T12:01:09Z"
+updatedDate: "2026-12-27T11:17:05Z"
 id: 32
 title: "Audit dan Tinjauan CSMS"
 intro: "Audit dan Tinjauan CSMS adalah pemeriksaan berkala terhadap penerapan sistem keselamatan kontraktor untuk menilai kesesuaian, efektivitas, dan kebutuhan perbaikannya."
-metaDescription: "Menguraikan audit internal, tinjauan manajemen, dan tindak koreksi sebagai bagian dari evaluasi penerapan CSMS pada kontraktor."
+metaDescription: "Audit dan Tinjauan CSMS adalah evaluasi berkala atas penerapan keselamatan kontraktor melalui audit, tinjauan manajemen, dan tindakan korektif."
 pubDate: "2026-11-24T00:00:06Z"
 draft: false
 featuredImage:

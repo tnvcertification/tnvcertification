@@ -1,9 +1,9 @@
 ---
-updatedDate: "2026-12-23T10:29:42Z"
+updatedDate: "2026-12-27T11:17:09Z"
 id: 36
 title: "CSMS Preparation Services"
 intro: "CSMS Preparation Services is a structured service for organizing contractor safety documents and readiness evidence against the requirements of an employer or project owner."
-metaDescription: "CSMS preparation services organize contractor safety documents, evidence, and assessment readiness around the project scope and employer requirements."
+metaDescription: "CSMS Preparation Services is an overview of contractor safety management elements, assessment evidence, field controls, and project requirements."
 pubDate: "2026-11-24T00:00:10Z"
 draft: false
 featuredImage:

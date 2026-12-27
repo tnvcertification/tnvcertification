@@ -1,9 +1,9 @@
 ---
-updatedDate: "2026-12-16T12:01:11Z"
+updatedDate: "2026-12-27T11:17:07Z"
 id: 34
 title: "Pencapaian Lainnya dalam CSMS"
 intro: "Pencapaian Lainnya dalam CSMS adalah pengakuan atau inisiatif tambahan di luar delapan elemen utama yang melengkapi gambaran kinerja keselamatan kontraktor."
-metaDescription: "Menjelaskan peran penghargaan, sertifikasi pendukung, dan inisiatif keselamatan tambahan dalam gambaran menyeluruh penerapan CSMS."
+metaDescription: "Pencapaian Lainnya dalam CSMS adalah bukti penguatan keselamatan kontraktor melalui penghargaan, pengakuan, dan inisiatif pendukung yang relevan."
 pubDate: "2026-11-24T00:00:08Z"
 draft: false
 featuredImage:

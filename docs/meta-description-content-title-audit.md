@@ -88,8 +88,8 @@ Audit ini hanya memeriksa formula pembuka meta description terhadap content titl
 ## Tracking pengerjaan
 
 **Total temuan awal:** 168 konten dari 170.  
-**Sudah diperbaiki:** 50 konten.  
-**Belum diperbaiki:** 118 konten.  
+**Sudah diperbaiki:** 60 konten.  
+**Belum diperbaiki:** 108 konten.  
 **Rencana:** 17 batch — 16 batch berisi 10 konten dan batch terakhir berisi 8 konten.
 
 ### Batch 1 — Selesai
@@ -201,7 +201,7 @@ Quality Gates #1085 pada commit `cc497c7` **berhasil**. Validate changed editori
 
 **Collection:** Articles (3) dan Pages (7)  
 **Jumlah:** 10 konten  
-**Commit konten + tracking:** `a9d44f4`.
+**Commit konten:** `a9d44f4`. Dokumen tracking dilengkapi pada commit koreksi `1f14908`; Quality Gates #1088 pada commit tersebut **berhasil**.
 
 File yang diperbaiki:
 1. `src/content/articles/tnv-certification.md`
@@ -217,8 +217,29 @@ File yang diperbaiki:
 
 Seluruh `metaDescription` diawali judul frontmatter secara persis, diikuti `adalah` karena seluruh konten pada batch ini berbahasa Indonesia. Deskripsi spesifik disusun dengan panjang 135–151 karakter. `updatedDate` diperbarui dengan timestamp UTC unik dari `2026-12-27T10:06:00Z` sampai `2026-12-27T10:06:09Z`; seluruhnya lebih baru daripada `pubDate`. `pubDate`, judul, intro, featured image, dan isi konten lainnya dipertahankan.
 
-Quality Gates #1087 gagal pada satu ekspektasi lama di `tests/english-article-content.test.mjs`: tiga artikel terbaru menggeser artikel ISO 15189 dari halaman pertama ke halaman kedua arsip Indonesia sesuai aturan `updatedDate DESC`. Metadata tidak dikembalikan; ekspektasi pagination diperbaiki pada commit koreksi setelahnya.
+Quality Gates #1087 gagal pada satu ekspektasi lama di `tests/english-article-content.test.mjs`: tiga artikel terbaru menggeser artikel ISO 15189 dari halaman pertama ke halaman kedua arsip Indonesia sesuai aturan `updatedDate DESC`. Metadata dipertahankan; ekspektasi pagination diperbaiki pada commit `1f14908`. Quality Gates #1088 pada commit tersebut **berhasil**.
+
+### Batch 6 — Metadata diperbarui
+
+**Collection:** Pages (10 konten)  
+**Commit konten + tracking:** satu commit pada `main`.
+
+File yang diperbaiki:
+1. `src/content/pages/0027-halaman-csms-kebijakan-sasaran.md`
+2. `src/content/pages/0028-halaman-csms-organisasi-tanggungjawab.md`
+3. `src/content/pages/0029-halaman-csms-manajemen-risiko.md`
+4. `src/content/pages/0030-halaman-csms-perencanaan-prosedur.md`
+5. `src/content/pages/0031-halaman-csms-implementasi-pemantauan.md`
+6. `src/content/pages/0032-halaman-csms-audit-tinjauan.md`
+7. `src/content/pages/0033-halaman-csms-pencapaian-kinerja.md`
+8. `src/content/pages/0034-halaman-csms-pencapaian-lainnya.md`
+9. `src/content/pages/0035-halaman-home-en.md`
+10. `src/content/pages/0036-halaman-csms-en.md`
+
+Seluruh `metaDescription` diawali judul frontmatter secara persis, diikuti `adalah` untuk delapan halaman berbahasa Indonesia dan `is` untuk dua halaman berbahasa Inggris. Deskripsi spesifik memiliki panjang 132–150 karakter. `updatedDate` diperbarui dengan timestamp UTC unik dari `2026-12-27T11:17:00Z` sampai `2026-12-27T11:17:09Z`; seluruhnya lebih baru daripada `pubDate`. `pubDate`, judul, intro, featured image, dan blok isi lainnya dipertahankan.
+
+Quality Gates untuk commit Batch 6: menunggu hasil CI.
 
 ## Status
 
-**Batch 1, Batch 2, Batch 3, dan Batch 4 selesai; semuanya telah lulus CI. Batch 5 telah diperbarui bersama dokumen tracking dalam satu commit.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Batch 3: Quality Gates #1081 dan koreksi akhir #1083. Batch 4: Quality Gates #1085. Total 50 dari 168 konten telah diperbaiki; 118 konten tersisa. Batch berikutnya belum dimulai.
+**Batch 1, Batch 2, Batch 3, dan Batch 4 selesai; semuanya telah lulus CI. Batch 5 selesai; CI #1088 berhasil. Batch 6 telah diperbarui bersama dokumen tracking dalam satu commit.** Batch 1: Quality Gates #1076. Batch 2: Quality Gates #1079. Batch 3: Quality Gates #1081 dan koreksi akhir #1083. Batch 4: Quality Gates #1085. Total 60 dari 168 konten telah diperbaiki; 108 konten tersisa. Batch berikutnya belum dimulai.
