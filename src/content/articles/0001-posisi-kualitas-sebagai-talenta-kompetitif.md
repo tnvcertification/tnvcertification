@@ -199,5 +199,5 @@ blocks:
     description: Pelajari informasi sertifikasi ISO 9001 dan bagaimana penilaian kesesuaian dilakukan secara independen berdasarkan persyaratan standar.
     link:
       label: Informasi Sertifikasi ISO 9001
-      url: "/services/sertifikasi-iso-9001/"
+      url: "/services/sertifikasi-iso-9001-2026/"
 ---
