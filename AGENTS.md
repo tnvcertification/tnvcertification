@@ -5,6 +5,7 @@ Build and maintain the PT. Inti Prima Sertifikasi website as a polished, content
 
 ## Work rules
 - Read relevant existing code and documentation before changing it. Follow the established patterns unless there is a concrete reason to improve them.
+- **Mandatory content-work reference:** before creating, editing, reviewing, validating, or committing any public content or content metadata, read and apply `docs/content-editorial-standards.md` in full. Treat its featured-image alt rules and pre-commit checklist as required preventive checks, not optional guidance.
 - Check write access to the upstream repository before starting work. If upstream write access is available, create new content and make content changes directly on `tnvcertification/tnvcertification` `main`, validate, and push `main`; do not create a pull request for content creation or content changes made directly in upstream. If upstream write access is unavailable, create a branch from the latest `upstream/main` in the fork, push that branch to `origin`, and open the pull request from the fork against upstream `main`.
 - Keep changes focused. Do not rewrite unrelated files, introduce speculative abstractions, or add dependencies without a clear need.
 - Report what changed, validation performed, and any validation that could not be run. Never claim tests/builds succeeded without actually running them.
