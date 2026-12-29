@@ -8,7 +8,7 @@ pubDate: "2026-11-10T00:00:05Z"
 draft: false
 featuredImage:
   src: "/images/illustrations/article-global-compliance.webp"
-  alt: "PT. Intiprima Sertifikasi - Penilaian Kepatuhan Terhadap Standar Global"
+  alt: "PT. Intiprima Sertifikasi - Penilaian Kepatuhan Terhadap Standar Global adalah evaluasi kesesuaian organisasi."
 slug: "penilaian-kepatuhan-terhadap-standar-global"
 translationKey: "article-penilaian-kepatuhan-terhadap-standar-global"
 lang: "id"
