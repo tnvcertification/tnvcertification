@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-29T19:25:42Z"
+updatedDate: "2026-12-29T19:35:17Z"
 id: 302
 title: "Controlling Quality Risk in a Factory"
 intro: "Controlling Quality Risk in a Factory is a systematic approach to identifying potential process failures, assessing their consequences, and maintaining effective controls from incoming materials through production and delivery."
@@ -289,3 +289,4 @@ blocks:
         text: "Is final inspection enough to assure quality?"
       - type: paragraph
         text: "No. Final inspection can verify only the characteristics that can be checked at that stage using the selected method and sampling approach. Prevention and in-process monitoring remain necessary, particularly for hidden defects, special processes, and characteristics that may change after the product is used."
+---
