@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-30T00:00:00Z"
+updatedDate: "2026-12-30T01:00:00Z"
 id: 305
 title: "Assessing Conformity with Global Standards"
 intro: "Assessing Conformity with Global Standards is a systematic process for evaluating an organisation's policies, management systems, processes, and practices against relevant international standards and other applicable obligations."
