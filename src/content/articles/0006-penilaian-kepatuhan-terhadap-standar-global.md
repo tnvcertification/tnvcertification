@@ -311,3 +311,4 @@ blocks:
     id: kesimpulan-penilaian-kepatuhan-standar-global
     title: Kesimpulan
     description: "Penilaian kepatuhan terhadap standar global membantu organisasi memahami dan membuktikan kesesuaian terhadap standar internasional, regulasi, persyaratan pelanggan, serta komitmen yang relevan. Proses yang efektif membutuhkan ruang lingkup dan kriteria yang jelas, pemetaan kewajiban, analisis risiko, bukti objektif, pemeriksaan yang kompeten, serta tindak lanjut yang dapat diverifikasi. Standar seperti ISO 37301, ISO 37001, ISO/IEC 27001, ISO/IEC 42001, ISO 9001, ISO 14001, dan ISO 45001 dapat digunakan sesuai kebutuhan dan karakteristik organisasi, sementara kerangka seperti GRI, IFRS, Better Work CAT, dan PRISMA memiliki tujuan serta konteks penerapan yang berbeda. Pada akhirnya, kepercayaan terhadap kepatuhan dibangun melalui penerapan yang konsisten dan klaim yang sesuai dengan bukti serta ruang lingkup penilaian."
+---
