@@ -141,6 +141,112 @@ Sebelum commit setiap berkas konten:
 
 ---
 
+---
+
+## Matriks validator aktif dan pemeriksaan hasil build
+
+Bagian ini memetakan aturan editorial ke validator yang benar-benar tersedia di repository. Nama perintah harus diperiksa di `package.json`; jangan mengasumsikan semua audit dijalankan oleh satu perintah.
+
+### 1. Validasi tanggal konten — `audit:content-dates`
+
+Script: `scripts/audit-content-dates.mjs`.
+
+- Memeriksa berkas Markdown dan YAML di `src/content` serta `docs/drafts`; berkas dengan akhiran `-research.md` dikecualikan.
+- Setiap berkas harus memiliki tepat satu `pubDate` dan satu `updatedDate`.
+- Kedua nilai harus berupa timestamp UTC ISO-8601 dengan presisi detik dan akhiran `Z`, serta harus merupakan tanggal/waktu yang valid.
+- Nilai `pubDate` harus unik secara global; nilai `updatedDate` juga harus unik secara global.
+- `updatedDate` harus lebih baru daripada `pubDate`.
+- Script memiliki mode perbaikan `--fix`; jangan menjalankannya secara massal tanpa memeriksa dampak diff. Untuk perubahan konten biasa, tetapkan timestamp unik secara sengaja dan tinjau hasilnya.
+
+Perintah ini dijalankan pada `prebuild` dan juga tersedia sebagai `pnpm audit:content-dates`. Perubahan tanggal bukan sekadar memperbarui tampilan; seluruh korpus harus tetap memenuhi keunikan global.
+
+### 2. Validasi konten yang berubah — `validate:changed`
+
+Script: `scripts/validate-changed-content.mjs`.
+
+- Mengambil daftar berkas Markdown/MDX yang berubah dari rentang commit yang diberikan.
+- Hanya perubahan dengan status Git `A` atau `M` yang diterima. Status lain atau path di luar koleksi editorial menghentikan selective validation dan memerlukan jalur validasi penuh.
+- Memastikan delimiter frontmatter benar, YAML dapat diparse, dan hasil parse berupa object.
+- Menjalankan validator entri individual serta pemeriksaan frontmatter-only.
+- Pemeriksaan lintas entri seperti duplikasi global, taxonomy, certification scheme, dan relasi tetap menjadi tanggung jawab full Astro build; selective validation bukan pengganti build penuh.
+
+Perintah: `pnpm validate:changed <base-sha> <head-sha>`. Selalu gunakan SHA rentang yang benar, jangan mengarang base commit.
+
+### 3. Audit SEO, canonical, tautan, dan sitemap — `audit:seo`
+
+Script: `scripts/audit-seo-build.mjs`. Audit dilakukan pada HTML hasil build di `dist`.
+
+Untuk setiap halaman HTML normal, validator memeriksa:
+
+- Tepat satu elemen `<title>`.
+- Tepat satu meta description.
+- Tepat satu canonical link.
+- Tepat satu elemen H1.
+- Tidak ada canonical URL duplikat di antara halaman yang diaudit.
+- Setiap tautan internal yang dapat diperiksa memiliki format URL valid dan target halaman yang benar-benar ada pada hasil build.
+- Sitemap XML harus ditemukan (`sitemap-index.xml` atau `sitemap.xml`).
+- Setiap `loc` pada sitemap harus berupa URL valid; sitemap bertingkat ditelusuri; setiap URL halaman harus memiliki hasil build yang sesuai.
+
+Pengecualian yang memang diterapkan script: file verifikasi Google Search Console bukan halaman editorial; halaman redirect berbasis meta refresh tidak diwajibkan memiliki metadata editorial/canonical, tetapi tautan internalnya tetap diperiksa. Jangan menghapus pengecualian tersebut dengan mengubah file verifikasi menjadi halaman konten biasa.
+
+### 4. Audit gambar utama dan hero — `audit:page-images`
+
+Script: `scripts/audit-page-images.mjs`, dengan aturan rekaman gambar dari `src/lib/page-image-validation.mjs`.
+
+- Setiap halaman HTML hasil build (kecuali artefak verifikasi Google dan redirect) harus memiliki canonical, kecuali penanganan khusus halaman 404.
+- Setiap URL halaman harus memiliki tepat satu elemen gambar yang ditandai `data-page-image`.
+- `src` gambar utama harus berupa path lokal root-relative, dan aset yang dirujuk harus benar-benar tersedia di `dist`.
+- Validator membandingkan hash aset untuk mendeteksi pemakaian ulang gambar utama yang tidak diperbolehkan.
+- Halaman arsip dan pagination dikelompokkan; halaman detail jadwal ID/EN dapat berbagi gambar sesuai pengecualian yang ditetapkan validator.
+- Route yang diwajibkan memiliki hero harus menampilkan H1, paragraf intro, dan featured image di dalam hero yang sama. Cakupan route ditentukan oleh `isHeroRequiredRoute()` di script, bukan asumsi manual.
+
+Alt text dan kecocokan alt dengan judul tetap divalidasi oleh validator konten; audit gambar hasil build ini berfokus pada keberadaan, penempatan, path, aset, dan keunikan gambar utama.
+
+### 5. Audit struktur block — `audit:blocks`
+
+Script: `scripts/audit-block-sections.mjs`. Cakupan saat ini adalah halaman hasil build pada direktori `services`, `trainings`, `en/services`, dan `en/trainings`.
+
+Setiap elemen section/aside yang memakai `block-section` diperiksa untuk memastikan:
+
+- Memiliki ID yang valid dengan pola kebab-case dan tidak duplikat pada halaman yang sama.
+- Memiliki tepat satu kelas tipe block yang dikenal: `content-section`, `faq`, `howto`, atau `cta`.
+- Memiliki tepat satu kelas surface yang dikenal: `white`, `blue`, `navy`, `mint`, `coral`, atau `cream`.
+- Memiliki `aria-labelledby` yang menunjuk ke elemen heading di dalam block yang sama.
+- Tidak menggunakan kelas warna hex hardcoded.
+
+Jangan menganggap pemeriksaan ini mencakup seluruh route website; cakupan direktori di atas adalah batas aktual script saat ini.
+
+### 6. Audit hierarchy dan bahasa heading hasil render — `audit:headings`
+
+Script: `scripts/audit-heading-hierarchy.mjs`. Script dijalankan setelah build melalui `postbuild`, dan tersedia sebagai `pnpm audit:headings`.
+
+- Memeriksa urutan seluruh heading H1–H6 pada HTML hasil render; tingkat heading tidak boleh melompat, misalnya H1 langsung diikuti H3.
+- Pada halaman berbahasa Inggris, heading H2 untuk block FAQ dan HowTo tidak boleh mengandung istilah Indonesia yang masuk daftar pemeriksaan script.
+- Pemeriksaan ini melengkapi validasi struktur heading pada Markdown: komponen/layout dapat menghasilkan heading tambahan, sehingga HTML hasil render juga wajib diperiksa.
+
+### 7. Hubungan validator dengan Quality Gates CI
+
+Workflow `.github/workflows/quality.yml` menjalankan urutan utama berikut:
+
+1. Klasifikasi perubahan untuk menentukan mode build.
+2. `validate:changed` jika perubahan diklasifikasikan sebagai content-only.
+3. `pnpm check` untuk audit tanggal, sinkronisasi Astro, dan pemeriksaan TypeScript.
+4. `pnpm lint`.
+5. `pnpm build`, termasuk `prebuild` dan `postbuild`.
+6. `pnpm test`.
+7. `pnpm audit:page-images`.
+8. `pnpm audit:seo`.
+9. `pnpm audit:blocks`.
+
+Catatan penting: langkah `validate:changed` dapat dilewati untuk perubahan yang bukan content-only. Itu bukan berarti validasi konten tidak diperlukan; `check`, build, tes, dan audit sesuai workflow tetap harus diperhatikan. Status akhir pekerjaan hanya boleh dilaporkan berhasil setelah seluruh job Quality Gates berstatus `success`.
+
+### 8. Batas cakupan dan disiplin dokumentasi
+
+- Dokumentasikan validator berdasarkan perilaku script saat ini. Jangan menulis bahwa sebuah aturan diperiksa otomatis jika pemeriksaannya hanya manual atau masih berupa backlog.
+- Jika script, cakupan route, pengecualian, atau urutan CI berubah, perbarui matriks ini dalam perubahan yang sama.
+- Bedakan validator sumber/frontmatter, validator lintas entri, audit HTML hasil build, unit/integration tests, dan pemeriksaan manual. Masing-masing menemukan jenis masalah yang berbeda.
+- Jangan menyimpulkan bahwa lolos satu audit berarti semua aspek konten sudah valid. Periksa seluruh Quality Gates dan diagnostik yang relevan.
+
 ## Peralatan untuk korpus Markdown besar
 
 Ketika jumlah berkas konten melebihi ratusan, alat yang dibutuhkan adalah content tooling, bukan code graph. CodeGraph memetakan simbol, call path, dan dependency kode. Alat itu tidak memvalidasi makna editorial, pasangan terjemahan, atau aturan konten proyek ini.
