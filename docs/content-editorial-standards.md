@@ -93,6 +93,54 @@ Untuk bahasa Indonesia, terapkan pemeriksaan batas yang sama dan gunakan `adalah
 
 ---
 
+## Validasi YAML frontmatter: pencegahan error parsing
+
+Kesalahan YAML frontmatter pernah menyebabkan validasi konten gagal karena delimiter penutup tidak ada. Aturan ini wajib diterapkan pada setiap pembuatan atau pengeditan berkas konten Markdown.
+
+### Struktur delimiter
+
+- Frontmatter YAML harus dimulai dengan delimiter `---` pada baris pertama berkas.
+- Frontmatter harus diakhiri dengan delimiter `---` tersendiri pada baris berikutnya, sebelum isi Markdown dimulai.
+- Jangan menghapus, memindahkan, atau menggabungkan delimiter pembuka/penutup ketika mengedit metadata.
+- Pastikan delimiter penutup bukan bagian dari nilai scalar, komentar, atau fenced code block; ia harus menjadi baris delimiter frontmatter yang berdiri sendiri.
+- Setelah delimiter penutup, isi Markdown (misalnya intro atau section) harus berada di luar frontmatter.
+- Berkas yang hanya berisi frontmatter tanpa delimiter penutup dianggap tidak valid, meskipun semua field YAML tampak benar.
+
+Contoh struktur minimum yang valid:
+
+```yaml
+---
+title: "Contoh Judul"
+lang: "id"
+draft: false
+---
+```
+
+### Pemeriksaan nilai YAML
+
+- Gunakan string berpetik untuk nilai yang mengandung karakter yang dapat ditafsirkan khusus oleh YAML, termasuk titik dua diikuti spasi, tanda pagar, tanda kutip, atau karakter sintaks lain.
+- Untuk teks panjang atau multiline, gunakan block scalar YAML (`>` atau `|`) dengan indentasi konsisten.
+- Pastikan indentasi konsisten menggunakan spasi; jangan gunakan tab.
+- Pastikan array, object bertingkat, boolean, tanggal, dan nilai null memakai sintaks YAML yang benar dan tipe yang sesuai schema Astro.
+- Hindari duplikasi key dalam mapping YAML.
+- Jangan mengubah nama atau tipe field schema hanya untuk mengatasi parsing error.
+
+### Preflight YAML wajib
+
+Sebelum commit setiap berkas konten:
+
+1. Periksa baris pertama berkas adalah `---`.
+2. Pastikan ada delimiter penutup `---` yang berdiri sendiri setelah seluruh metadata dan sebelum konten Markdown.
+3. Parse frontmatter menggunakan parser/validator repository yang sebenarnya; jangan mengandalkan inspeksi visual atau regex saja.
+4. Jalankan schema validation Astro/content dan validator editorial pada semua berkas yang berubah.
+5. Jika ada pasangan ID/EN, parse dan validasi kedua berkas secara terpisah.
+6. Setelah perubahan metadata, periksa diff dari awal sampai akhir frontmatter untuk memastikan delimiter, indentasi, kutip, dan struktur nested tidak rusak.
+7. Jangan commit jika parser YAML, schema validation, atau preflight editorial gagal. Perbaiki berdasarkan pesan error yang tepat, lalu ulangi seluruh preflight.
+
+**Larangan:** jangan menyatakan berkas valid hanya karena perubahan yang dilakukan tampak kecil. Satu delimiter penutup yang hilang dapat membuat seluruh isi setelah frontmatter dibaca sebagai bagian YAML dan menggagalkan validasi.
+
+---
+
 ## Peralatan untuk korpus Markdown besar
 
 Ketika jumlah berkas konten melebihi ratusan, alat yang dibutuhkan adalah content tooling, bukan code graph. CodeGraph memetakan simbol, call path, dan dependency kode. Alat itu tidak memvalidasi makna editorial, pasangan terjemahan, atau aturan konten proyek ini.
