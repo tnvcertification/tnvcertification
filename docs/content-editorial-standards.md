@@ -53,6 +53,24 @@ Peringkat bukan target yang dikejar dengan menambah panjang artikel secara arbit
 
 Hasil diskusi internal dan evaluasi proses tetap berada di dokumentasi agent atau catatan operasional, bukan di konten publik.
 
+## Kesetaraan substansi pasangan terjemahan ID/EN
+
+Artikel atau halaman dalam bahasa Indonesia dan bahasa Inggris yang saling berpasangan harus memiliki **kesetaraan substansi dan cakupan informasi**, bukan kesamaan mekanis pada jumlah atau susunan block.
+
+Aturan wajib:
+
+- Tidak ada ketentuan editorial bahwa jumlah seluruh block, jumlah `content-section`, atau urutan block ID dan EN harus selalu sama.
+- Setiap bahasa harus tetap utuh, akurat, mudah dipahami, dan memenuhi kebutuhan pembaca dalam bahasa tersebut. Cakupan topik penting, fakta, persyaratan, risiko, proses, dan kesimpulan yang relevan harus setara; penjelasan dapat disusun dengan jumlah atau jenis block yang berbeda.
+- Perbedaan struktur diperbolehkan apabila sesuai dengan kelaziman bahasa, konteks pembaca, kejelasan alur, dan tujuan editorial. Jangan menambah block kosong, repetitif, atau tidak bermakna hanya untuk menyamakan hitungan.
+- Periksa setiap berkas secara mandiri terhadap schema, aturan frontmatter, metadata, alt, heading hierarchy, dan validator yang berlaku untuk berkas tersebut. Kelulusan satu bahasa tidak membuktikan bahasa pasangannya valid.
+- Saat test atau validator mengharuskan jumlah block tertentu, baca implementasi dan diagnostiknya untuk mengetahui kontrak yang sebenarnya. Jangan langsung menyimpulkan bahwa jumlah block harus sama antarbahasa, dan jangan mengubah konten hanya demi memenuhi angka tanpa alasan editorial.
+- Jika test memaksakan kesamaan jumlah block yang tidak menjadi kebijakan editorial, perlakukan sebagai potensi ketidaksesuaian test terhadap standar. Evaluasi dan perbaiki test secara terpisah dengan alasan yang terdokumentasi; jangan melemahkan validator lain atau menghapus pemeriksaan substansi.
+- Translation parity check yang direncanakan harus menilai hubungan pasangan, metadata wajib, dan cakupan substansi. Ia tidak boleh menjadikan jumlah atau urutan block identik sebagai syarat lulus.
+
+**Prinsip:** ukur kesetaraan terjemahan dari kelengkapan makna dan informasi yang diterima pembaca, bukan dari jumlah block. Struktur adalah alat penyampaian, bukan target hitungan.
+
+---
+
 ## Aturan operasional featured image dan pencegahan kegagalan CI
 
 Aturan ini wajib diperiksa setiap kali membuat atau mengubah konten, termasuk artikel ID/EN, halaman layanan, pelatihan, jadwal, dan halaman umum. Jangan mengandalkan ingatan atau hanya memeriksa apakah kalimat alt terdengar alami.
