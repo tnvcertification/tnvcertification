@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-29T19:35:17Z"
+updatedDate: "2026-12-29T19:40:01Z"
 id: 302
 title: "Controlling Quality Risk in a Factory"
 intro: "Controlling Quality Risk in a Factory is a systematic approach to identifying potential process failures, assessing their consequences, and maintaining effective controls from incoming materials through production and delivery."
@@ -289,4 +289,8 @@ blocks:
         text: "Is final inspection enough to assure quality?"
       - type: paragraph
         text: "No. Final inspection can verify only the characteristics that can be checked at that stage using the selected method and sampling approach. Prevention and in-process monitoring remain necessary, particularly for hidden defects, special processes, and characteristics that may change after the product is used."
+  - type: content-section
+    id: conclusion-quality-risk-control-in-factories-en
+    title: "Conclusion"
+    description: "Effective quality risk control in a factory involves more than final inspection or maintaining a risk register. Organisations need to understand process flows, identify potential failure sources, prioritise them according to their consequences, and apply controls at the appropriate points. Methods such as PFMEA, control plans, SPC, traceability, control of nonconforming outputs, and corrective action can complement one another when selected for the situation. Their effectiveness is reflected in more consistent processes, earlier detection of deviations, evidence-based decisions, and actions that demonstrably reduce recurrence. Risk assessments must be reviewed as production conditions, technology, suppliers, or customer requirements change."
 ---
