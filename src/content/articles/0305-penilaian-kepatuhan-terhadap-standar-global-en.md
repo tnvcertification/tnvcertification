@@ -1,5 +1,5 @@
 ---
-updatedDate: "2026-12-30T01:00:00Z"
+updatedDate: "2026-12-29T19:02:17Z"
 id: 305
 title: "Assessing Conformity with Global Standards"
 intro: "Assessing Conformity with Global Standards is a systematic process for evaluating an organisation's policies, management systems, processes, and practices against relevant international standards and other applicable obligations."
@@ -8,7 +8,7 @@ pubDate: "2026-11-10T00:00:14Z"
 draft: false
 featuredImage:
   src: "/images/illustrations/article-en-global-conformity.webp"
-  alt: "Assessing Conformity with Global Standards is an evaluation of organisational practices."
+  alt: "The article Assessing Conformity with Global Standards is an evaluation of organisational practices."
 slug: "penilaian-kepatuhan-terhadap-standar-global"
 translationKey: "article-penilaian-kepatuhan-terhadap-standar-global"
 lang: "en"
