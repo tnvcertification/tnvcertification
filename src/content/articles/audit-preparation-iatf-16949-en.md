@@ -156,7 +156,7 @@ blocks:
     surface: "mint"
     items:
       - question: "Where can I get an IATF 16949 clauses PDF?"
-        answer: "The complete clause text is copyrighted. Obtain IATF 16949:2016 through official channels or an authorised licensed seller. Avoid unofficial PDF copies because their completeness, authenticity, and revision status cannot be confirmed. For additional interpretations, consult the official IATF FAQs and Sanctioned Interpretations."
+        answer: "The complete clause text is copyrighted. Obtain IATF 16949:2016 through official channels or an authorised licensed seller. Avoid unofficial PDF copies because their completeness, authenticity, and revision status cannot be confirmed. For additional interpretations, refer to the official IATF FAQs and Sanctioned Interpretations."
       - question: "Does IATF 16949:2016 replace ISO 9001:2015?"
         answer: "No. IATF 16949:2016 is used together with ISO 9001:2015 and adds automotive-specific requirements. Organisations within the scheme must understand both as one combined set of requirements."
       - question: "Can every manufacturing company be certified to IATF 16949?"
