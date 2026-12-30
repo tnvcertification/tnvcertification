@@ -3,7 +3,7 @@ title: "Sertifikasi Sistem Manajemen Mutu Otomotif IATF 16949"
 intro: "Sertifikasi Sistem Manajemen Mutu Otomotif IATF 16949 adalah penilaian kesesuaian sistem manajemen mutu organisasi pemasok otomotif terhadap persyaratan IATF 16949:2016 dan ketentuan skema IATF yang berlaku."
 metaDescription: "Pelajari IATF 16949:2016, kelayakan pemasok otomotif, persyaratan QMS, CSR, APQP, FMEA, control plan, audit proses, serta pembaruan skema menuju edisi kedua."
 pubDate: "2026-11-30T00:00:28Z"
-updatedDate: "2026-12-17T12:00:34Z"
+updatedDate: "2026-12-30T00:12:31Z"
 draft: false
 id: 30
 featuredImage:
@@ -19,14 +19,19 @@ blocks:
     id: "hero-iatf-16949"
     eyebrow: "Mutu rantai pasok otomotif"
     title: "Sertifikasi Sistem Manajemen Mutu Otomotif IATF 16949"
-    description: "IATF 16949:2016 menetapkan persyaratan sistem manajemen mutu untuk organisasi dalam rantai pasok otomotif. Standar ini digunakan bersama ISO 9001:2015 dan dilengkapi persyaratan khusus otomotif, ketentuan skema IATF, serta persyaratan spesifik pelanggan (CSR)."
+    description: "Sertifikasi IATF 16949 menilai kesesuaian sistem manajemen mutu organisasi pemasok otomotif terhadap persyaratan standar dan skema IATF yang berlaku."
+  - type: "paragraph"
+    text: "IATF 16949:2016 menetapkan persyaratan sistem manajemen mutu untuk organisasi dalam rantai pasok otomotif. Standar ini digunakan bersama ISO 9001:2015 dan dilengkapi persyaratan khusus otomotif, ketentuan skema IATF, serta persyaratan spesifik pelanggan (CSR)."
   - type: "content-section"
     id: "iatf-pengertian"
     layout: "editorial"
     surface: "blue"
     eyebrow: "Standar dan skema"
     title: "Apa itu IATF 16949:2016?"
-    description: "IATF 16949 dikembangkan oleh International Automotive Task Force untuk menyelaraskan persyaratan sistem manajemen mutu otomotif secara global. Edisi pertama IATF 16949 diterbitkan pada Oktober 2016 dan menggantikan ISO/TS 16949. Persyaratannya dibangun di atas ISO 9001:2015, dengan tambahan yang menekankan konsistensi proses, pencegahan cacat, pengurangan variasi dan pemborosan, serta pemenuhan persyaratan pelanggan otomotif."
+    description: "IATF 16949 adalah standar sistem manajemen mutu khusus industri otomotif yang menetapkan persyaratan bagi organisasi dalam rantai pasok kendaraan. Standar ini menjadi dasar untuk mengendalikan mutu produk dan proses manufaktur secara konsisten, mencegah cacat, mengurangi variasi, serta memastikan persyaratan pelanggan otomotif diterapkan pada seluruh proses yang relevan."
+    content:
+      - type: "paragraph"
+        text: "IATF 16949 dikembangkan oleh International Automotive Task Force untuk menyelaraskan persyaratan sistem manajemen mutu otomotif secara global. Edisi pertama IATF 16949 diterbitkan pada Oktober 2016 dan menggantikan ISO/TS 16949. Persyaratannya dibangun di atas ISO 9001:2015, dengan tambahan yang menekankan konsistensi proses, pencegahan cacat, pengurangan variasi dan pemborosan, serta pemenuhan persyaratan pelanggan otomotif."
     items:
       - title: "Standar sistem manajemen"
         description: "Objek penilaian adalah sistem manajemen mutu organisasi pada ruang lingkup manufaktur otomotif yang memenuhi kriteria skema, bukan pengujian atau persetujuan terhadap satu model kendaraan atau satu produk secara terpisah."
