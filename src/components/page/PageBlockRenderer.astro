@@ -16,7 +16,7 @@ interface Props {
   lang?: string;
 }
 
-type EditorialBlock = Extract<PageBlock, { type: "content-section" | "faq" | "howto" | "cta" }>;
+type EditorialBlock = Extract<PageBlock, { type: "paragraph" | "content-section" | "faq" | "howto" | "cta" }>;
 type RenderGroup =
   | { kind: "hero"; block: HeroBlock }
   | { kind: "link-grid"; block: LinkGridBlock }
@@ -26,7 +26,7 @@ type RenderGroup =
 const { blocks, fallbackImage, lang = "id" } = Astro.props;
 
 const isEditorial = (block: PageBlock): block is EditorialBlock =>
-  block.type === "content-section" || block.type === "faq" || block.type === "howto" || block.type === "cta";
+  block.type === "paragraph" || block.type === "content-section" || block.type === "faq" || block.type === "howto" || block.type === "cta";
 
 // Group consecutive editorial blocks so BlockRenderer keeps its surface palette,
 // while hero, link-grid and contact stay in their authored position. Listing
