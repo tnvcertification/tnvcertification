@@ -1,9 +1,9 @@
 ---
 title: "Sertifikasi Sistem Manajemen Mutu Otomotif IATF 16949"
-intro: "Sertifikasi Sistem Manajemen Mutu Otomotif IATF 16949 adalah penilaian kesesuaian sistem manajemen mutu organisasi pemasok otomotif terhadap persyaratan IATF 16949:2016 dan ketentuan skema IATF yang berlaku."
+intro: "Sertifikasi Sistem Manajemen Mutu Otomotif IATF 16949 adalah proses penilaian kesesuaian sistem manajemen mutu organisasi pemasok otomotif terhadap persyaratan standar dan skema IATF yang berlaku."
 metaDescription: "Pelajari IATF 16949:2016, kelayakan pemasok otomotif, persyaratan QMS, CSR, APQP, FMEA, control plan, audit proses, serta pembaruan skema menuju edisi kedua."
 pubDate: "2026-11-30T00:00:28Z"
-updatedDate: "2026-12-30T01:05:00Z"
+updatedDate: "2026-12-30T02:00:00Z"
 draft: false
 id: 30
 featuredImage:
