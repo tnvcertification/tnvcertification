@@ -228,6 +228,7 @@ const contactBlock = z.object({
 });
 
 const pageBlockSchema = z.discriminatedUnion("type", [
+  paragraphBlock,
   heroBlock,
   linkGridBlock,
   listingBlock,
