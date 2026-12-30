@@ -51,6 +51,10 @@ const surfaces: Record<Surface, SurfaceStyles> = {
 interface BlockBase extends BlockAnchorSource {
   surface?: Surface;
 }
+interface ParagraphBlock extends BlockBase {
+  type: "paragraph";
+  text: string;
+}
 interface ContentSectionBlock extends BlockBase {
   type: "content-section";
   layout?: "numbered-grid" | "editorial" | "bento" | "highlight" | "feature-list" | "comparison";
@@ -89,7 +93,7 @@ interface CtaBlock extends BlockBase {
   description?: string;
   link?: { label: string; url?: string };
 }
-export type Block = ContentSectionBlock | FaqBlock | HowToBlock | CtaBlock;
+export type Block = ParagraphBlock | ContentSectionBlock | FaqBlock | HowToBlock | CtaBlock;
 interface Props {
   blocks?: Block[];
   lang?: string;
@@ -115,7 +119,9 @@ const ctaClass = (variant?: CtaBlock["variant"], surface?: Surface) =>
     const id = blockAnchorId(block, index);
     const semanticClasses = ["block-section", `block-section--${block.type}`, `block-section--surface-${surface}`];
     const layout = block.type === "content-section" ? (block.layout ?? "numbered-grid") : undefined;
-    return block.type === "content-section" ? (
+    return block.type === "paragraph" ? (
+      <p id={id} class:list={[...semanticClasses, "max-w-[var(--container-reading)] leading-relaxed", style.body]}>{block.text}</p>
+    ) : block.type === "content-section" ? (
       <section id={id} aria-labelledby={`${id}-heading`} data-reveal class:list={[...semanticClasses, style.section, "relative overflow-hidden"]}>
         {block.eyebrow && <p class:list={["text-xs font-bold uppercase tracking-[0.16em]", style.body]}>{block.eyebrow}</p>}
         <h2 id={`${id}-heading`} class:list={[layout === "highlight" ? "mt-2 text-3xl font-semibold tracking-tight sm:text-5xl" : "mt-2 text-2xl font-semibold tracking-tight sm:text-3xl", style.heading]}>{block.title}</h2>
