@@ -3,7 +3,7 @@ title: "Sertifikasi Sistem Manajemen Mutu Alat Kesehatan ISO 13485"
 intro: "Sertifikasi Sistem Manajemen Mutu Alat Kesehatan ISO 13485 adalah penilaian sistem manajemen mutu organisasi terhadap ISO 13485:2016 untuk memastikan proses yang memengaruhi alat kesehatan dikendalikan secara konsisten sesuai persyaratan pelanggan dan regulasi yang berlaku."
 metaDescription: "Panduan ISO 13485:2016 untuk industri alat kesehatan: ruang lingkup QMS, manajemen risiko, desain, pemasok, produksi, validasi proses, ketertelusuran, regulasi, dan audit sertifikasi."
 pubDate: "2026-11-30T00:00:29Z"
-updatedDate: "2026-12-30T01:37:41Z"
+updatedDate: "2026-12-30T02:00:00Z"
 draft: false
 id: 22
 featuredImage:
@@ -21,7 +21,7 @@ blocks:
     id: "hero-iso13485"
     eyebrow: "Sistem Manajemen Mutu Alat Kesehatan"
     title: "Sertifikasi Sistem Manajemen Mutu Alat Kesehatan ISO 13485"
-    description: "Adalah standar internasional untuk Sistem Manajemen Mutu (SMM) yang dirancang khusus bagi organisasi yang terlibat dalam siklus hidup alat kesehatan dan perangkat medis, berbeda dengan ISO 9001 yang berfokus pada peningkatan kepuasan pelanggan secara umum, ISO 13485 menitikberatkan pada keamanan pasien (patient safety), efektivitas produk, manajemen risiko, serta kepatuhan penuh terhadap regulasi yang berlaku."
+    description: "Sertifikasi Sistem Manajemen Mutu Alat Kesehatan ISO 13485 adalah penerapan standar internasional untuk Sistem Manajemen Mutu (SMM) yang dirancang khusus bagi organisasi yang terlibat dalam siklus hidup alat kesehatan dan perangkat medis. Berbeda dengan ISO 9001 yang berfokus pada peningkatan kepuasan pelanggan secara umum, ISO 13485 menitikberatkan pada keamanan pasien (patient safety), efektivitas produk, manajemen risiko, serta kepatuhan terhadap regulasi yang berlaku."
   - type: "content-section"
     id: "iso13485-pengenalan"
     layout: "editorial"
