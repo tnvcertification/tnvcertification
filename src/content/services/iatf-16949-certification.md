@@ -3,7 +3,7 @@ title: "IATF 16949 Automotive Quality Management System Certification"
 intro: "IATF 16949 Automotive Quality Management System Certification is an assessment of an automotive supplier's quality management system against IATF 16949:2016 and the applicable IATF scheme requirements."
 metaDescription: "Understand IATF 16949:2016, automotive supplier eligibility, QMS requirements, customer-specific requirements, core tools, process audits and the planned second edition."
 pubDate: "2026-11-30T00:00:13Z"
-updatedDate: "2026-12-17T12:00:13Z"
+updatedDate: "2026-12-30T00:12:32Z"
 draft: false
 id: 31
 featuredImage:
@@ -19,14 +19,19 @@ blocks:
     id: "hero-iatf-16949"
     eyebrow: "Automotive supply chain quality"
     title: "IATF 16949 Automotive Quality Management System Certification"
-    description: "IATF 16949:2016 specifies quality management system requirements for organizations in the automotive supply chain. It is used together with ISO 9001:2015 and supplemented by automotive-specific requirements, IATF scheme rules and customer-specific requirements (CSRs)."
+    description: "IATF 16949 certification assesses an automotive supplier's quality management system against the applicable standard and IATF scheme requirements."
+  - type: "paragraph"
+    text: "IATF 16949:2016 specifies quality management system requirements for organizations in the automotive supply chain. It is used together with ISO 9001:2015 and supplemented by automotive-specific requirements, IATF scheme rules and customer-specific requirements (CSRs)."
   - type: "content-section"
     id: "iatf-overview"
     layout: "editorial"
     surface: "blue"
     eyebrow: "Standard and scheme"
     title: "What is IATF 16949:2016?"
-    description: "IATF 16949 was developed by the International Automotive Task Force to harmonize automotive quality management system requirements globally. The first edition was published in October 2016, replacing ISO/TS 16949. Its requirements build on ISO 9001:2015, with additional emphasis on process consistency, defect prevention, reduction of variation and waste, and fulfilment of automotive customer requirements."
+    description: "IATF 16949 is an automotive-specific quality management system standard that sets requirements for organizations in the vehicle supply chain. It provides a framework for controlling product and manufacturing process quality consistently, preventing defects, reducing variation and ensuring that automotive customer requirements are applied across relevant processes."
+    content:
+      - type: "paragraph"
+        text: "IATF 16949 was developed by the International Automotive Task Force to harmonize automotive quality management system requirements globally. The first edition was published in October 2016, replacing ISO/TS 16949. Its requirements build on ISO 9001:2015, with additional emphasis on process consistency, defect prevention, reduction of variation and waste, and fulfilment of automotive customer requirements."
     items:
       - title: "A management system standard"
         description: "The assessment concerns the organization's quality management system within an eligible automotive manufacturing scope, not the testing or approval of an individual vehicle model or product."
